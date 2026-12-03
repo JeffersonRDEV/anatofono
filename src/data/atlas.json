@@ -1,0 +1,1519 @@
+{
+  "_comoEditar": "Atlas com as ilustrações realistas dos slides. Cada ponto: 'ref' = id de uma estrutura (data/conteudos ou estruturasExtras em diagramas.json), 'x' e 'y' = posição em % da largura/altura da imagem (0 = esquerda/topo). Para acertar um marcador, ajuste x/y e recarregue a página. Imagens com 'semTexto': true são ilustrações sem legendas (Servier Medical Art, CC BY-SA 3.0 — 'credito' deve ser mantido); as demais são os slides da professora.",
+  "atlas": [
+    {
+      "id": "real-coracao-externo",
+      "sistema": "cardiovascular",
+      "curto": "Coração — vista anterior",
+      "titulo": "Coração — vista anterior (ilustração sem legendas)",
+      "imagem": "atlas-real/coracao-externo.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Cardiovascular_system_-_Heart_1_--_Smart-Servier.png"
+      },
+      "descricao": "Ilustração realista sem nomes: tente identificar cada estrutura antes de clicar. O lado direito do coração fica à esquerda da imagem.",
+      "pontos": [
+        {
+          "ref": "veia-cava-superior",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "ref": "aorta",
+          "x": 52,
+          "y": 21
+        },
+        {
+          "ref": "arterias-pulmonares",
+          "x": 8,
+          "y": 33
+        },
+        {
+          "ref": "arterias-pulmonares",
+          "x": 86,
+          "y": 32
+        },
+        {
+          "ref": "tronco-pulmonar",
+          "x": 52,
+          "y": 41
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 10,
+          "y": 46
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 89,
+          "y": 49
+        },
+        {
+          "ref": "atrio-direito",
+          "x": 21,
+          "y": 60
+        },
+        {
+          "ref": "atrio-esquerdo",
+          "x": 74,
+          "y": 47
+        },
+        {
+          "ref": "ventriculo-direito",
+          "x": 42,
+          "y": 68
+        },
+        {
+          "ref": "ventriculo-esquerdo",
+          "x": 85,
+          "y": 70
+        },
+        {
+          "ref": "apice",
+          "x": 78,
+          "y": 93
+        },
+        {
+          "ref": "veia-cava-inferior",
+          "x": 28,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "id": "real-coracao-corte",
+      "sistema": "cardiovascular",
+      "curto": "Coração — corte",
+      "titulo": "Coração — corte coronal (ilustração sem legendas)",
+      "imagem": "atlas-real/coracao-corte.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Cardiovascular_system_-_Heart_7_--_Smart-Servier.png"
+      },
+      "descricao": "Coração aberto: repare na parede bem mais grossa do ventrículo esquerdo (à direita da imagem).",
+      "pontos": [
+        {
+          "ref": "veia-cava-superior",
+          "x": 17,
+          "y": 15
+        },
+        {
+          "ref": "aorta",
+          "x": 42,
+          "y": 14
+        },
+        {
+          "ref": "arterias-pulmonares",
+          "x": 72,
+          "y": 22
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 4,
+          "y": 45
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 86,
+          "y": 39
+        },
+        {
+          "ref": "atrio-direito",
+          "x": 9,
+          "y": 62
+        },
+        {
+          "ref": "ventriculo-direito",
+          "x": 27,
+          "y": 58
+        },
+        {
+          "ref": "ventriculo-esquerdo",
+          "x": 64,
+          "y": 56
+        },
+        {
+          "ref": "miocardio",
+          "x": 86,
+          "y": 76
+        },
+        {
+          "ref": "veia-cava-inferior",
+          "x": 26,
+          "y": 96
+        }
+      ]
+    },
+    {
+      "id": "real-cavidade-nasal",
+      "sistema": "respiratorio",
+      "curto": "Cavidade nasal (corte)",
+      "titulo": "Cavidade nasal — corte sagital, parede lateral (sem legendas)",
+      "imagem": "atlas-real/cavidade-nasal.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Respiratory_system_-_Nasal_cavity_--_Smart-Servier.png"
+      },
+      "descricao": "Face voltada para a esquerda. As três dobras na parede lateral são as conchas; os espaços logo abaixo delas são os meatos. No teto, os filetes do nervo olfatório.",
+      "pontos": [
+        {
+          "ref": "dorso-nariz",
+          "x": 17,
+          "y": 40
+        },
+        {
+          "ref": "apice-nariz",
+          "x": 4,
+          "y": 69
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 64,
+          "y": 48
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 55,
+          "y": 55
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 55,
+          "y": 65
+        },
+        {
+          "ref": "meatos-nasais",
+          "x": 66,
+          "y": 52
+        },
+        {
+          "ref": "meatos-nasais",
+          "x": 52,
+          "y": 59
+        },
+        {
+          "ref": "meatos-nasais",
+          "x": 45,
+          "y": 70
+        },
+        {
+          "ref": "palato-duro",
+          "x": 55,
+          "y": 77
+        },
+        {
+          "ref": "nasofaringe",
+          "x": 82,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "id": "real-laringe",
+      "sistema": "respiratorio",
+      "curto": "Laringe",
+      "titulo": "Laringe — vista anterior (sem legendas)",
+      "imagem": "atlas-real/laringe.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Otorhinolaryngology_-_Larynx_--_Smart-Servier.png"
+      },
+      "descricao": "Laringe vista de frente: osso hioide (amarelo) no alto, epiglote aparecendo atrás dele, cartilagem tireóidea grande, cartilagem cricóidea em anel e o início da traqueia.",
+      "pontos": [
+        {
+          "ref": "epiglote",
+          "x": 50,
+          "y": 7
+        },
+        {
+          "ref": "cartilagem-tireoide",
+          "x": 50,
+          "y": 48
+        },
+        {
+          "ref": "cartilagem-cricoide",
+          "x": 50,
+          "y": 73
+        },
+        {
+          "ref": "cartilagem-traqueal",
+          "x": 50,
+          "y": 82
+        },
+        {
+          "ref": "traqueia",
+          "x": 50,
+          "y": 95
+        }
+      ]
+    },
+    {
+      "id": "real-traqueia",
+      "sistema": "respiratorio",
+      "curto": "Traqueia e brônquios",
+      "titulo": "Traqueia e árvore brônquica (sem legendas)",
+      "imagem": "atlas-real/traqueia-bronquios.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Respiratory_system_-_Trachea_and_bronchi_--_Smart-Servier.png"
+      },
+      "descricao": "Repare que o brônquio principal do lado esquerdo da imagem (brônquio DIREITO) é mais curto, largo e vertical.",
+      "pontos": [
+        {
+          "ref": "traqueia",
+          "x": 50,
+          "y": 13
+        },
+        {
+          "ref": "cartilagem-traqueal",
+          "x": 50,
+          "y": 26
+        },
+        {
+          "ref": "carina",
+          "x": 50,
+          "y": 39
+        },
+        {
+          "ref": "bronquio-direito",
+          "x": 37,
+          "y": 47
+        },
+        {
+          "ref": "bronquio-esquerdo",
+          "x": 61,
+          "y": 47
+        },
+        {
+          "ref": "arvore-bronquica",
+          "x": 22,
+          "y": 78
+        },
+        {
+          "ref": "arvore-bronquica",
+          "x": 80,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "real-pulmoes",
+      "sistema": "respiratorio",
+      "curto": "Pulmões e traqueia",
+      "titulo": "Pulmões e traqueia — vista anterior (ilustração sem legendas)",
+      "imagem": "atlas-real/pulmoes.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Respiratory_system_-_Lungs_--_Smart-Servier.png"
+      },
+      "descricao": "Pulmão direito à esquerda da imagem (3 lobos) e pulmão esquerdo à direita (2 lobos, com a incisura cardíaca e a língula).",
+      "pontos": [
+        {
+          "ref": "traqueia",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "ref": "carina",
+          "x": 50,
+          "y": 46
+        },
+        {
+          "ref": "apice-pulmao",
+          "x": 26,
+          "y": 8
+        },
+        {
+          "ref": "lobo-sup-d",
+          "x": 26,
+          "y": 32
+        },
+        {
+          "ref": "fissura-horizontal",
+          "x": 24,
+          "y": 54
+        },
+        {
+          "ref": "lobo-med-d",
+          "x": 26,
+          "y": 70
+        },
+        {
+          "ref": "fissura-obliqua",
+          "x": 28,
+          "y": 87
+        },
+        {
+          "ref": "lobo-inf-d",
+          "x": 12,
+          "y": 92
+        },
+        {
+          "ref": "lobo-sup-e",
+          "x": 79,
+          "y": 35
+        },
+        {
+          "ref": "lingula",
+          "x": 66,
+          "y": 84
+        },
+        {
+          "ref": "fissura-obliqua",
+          "x": 84,
+          "y": 88
+        },
+        {
+          "ref": "lobo-inf-e",
+          "x": 92,
+          "y": 80
+        },
+        {
+          "ref": "base-pulmao",
+          "x": 30,
+          "y": 97
+        }
+      ]
+    },
+    {
+      "id": "real-boca-faringe",
+      "sistema": "digestorio",
+      "curto": "Boca e faringe (corte)",
+      "titulo": "Cabeça — corte sagital: boca, cavidade nasal e faringe (sem legendas)",
+      "imagem": "atlas-real/boca-faringe.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Digestive_system_-_Mouth_--_Smart-Servier.png"
+      },
+      "descricao": "Corte sagital simplificado: lábios na frente, palato separando a boca da cavidade nasal, língua ocupando a boca e a faringe atrás, seguindo para o esôfago.",
+      "pontos": [
+        {
+          "ref": "labios",
+          "x": 9,
+          "y": 74
+        },
+        {
+          "ref": "labios",
+          "x": 9,
+          "y": 83
+        },
+        {
+          "ref": "palato-duro",
+          "x": 25,
+          "y": 67
+        },
+        {
+          "ref": "palato-mole",
+          "x": 46,
+          "y": 69
+        },
+        {
+          "ref": "lingua",
+          "x": 30,
+          "y": 80
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 35,
+          "y": 55
+        },
+        {
+          "ref": "nasofaringe",
+          "x": 52,
+          "y": 57
+        },
+        {
+          "ref": "orofaringe",
+          "x": 52,
+          "y": 73
+        },
+        {
+          "ref": "esofago",
+          "x": 52,
+          "y": 95
+        }
+      ]
+    },
+    {
+      "id": "real-estomago",
+      "sistema": "digestorio",
+      "curto": "Estômago (externo)",
+      "titulo": "Estômago — vista anterior (sem legendas)",
+      "imagem": "atlas-real/estomago-externo.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Digestive_system_-_Stomach_3_--_Smart-Servier.png"
+      },
+      "descricao": "Esôfago chegando por cima, fundo à direita da imagem, piloro e duodeno à esquerda.",
+      "pontos": [
+        {
+          "ref": "esofago",
+          "x": 55,
+          "y": 8
+        },
+        {
+          "ref": "cardia",
+          "x": 57,
+          "y": 28
+        },
+        {
+          "ref": "fundo-gastrico",
+          "x": 80,
+          "y": 18
+        },
+        {
+          "ref": "corpo-gastrico",
+          "x": 74,
+          "y": 52
+        },
+        {
+          "ref": "curvatura-menor",
+          "x": 53,
+          "y": 50
+        },
+        {
+          "ref": "curvatura-maior",
+          "x": 94,
+          "y": 58
+        },
+        {
+          "ref": "piloro",
+          "x": 34,
+          "y": 63
+        },
+        {
+          "ref": "duodeno",
+          "x": 7,
+          "y": 86
+        }
+      ]
+    },
+    {
+      "id": "real-estomago-aberto",
+      "sistema": "digestorio",
+      "curto": "Estômago (aberto)",
+      "titulo": "Estômago aberto — interior (sem legendas)",
+      "imagem": "atlas-real/estomago-aberto.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Digestive_system_-_Stomach_1_--_Smart-Servier.png"
+      },
+      "descricao": "Estômago aberto mostrando as pregas gástricas. O esôfago chega pelo canto superior direito; o piloro dá passagem para o duodeno, à esquerda.",
+      "pontos": [
+        {
+          "ref": "esofago",
+          "x": 84,
+          "y": 14
+        },
+        {
+          "ref": "cardia",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "ref": "pregas-gastricas",
+          "x": 58,
+          "y": 58
+        },
+        {
+          "ref": "piloro",
+          "x": 27,
+          "y": 80
+        },
+        {
+          "ref": "duodeno",
+          "x": 9,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "real-figado",
+      "sistema": "digestorio",
+      "curto": "Fígado e vesícula",
+      "titulo": "Fígado e vesícula biliar (sem legendas)",
+      "imagem": "atlas-real/figado-vesicula.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Digestive_system_-_Liver_and_gallbladder_--_Smart-Servier.png"
+      },
+      "descricao": "Lobo direito (maior) à esquerda da imagem, lobo esquerdo à direita; a vesícula biliar (verde) fica na face de baixo do lobo direito.",
+      "pontos": [
+        {
+          "ref": "lobo-direito-figado",
+          "x": 15,
+          "y": 40
+        },
+        {
+          "ref": "lobo-esquerdo-figado",
+          "x": 78,
+          "y": 22
+        },
+        {
+          "ref": "vesicula",
+          "x": 23,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "id": "real-intestino-grosso",
+      "sistema": "digestorio",
+      "curto": "Intestino grosso",
+      "titulo": "Intestino grosso — vista anterior (sem legendas)",
+      "imagem": "atlas-real/intestino-grosso.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Digestive_system_-_Colon_1_--_Smart-Servier.png"
+      },
+      "descricao": "O lado esquerdo da imagem é o lado DIREITO do corpo: ceco e apêndice embaixo à esquerda, cólon ascendente subindo, transverso em cima, descendente descendo à direita, sigmoide e reto embaixo.",
+      "pontos": [
+        {
+          "ref": "ceco",
+          "x": 20,
+          "y": 68
+        },
+        {
+          "ref": "apendice",
+          "x": 34,
+          "y": 68
+        },
+        {
+          "ref": "colon-ascendente",
+          "x": 10,
+          "y": 40
+        },
+        {
+          "ref": "colon-transverso",
+          "x": 45,
+          "y": 25
+        },
+        {
+          "ref": "colon-descendente",
+          "x": 88,
+          "y": 42
+        },
+        {
+          "ref": "colon-sigmoide",
+          "x": 62,
+          "y": 73
+        },
+        {
+          "ref": "reto",
+          "x": 50,
+          "y": 93
+        }
+      ]
+    },
+    {
+      "id": "real-rim-corte",
+      "sistema": "urinario",
+      "curto": "Rim (corte)",
+      "titulo": "Rim — corte frontal (sem legendas)",
+      "imagem": "atlas-real/rim-corte.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Urinary_system_-_Kidney_1_--_Smart-Servier.png"
+      },
+      "descricao": "Córtex por fora, pirâmides (em leque) por dentro, cálices e pelve em amarelo-escuro seguindo para o ureter pelo hilo.",
+      "pontos": [
+        {
+          "ref": "capsula-renal",
+          "x": 6,
+          "y": 55
+        },
+        {
+          "ref": "cortex-medula",
+          "x": 22,
+          "y": 40
+        },
+        {
+          "ref": "piramides",
+          "x": 44,
+          "y": 17
+        },
+        {
+          "ref": "piramides",
+          "x": 24,
+          "y": 52
+        },
+        {
+          "ref": "calices-pelve",
+          "x": 53,
+          "y": 31
+        },
+        {
+          "ref": "calices-pelve",
+          "x": 62,
+          "y": 55
+        },
+        {
+          "ref": "hilo-renal",
+          "x": 82,
+          "y": 58
+        },
+        {
+          "ref": "ureteres",
+          "x": 90,
+          "y": 88
+        }
+      ]
+    },
+    {
+      "id": "real-rins-vasos",
+      "sistema": "urinario",
+      "curto": "Rins e vasos",
+      "titulo": "Rins, vasos renais e ureteres (sem legendas)",
+      "imagem": "atlas-real/rins-vasos.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Urinary_system_-_Kidney_3_--_Smart-Servier.png"
+      },
+      "descricao": "Veia cava inferior (azul) e aorta (vermelha) no meio; veias e artérias renais entrando pelo hilo de cada rim; ureteres descendo.",
+      "pontos": [
+        {
+          "ref": "veia-cava-inferior",
+          "x": 41,
+          "y": 55
+        },
+        {
+          "ref": "aorta",
+          "x": 52,
+          "y": 55
+        },
+        {
+          "ref": "veia-renal",
+          "x": 33,
+          "y": 40
+        },
+        {
+          "ref": "arteria-renal",
+          "x": 62,
+          "y": 41
+        },
+        {
+          "ref": "hilo-renal",
+          "x": 70,
+          "y": 50
+        },
+        {
+          "ref": "piramides",
+          "x": 88,
+          "y": 42
+        },
+        {
+          "ref": "ureteres",
+          "x": 32,
+          "y": 86
+        },
+        {
+          "ref": "ureteres",
+          "x": 66,
+          "y": 86
+        },
+        {
+          "ref": "capsula-renal",
+          "x": 4,
+          "y": 50
+        }
+      ]
+    },
+    {
+      "id": "real-genital-masculino",
+      "sistema": "reprodutor",
+      "curto": "Genital masculino",
+      "titulo": "Sistema genital masculino — vista anterior (sem legendas)",
+      "imagem": "atlas-real/genital-masculino.png",
+      "semTexto": true,
+      "credito": {
+        "autor": "Servier Medical Art (Laboratoires Servier)",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Reproductive_system_-_Male_genital_apparatus_--_Smart-Servier.png"
+      },
+      "descricao": "Bexiga com a próstata logo abaixo e as vesículas seminais atrás; ductos deferentes subindo dos testículos e passando por cima da bexiga; pênis, glande, testículos e epidídimos.",
+      "pontos": [
+        {
+          "ref": "ureteres",
+          "x": 28,
+          "y": 22
+        },
+        {
+          "ref": "bexiga",
+          "x": 40,
+          "y": 42
+        },
+        {
+          "ref": "vesicula-seminal",
+          "x": 55,
+          "y": 38
+        },
+        {
+          "ref": "ducto-deferente",
+          "x": 35,
+          "y": 33
+        },
+        {
+          "ref": "ducto-deferente",
+          "x": 62,
+          "y": 55
+        },
+        {
+          "ref": "prostata",
+          "x": 40,
+          "y": 53
+        },
+        {
+          "ref": "corpo-penis",
+          "x": 33,
+          "y": 63
+        },
+        {
+          "ref": "glande",
+          "x": 28,
+          "y": 85
+        },
+        {
+          "ref": "testiculos",
+          "x": 48,
+          "y": 75
+        },
+        {
+          "ref": "epididimo",
+          "x": 56,
+          "y": 70
+        },
+        {
+          "ref": "escroto",
+          "x": 44,
+          "y": 82
+        }
+      ]
+    },
+    {
+      "id": "at-coracao-externo",
+      "sistema": "cardiovascular",
+      "curto": "Coração — vista anterior",
+      "titulo": "Coração — anatomia externa (vista anterior)",
+      "imagem": "slides/img/coracao/slide-10.jpg",
+      "descricao": "Ilustração realista do slide 10. Lembre: o lado direito do coração aparece à esquerda da imagem.",
+      "pontos": [
+        {
+          "ref": "veia-cava-superior",
+          "x": 39,
+          "y": 17
+        },
+        {
+          "ref": "aorta",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "ref": "arterias-pulmonares",
+          "x": 35,
+          "y": 25
+        },
+        {
+          "ref": "arterias-pulmonares",
+          "x": 61,
+          "y": 25
+        },
+        {
+          "ref": "tronco-pulmonar",
+          "x": 49,
+          "y": 36
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 33,
+          "y": 40
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 61,
+          "y": 34
+        },
+        {
+          "ref": "atrio-direito",
+          "x": 36,
+          "y": 48
+        },
+        {
+          "ref": "atrio-esquerdo",
+          "x": 58,
+          "y": 38
+        },
+        {
+          "ref": "ventriculo-direito",
+          "x": 44,
+          "y": 65
+        },
+        {
+          "ref": "ventriculo-esquerdo",
+          "x": 64,
+          "y": 58
+        },
+        {
+          "ref": "veia-cava-inferior",
+          "x": 39,
+          "y": 73
+        },
+        {
+          "ref": "apice",
+          "x": 62,
+          "y": 83
+        }
+      ]
+    },
+    {
+      "id": "at-coracao-corte",
+      "sistema": "cardiovascular",
+      "curto": "Coração — corte",
+      "titulo": "Coração — corte coronal (por dentro)",
+      "imagem": "slides/img/coracao/slide-11.jpg",
+      "descricao": "Ilustração realista do slide 11: as câmaras abertas, as valvas, as cordas tendíneas e o miocárdio espesso do ventrículo esquerdo.",
+      "pontos": [
+        {
+          "ref": "veia-cava-superior",
+          "x": 28,
+          "y": 33
+        },
+        {
+          "ref": "aorta",
+          "x": 44,
+          "y": 22
+        },
+        {
+          "ref": "tronco-pulmonar",
+          "x": 52,
+          "y": 31
+        },
+        {
+          "ref": "arterias-pulmonares",
+          "x": 64,
+          "y": 23
+        },
+        {
+          "ref": "veias-pulmonares",
+          "x": 72,
+          "y": 36
+        },
+        {
+          "ref": "atrio-direito",
+          "x": 35,
+          "y": 44
+        },
+        {
+          "ref": "atrio-esquerdo",
+          "x": 56,
+          "y": 40
+        },
+        {
+          "ref": "cuspides",
+          "x": 38,
+          "y": 70
+        },
+        {
+          "ref": "cuspides",
+          "x": 61,
+          "y": 62
+        },
+        {
+          "ref": "cordas-tendineas",
+          "x": 63,
+          "y": 66
+        },
+        {
+          "ref": "septo-interventricular",
+          "x": 57,
+          "y": 80
+        },
+        {
+          "ref": "ventriculo-direito",
+          "x": 52,
+          "y": 85
+        },
+        {
+          "ref": "ventriculo-esquerdo",
+          "x": 66,
+          "y": 79
+        },
+        {
+          "ref": "miocardio",
+          "x": 80,
+          "y": 86
+        },
+        {
+          "ref": "veia-cava-inferior",
+          "x": 25,
+          "y": 92
+        }
+      ]
+    },
+    {
+      "id": "at-nariz-cavidade",
+      "sistema": "respiratorio",
+      "curto": "Cavidade nasal (corte)",
+      "titulo": "Cavidade nasal — corte sagital (parede lateral)",
+      "imagem": "slides/img/respiratorio/slide-05.jpg",
+      "descricao": "Slide 5: conchas A (superior), B (média) e C (inferior); os asteriscos marcam os meatos, logo abaixo de cada concha.",
+      "pontos": [
+        {
+          "ref": "dorso-nariz",
+          "x": 12,
+          "y": 40
+        },
+        {
+          "ref": "apice-nariz",
+          "x": 7,
+          "y": 57
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 44,
+          "y": 42
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 36,
+          "y": 49
+        },
+        {
+          "ref": "conchas-nasais",
+          "x": 28,
+          "y": 57
+        },
+        {
+          "ref": "meatos-nasais",
+          "x": 45,
+          "y": 45
+        },
+        {
+          "ref": "meatos-nasais",
+          "x": 26,
+          "y": 50
+        },
+        {
+          "ref": "meatos-nasais",
+          "x": 18,
+          "y": 59
+        },
+        {
+          "ref": "nasofaringe",
+          "x": 52,
+          "y": 60
+        },
+        {
+          "ref": "palato-duro",
+          "x": 30,
+          "y": 66
+        },
+        {
+          "ref": "palato-mole",
+          "x": 46,
+          "y": 74
+        },
+        {
+          "ref": "lingua",
+          "x": 35,
+          "y": 78
+        }
+      ]
+    },
+    {
+      "id": "at-faringe",
+      "sistema": "respiratorio",
+      "curto": "Faringe (corte sagital)",
+      "titulo": "Faringe — corte sagital da cabeça e pescoço",
+      "imagem": "slides/img/digestorio/slide-05.jpg",
+      "descricao": "Slide 5 do digestório: as três partes da faringe atrás da cavidade nasal, da boca e da laringe.",
+      "pontos": [
+        {
+          "ref": "nasofaringe",
+          "x": 44,
+          "y": 39
+        },
+        {
+          "ref": "orofaringe",
+          "x": 42,
+          "y": 52
+        },
+        {
+          "ref": "laringofaringe",
+          "x": 41,
+          "y": 62
+        },
+        {
+          "ref": "palato-duro",
+          "x": 31,
+          "y": 35
+        },
+        {
+          "ref": "palato-mole",
+          "x": 38,
+          "y": 41
+        },
+        {
+          "ref": "lingua",
+          "x": 32,
+          "y": 48
+        },
+        {
+          "ref": "epiglote",
+          "x": 37,
+          "y": 57
+        },
+        {
+          "ref": "labios",
+          "x": 23,
+          "y": 46
+        },
+        {
+          "ref": "esofago",
+          "x": 43,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "at-traqueia",
+      "sistema": "respiratorio",
+      "curto": "Traqueia e brônquios",
+      "titulo": "Traqueia — vista anterior e posterior",
+      "imagem": "slides/img/respiratorio/slide-14.jpg",
+      "descricao": "Slide 14: à esquerda a vista anterior (anéis e brônquios), à direita a vista posterior (parede membranosa e carina).",
+      "pontos": [
+        {
+          "ref": "cartilagem-traqueal",
+          "x": 24,
+          "y": 35
+        },
+        {
+          "ref": "traqueia",
+          "x": 24,
+          "y": 45
+        },
+        {
+          "ref": "carina",
+          "x": 23,
+          "y": 54
+        },
+        {
+          "ref": "bronquio-direito",
+          "x": 19,
+          "y": 63
+        },
+        {
+          "ref": "bronquio-esquerdo",
+          "x": 33,
+          "y": 62
+        },
+        {
+          "ref": "ligamento-anular",
+          "x": 71,
+          "y": 30
+        },
+        {
+          "ref": "carina",
+          "x": 75,
+          "y": 59
+        }
+      ]
+    },
+    {
+      "id": "at-pulmao-direito",
+      "sistema": "respiratorio",
+      "curto": "Pulmão direito",
+      "titulo": "Pulmão direito — face anterior",
+      "imagem": "slides/img/respiratorio/slide-17.jpg",
+      "descricao": "Slide 17: 3 lobos e 2 fissuras.",
+      "pontos": [
+        {
+          "ref": "apice-pulmao",
+          "x": 30,
+          "y": 24
+        },
+        {
+          "ref": "lobo-sup-d",
+          "x": 35,
+          "y": 33
+        },
+        {
+          "ref": "fissura-horizontal",
+          "x": 38,
+          "y": 63
+        },
+        {
+          "ref": "lobo-med-d",
+          "x": 50,
+          "y": 82
+        },
+        {
+          "ref": "fissura-obliqua",
+          "x": 33,
+          "y": 77
+        },
+        {
+          "ref": "lobo-inf-d",
+          "x": 12,
+          "y": 74
+        },
+        {
+          "ref": "base-pulmao",
+          "x": 45,
+          "y": 94
+        }
+      ]
+    },
+    {
+      "id": "at-pulmao-esquerdo",
+      "sistema": "respiratorio",
+      "curto": "Pulmão esquerdo",
+      "titulo": "Pulmão esquerdo — face anterior",
+      "imagem": "slides/img/respiratorio/slide-18.jpg",
+      "descricao": "Slide 18: 2 lobos, 1 fissura (oblíqua) e a língula.",
+      "pontos": [
+        {
+          "ref": "apice-pulmao",
+          "x": 71,
+          "y": 26
+        },
+        {
+          "ref": "lobo-sup-e",
+          "x": 62,
+          "y": 48
+        },
+        {
+          "ref": "fissura-obliqua",
+          "x": 72,
+          "y": 55
+        },
+        {
+          "ref": "lingula",
+          "x": 56,
+          "y": 77
+        },
+        {
+          "ref": "lobo-inf-e",
+          "x": 79,
+          "y": 72
+        },
+        {
+          "ref": "base-pulmao",
+          "x": 74,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "id": "at-boca",
+      "sistema": "digestorio",
+      "curto": "Boca (corte sagital)",
+      "titulo": "Boca — corte sagital",
+      "imagem": "slides/img/digestorio/slide-04.jpg",
+      "descricao": "Slide 4: lábios, palato duro, palato mole e úvula (que fecha a nasofaringe) e língua.",
+      "pontos": [
+        {
+          "ref": "labios",
+          "x": 56,
+          "y": 57
+        },
+        {
+          "ref": "labios",
+          "x": 58,
+          "y": 66
+        },
+        {
+          "ref": "palato-duro",
+          "x": 66,
+          "y": 45
+        },
+        {
+          "ref": "palato-mole",
+          "x": 80,
+          "y": 45
+        },
+        {
+          "ref": "palato-mole",
+          "x": 87,
+          "y": 58
+        },
+        {
+          "ref": "lingua",
+          "x": 75,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "id": "at-estomago",
+      "sistema": "digestorio",
+      "curto": "Estômago (aberto)",
+      "titulo": "Estômago — corte frontal (por dentro)",
+      "imagem": "slides/img/digestorio/slide-08.jpg",
+      "descricao": "Slide 8: estômago aberto mostrando as pregas gástricas, a cárdia (junto ao esfíncter esofágico inferior) e o piloro.",
+      "pontos": [
+        {
+          "ref": "esofago",
+          "x": 63,
+          "y": 28
+        },
+        {
+          "ref": "cardia",
+          "x": 69,
+          "y": 42
+        },
+        {
+          "ref": "fundo-gastrico",
+          "x": 79,
+          "y": 38
+        },
+        {
+          "ref": "corpo-gastrico",
+          "x": 83,
+          "y": 60
+        },
+        {
+          "ref": "pregas-gastricas",
+          "x": 72,
+          "y": 72
+        },
+        {
+          "ref": "curvatura-menor",
+          "x": 70,
+          "y": 57
+        },
+        {
+          "ref": "curvatura-maior",
+          "x": 86,
+          "y": 72
+        },
+        {
+          "ref": "piloro",
+          "x": 57,
+          "y": 68
+        }
+      ]
+    },
+    {
+      "id": "at-figado",
+      "sistema": "digestorio",
+      "curto": "Fígado (vista posterior)",
+      "titulo": "Fígado — vista posterior e vesícula biliar",
+      "imagem": "slides/img/digestorio/slide-14.jpg",
+      "descricao": "Slide 14: lobos direito, esquerdo, caudado (junto à veia cava inferior) e quadrado (ao lado da vesícula).",
+      "pontos": [
+        {
+          "ref": "lobo-esquerdo-figado",
+          "x": 52,
+          "y": 46
+        },
+        {
+          "ref": "lobo-caudado",
+          "x": 65,
+          "y": 33
+        },
+        {
+          "ref": "lobo-direito-figado",
+          "x": 84,
+          "y": 56
+        },
+        {
+          "ref": "lobo-quadrado",
+          "x": 63,
+          "y": 66
+        },
+        {
+          "ref": "vesicula",
+          "x": 70,
+          "y": 73
+        },
+        {
+          "ref": "veia-cava-inferior",
+          "x": 70,
+          "y": 27
+        }
+      ]
+    },
+    {
+      "id": "at-intestino-grosso",
+      "sistema": "digestorio",
+      "curto": "Intestino grosso",
+      "titulo": "Intestino grosso — vista anterior (dissecção)",
+      "imagem": "slides/img/digestorio/slide-10.jpg",
+      "descricao": "Slide 10: o círculo amarelo marca a região do ceco com o apêndice. O lado esquerdo da imagem é o lado DIREITO do corpo.",
+      "pontos": [
+        {
+          "ref": "ceco",
+          "x": 64,
+          "y": 78
+        },
+        {
+          "ref": "colon-ascendente",
+          "x": 59,
+          "y": 58
+        },
+        {
+          "ref": "colon-transverso",
+          "x": 75,
+          "y": 37
+        },
+        {
+          "ref": "colon-descendente",
+          "x": 90,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "id": "at-rim",
+      "sistema": "urinario",
+      "curto": "Rim (corte)",
+      "titulo": "Rim — anatomia interna (desenho e peça real)",
+      "imagem": "slides/img/urinario/slide-05.jpg",
+      "descricao": "Slide 5: à esquerda o desenho, à direita um rim real em corte com a cápsula renal.",
+      "pontos": [
+        {
+          "ref": "calices-pelve",
+          "x": 25,
+          "y": 43
+        },
+        {
+          "ref": "calices-pelve",
+          "x": 27,
+          "y": 52
+        },
+        {
+          "ref": "calices-pelve",
+          "x": 24,
+          "y": 64
+        },
+        {
+          "ref": "piramides",
+          "x": 25,
+          "y": 80
+        },
+        {
+          "ref": "cortex-medula",
+          "x": 43,
+          "y": 56
+        },
+        {
+          "ref": "cortex-medula",
+          "x": 37,
+          "y": 71
+        },
+        {
+          "ref": "capsula-renal",
+          "x": 41,
+          "y": 93
+        },
+        {
+          "ref": "capsula-renal",
+          "x": 78,
+          "y": 40
+        },
+        {
+          "ref": "hilo-renal",
+          "x": 17,
+          "y": 62
+        },
+        {
+          "ref": "ureteres",
+          "x": 16,
+          "y": 93
+        }
+      ]
+    },
+    {
+      "id": "at-genital-masculino",
+      "sistema": "reprodutor",
+      "curto": "Genital masculino (corte)",
+      "titulo": "Pelve masculina — corte sagital",
+      "imagem": "slides/img/urinario/slide-11.jpg",
+      "descricao": "Slide 11: os círculos coloridos do slide marcam pênis, canal deferente, vesícula seminal, próstata, testículo e epidídimo.",
+      "pontos": [
+        {
+          "ref": "bexiga",
+          "x": 45,
+          "y": 30
+        },
+        {
+          "ref": "ducto-deferente",
+          "x": 34,
+          "y": 32
+        },
+        {
+          "ref": "vesicula-seminal",
+          "x": 55,
+          "y": 40
+        },
+        {
+          "ref": "prostata",
+          "x": 49,
+          "y": 51
+        },
+        {
+          "ref": "corpos-cavernosos",
+          "x": 30,
+          "y": 49
+        },
+        {
+          "ref": "uretra-esponjosa",
+          "x": 38,
+          "y": 57
+        },
+        {
+          "ref": "glande",
+          "x": 21,
+          "y": 72
+        },
+        {
+          "ref": "testiculos",
+          "x": 28,
+          "y": 79
+        },
+        {
+          "ref": "epididimo",
+          "x": 31,
+          "y": 70
+        },
+        {
+          "ref": "escroto",
+          "x": 32,
+          "y": 89
+        },
+        {
+          "ref": "ureteres",
+          "x": 50,
+          "y": 20
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "_comoEditar": "Cada cartão: frente (pergunta), verso (resposta), sistema (id do conteúdo) e assunto. 'pratica': true = cobra estrutura das listas do roteiro impresso/lousas.",
+  "cartoes": [
+    {
+      "id": "fc-cv01",
+      "sistema": "cardiovascular",
+      "assunto": "Generalidades",
+      "frente": "Quais os componentes do sistema cardiovascular?",
+      "verso": "Coração, vasos sanguíneos (artérias, capilares e veias) e sangue.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv02",
+      "sistema": "cardiovascular",
+      "assunto": "Circulação",
+      "frente": "Quais são os dois tipos de circulação?",
+      "verso": "Pulmonar (pequena circulação) e sistêmica (grande circulação), que acontecem ao mesmo tempo.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv03",
+      "sistema": "cardiovascular",
+      "assunto": "Vasos",
+      "frente": "O que fazem os capilares sanguíneos?",
+      "verso": "São o local das trocas de O2, CO2 e outras substâncias entre o sangue e os tecidos. Só são visíveis ao microscópio.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv04",
+      "sistema": "cardiovascular",
+      "assunto": "Vasos",
+      "frente": "O que as veias possuem para ajudar o retorno do sangue?",
+      "verso": "Valvas.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv05",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia externa",
+      "frente": "Quais as faces do coração?",
+      "verso": "Esternocostal, diafragmática e pulmonar.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv06",
+      "sistema": "cardiovascular",
+      "assunto": "Parede",
+      "frente": "Quais as três camadas da parede cardíaca, de dentro para fora?",
+      "verso": "Endocárdio, miocárdio e epicárdio.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv07",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia interna",
+      "frente": "Função dos músculos papilares e cordas tendíneas?",
+      "verso": "Mantêm as cúspides das valvas atrioventriculares fechadas durante a contração do ventrículo, impedindo o refluxo para o átrio.",
+      "pratica": true
+    },
+    {
+      "id": "fc-cv08",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia interna",
+      "frente": "Endocárdio: liso ou rugoso?",
+      "verso": "Liso nos átrios; rugoso nos ventrículos (trabéculas cárneas).",
+      "pratica": true
+    },
+    {
+      "id": "fc-cv09",
+      "sistema": "cardiovascular",
+      "assunto": "Câmaras",
+      "frente": "De onde saem a aorta e o tronco pulmonar?",
+      "verso": "Aorta: ventrículo esquerdo. Tronco pulmonar: ventrículo direito.",
+      "pratica": true
+    },
+    {
+      "id": "fc-cv10",
+      "sistema": "cardiovascular",
+      "assunto": "Fonoaudiologia",
+      "frente": "Qual nervo da voz contorna o arco da aorta?",
+      "verso": "O nervo laríngeo recorrente esquerdo (ramo do vago). Lesão → paralisia da prega vocal esquerda.",
+      "pratica": false
+    },
+    {
+      "id": "fc-rp01",
+      "sistema": "respiratorio",
+      "assunto": "Faringe",
+      "frente": "Quais são as três partes da faringe?",
+      "verso": "Nasofaringe (atrás das conchas/cavidade nasal), orofaringe (atrás da língua) e laringofaringe (perto da epiglote).",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp02",
+      "sistema": "respiratorio",
+      "assunto": "Cavidade nasal",
+      "frente": "O que é o meato nasal?",
+      "verso": "O espaço situado logo abaixo de cada concha nasal (superior, médio e inferior).",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp03",
+      "sistema": "respiratorio",
+      "assunto": "Laringe",
+      "frente": "Qual a principal função da epiglote?",
+      "verso": "Auxiliar na proteção das vias respiratórias durante a deglutição, ajudando a cobrir a entrada da laringe e evitando a entrada de alimentos e líquidos.",
+      "pratica": false
+    },
+    {
+      "id": "fc-rp04",
+      "sistema": "respiratorio",
+      "assunto": "Laringe",
+      "frente": "Em que vértebras fica a laringe?",
+      "verso": "Diante de C4, C5 e C6, na linha mediana do pescoço.",
+      "pratica": false
+    },
+    {
+      "id": "fc-rp05",
+      "sistema": "respiratorio",
+      "assunto": "Laringe",
+      "frente": "Quais as 3 funções da laringe no roteiro?",
+      "verso": "Passagem de ar; produção do som (caixa de voz); impedir a entrada de alimentos e objetos nas vias respiratórias.",
+      "pratica": false
+    },
+    {
+      "id": "fc-rp06",
+      "sistema": "respiratorio",
+      "assunto": "Traqueia",
+      "frente": "Extensão da traqueia?",
+      "verso": "De C6 até T4–T5, onde se bifurca. Cartilagens em forma de \"C\".",
+      "pratica": false
+    },
+    {
+      "id": "fc-rp07",
+      "sistema": "respiratorio",
+      "assunto": "Traqueia",
+      "frente": "O que é a carina?",
+      "verso": "A crista na bifurcação da traqueia, no meio dos dois brônquios principais.",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp08",
+      "sistema": "respiratorio",
+      "assunto": "Traqueia",
+      "frente": "O que une as cartilagens traqueais?",
+      "verso": "Os ligamentos anulares.",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp09",
+      "sistema": "respiratorio",
+      "assunto": "Brônquios",
+      "frente": "Brônquio principal direito × esquerdo?",
+      "verso": "Direito: curto, largo, vertical. Esquerdo: longo, fino, horizontal.",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp10",
+      "sistema": "respiratorio",
+      "assunto": "Pulmões",
+      "frente": "Lobos e fissuras do pulmão direito?",
+      "verso": "3 lobos (superior, médio, inferior) e 2 fissuras (oblíqua e horizontal).",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp11",
+      "sistema": "respiratorio",
+      "assunto": "Pulmões",
+      "frente": "Lobos e fissuras do pulmão esquerdo?",
+      "verso": "2 lobos (superior e inferior), 1 fissura (oblíqua) e a língula no lobo superior.",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp12",
+      "sistema": "respiratorio",
+      "assunto": "Pulmões",
+      "frente": "Por que o pulmão esquerdo é menor?",
+      "verso": "Porque divide espaço com o coração (incisura cardíaca).",
+      "pratica": false
+    },
+    {
+      "id": "fc-rp13",
+      "sistema": "respiratorio",
+      "assunto": "Pleura",
+      "frente": "Pleura parietal × visceral?",
+      "verso": "Parietal: em contato com as paredes da cavidade torácica e o mediastino. Visceral: aderida ao pulmão.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg01",
+      "sistema": "digestorio",
+      "assunto": "Generalidades",
+      "frente": "Funções básicas do sistema digestório?",
+      "verso": "Ingestão, secreção (~7 L), mistura e propulsão (motilidade), digestão (mecânica e química), absorção e defecação.",
+      "pratica": false
+    },
+    {
+      "id": "fc-dg02",
+      "sistema": "digestorio",
+      "assunto": "Generalidades",
+      "frente": "Quais os órgãos acessórios?",
+      "verso": "Dentes, língua, glândulas salivares, fígado, vesícula biliar e pâncreas.",
+      "pratica": false
+    },
+    {
+      "id": "fc-dg03",
+      "sistema": "digestorio",
+      "assunto": "Boca",
+      "frente": "Formação da boca (roteiro)?",
+      "verso": "Bochechas, lábios, palato ósseo/duro e palato mole/úvula.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg04",
+      "sistema": "digestorio",
+      "assunto": "Esôfago",
+      "frente": "Função e constituição do esôfago?",
+      "verso": "Transporte por peristalse; músculo estriado esquelético + músculo liso.",
+      "pratica": false
+    },
+    {
+      "id": "fc-dg05",
+      "sistema": "digestorio",
+      "assunto": "Estômago",
+      "frente": "O que é a cárdia?",
+      "verso": "A região inicial do estômago, junto à entrada do esôfago.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg06",
+      "sistema": "digestorio",
+      "assunto": "Estômago",
+      "frente": "Funções do estômago?",
+      "verso": "Mistura, reservatório e produzir/secretar o suco gástrico.",
+      "pratica": false
+    },
+    {
+      "id": "fc-dg07",
+      "sistema": "digestorio",
+      "assunto": "Estômago",
+      "frente": "Curvatura maior × menor?",
+      "verso": "Menor: margem côncava, voltada para cima/direita. Maior: margem convexa, voltada para baixo/esquerda.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg08",
+      "sistema": "digestorio",
+      "assunto": "Intestinos",
+      "frente": "Regiões do intestino delgado?",
+      "verso": "1º duodeno, 2º jejuno, 3º íleo.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg09",
+      "sistema": "digestorio",
+      "assunto": "Intestinos",
+      "frente": "Regiões do intestino grosso, em ordem?",
+      "verso": "Ceco (com apêndice), cólon ascendente, transverso, descendente, sigmoide, reto e canal anal.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg10",
+      "sistema": "digestorio",
+      "assunto": "Fígado",
+      "frente": "Lobos do fígado?",
+      "verso": "Direito (maior), esquerdo (menor), caudado e quadrado.",
+      "pratica": true
+    },
+    {
+      "id": "fc-dg11",
+      "sistema": "digestorio",
+      "assunto": "Vesícula",
+      "frente": "Regiões da vesícula biliar?",
+      "verso": "Fundo, corpo e colo.",
+      "pratica": false
+    },
+    {
+      "id": "fc-dg12",
+      "sistema": "digestorio",
+      "assunto": "Pâncreas",
+      "frente": "Regiões e ductos do pâncreas?",
+      "verso": "Cabeça, corpo e cauda. Ductos pancreático principal e acessório.",
+      "pratica": false
+    },
+    {
+      "id": "fc-dg13",
+      "sistema": "digestorio",
+      "assunto": "Pâncreas",
+      "frente": "Funções do pâncreas?",
+      "verso": "Produzir e secretar o suco pancreático e hormônios como insulina e glucagon.",
+      "pratica": false
+    },
+    {
+      "id": "fc-ur01",
+      "sistema": "urinario",
+      "assunto": "Componentes",
+      "frente": "Componentes do sistema urinário?",
+      "verso": "Rim (2), ureter (2), bexiga urinária (1), uretra (1).",
+      "pratica": false
+    },
+    {
+      "id": "fc-ur02",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "frente": "Tamanho e massa do rim?",
+      "verso": "10–12 × 5–7 cm; 125–170 g.",
+      "pratica": false
+    },
+    {
+      "id": "fc-ur03",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "frente": "Quantas pirâmides renais?",
+      "verso": "8 a 18 (pirâmides de Malpighi).",
+      "pratica": false
+    },
+    {
+      "id": "fc-ur04",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "frente": "O que é a pelve renal?",
+      "verso": "A porção dilatada inicial do ureter, localizada no hilo renal.",
+      "pratica": true
+    },
+    {
+      "id": "fc-ur05",
+      "sistema": "urinario",
+      "assunto": "Uretra",
+      "frente": "Porções da uretra masculina?",
+      "verso": "Intramural, prostática, membranosa e esponjosa.",
+      "pratica": true
+    },
+    {
+      "id": "fc-re01",
+      "sistema": "reprodutor",
+      "assunto": "Masculino",
+      "frente": "Funções do sistema genital masculino?",
+      "verso": "Produção de espermatozoides, síntese de testosterona e cópula.",
+      "pratica": false
+    },
+    {
+      "id": "fc-cv11",
+      "sistema": "cardiovascular",
+      "assunto": "Vasos da base",
+      "frente": "Para onde vão as veias pulmonares?",
+      "verso": "Para o átrio esquerdo, trazendo sangue oxigenado dos pulmões.",
+      "pratica": true
+    },
+    {
+      "id": "fc-cv12",
+      "sistema": "cardiovascular",
+      "assunto": "Roteiro",
+      "frente": "O que observar no miocárdio do ventrículo esquerdo?",
+      "verso": "Que ele é bastante espesso (roteiro impresso).",
+      "pratica": true
+    },
+    {
+      "id": "fc-rp14",
+      "sistema": "respiratorio",
+      "assunto": "Nariz externo",
+      "frente": "Ápice, dorso e asa do nariz?",
+      "verso": "Ápice = ponta; dorso = margem entre a raiz e o ápice; asa = parte lateral que limita a narina.",
+      "pratica": true
+    },
+    {
+      "id": "fc-ur06",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "frente": "O que está inserido no hilo renal?",
+      "verso": "Artéria renal, veia renal e pelve renal (lousa de 01/12).",
+      "pratica": true
+    },
+    {
+      "id": "fc-ur07",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "frente": "Hilo renal × pelve renal × cápsula renal (minhas anotações)?",
+      "verso": "Hilo = região de entrada da pelve, artéria e veia renais. Pelve = estrutura. Cápsula = estrutura de fora.",
+      "pratica": true
+    },
+    {
+      "id": "fc-re04",
+      "sistema": "reprodutor",
+      "assunto": "Masculino",
+      "frente": "O que atravessa a próstata?",
+      "verso": "A uretra prostática e os ductos ejaculatórios.",
+      "pratica": true
+    },
+    {
+      "id": "fc-re05",
+      "sistema": "reprodutor",
+      "assunto": "Uretra",
+      "frente": "Porções da uretra masculina (lousa)?",
+      "verso": "Prostática → membranosa → esponjosa.",
+      "pratica": true
+    },
+    {
+      "id": "fc-re06",
+      "sistema": "reprodutor",
+      "assunto": "Pênis",
+      "frente": "Corpos eréteis do pênis?",
+      "verso": "2 corpos cavernosos (em cima) e 1 corpo esponjoso (embaixo, envolve a uretra e forma a glande).",
+      "pratica": true
+    },
+    {
+      "id": "fc-re07",
+      "sistema": "reprodutor",
+      "assunto": "Masculino",
+      "frente": "Caminho do espermatozoide?",
+      "verso": "Testículo → epidídimo → ducto deferente → ducto ejaculatório → uretra prostática → membranosa → esponjosa.",
+      "pratica": false
+    },
+    {
+      "id": "fc-re08",
+      "sistema": "reprodutor",
+      "assunto": "Masculino",
+      "frente": "Onde ficam a vesícula seminal e a próstata?",
+      "verso": "Vesícula seminal: atrás da bexiga. Próstata: logo abaixo da bexiga, à frente do reto.",
+      "pratica": true
+    }
+  ]
+}

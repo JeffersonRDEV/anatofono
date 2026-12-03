@@ -1,0 +1,712 @@
+{
+  "_comoEditar": "Edite os textos livremente. Cada bloco {f, t} tem f = origem: slide (slides da aula) | lousa (roteiro impresso ou lousa da aula prática) | caderno (MINHAS anotações) | complemento (pesquisa) — e t = texto.",
+  "id": "respiratorio",
+  "titulo": "Sistema Respiratório",
+  "subtitulo": "Cavidade nasal, faringe, laringe, traqueia, brônquios, pulmões e pleura",
+  "aula": "Roteiro 5 (slides) + roteiro impresso da aula prática (17/11/2026)",
+  "professora": "Profa. Mildred Ferreira Medeiros e Profa. Renata",
+  "roteiroPdf": "slides/roteiro-5-respiratorio.pdf",
+  "tempoEstudo": "60 min",
+  "palavrasChave": [
+    "cavidade nasal",
+    "septo nasal",
+    "concha nasal",
+    "meato nasal",
+    "nasofaringe",
+    "orofaringe",
+    "laringofaringe",
+    "laringe",
+    "epiglote",
+    "cartilagem tireoide",
+    "cartilagem cricoide",
+    "traqueia",
+    "carina",
+    "ligamento anular",
+    "brônquio principal",
+    "pulmão",
+    "lobo",
+    "fissura oblíqua",
+    "fissura horizontal",
+    "língula",
+    "pleura"
+  ],
+  "introducao": [
+    {
+      "f": "slide",
+      "t": "O sistema respiratório é estudado em sequência: cavidade nasal, faringe, laringe, traqueia, brônquios e pulmões, envolvidos pela pleura."
+    },
+    {
+      "f": "complemento",
+      "t": "Divide-se em parte condutora (leva o ar: nariz até bronquíolos terminais) e parte respiratória (onde ocorre a troca gasosa: bronquíolos respiratórios e alvéolos). Para a Fonoaudiologia é um sistema essencial: fornece o fluxo de ar para a voz e divide espaço com o alimento na faringe."
+    }
+  ],
+  "objetivos": [
+    "Identificar ápice, dorso e asa do nariz; conchas, meatos e septo nasal; nasofaringe, laringofaringe e epiglote.",
+    "Descrever a localização e as funções da laringe e suas cartilagens principais.",
+    "Reconhecer na traqueia: cartilagens traqueais, ligamentos anulares e carina.",
+    "Diferenciar brônquio principal direito e esquerdo.",
+    "Diferenciar pulmão direito e esquerdo (lobos, fissuras, língula).",
+    "Explicar a organização da pleura e a importância clínica para a deglutição e a voz."
+  ],
+  "conceito": [
+    {
+      "f": "slide",
+      "t": "Faringe: ducto muscular que conecta a cavidade nasal, a cavidade oral e a laringe."
+    },
+    {
+      "f": "slide",
+      "t": "Laringe: órgão curto que conecta a faringe com a traqueia. Atua como passagem para o ar durante a respiração, produz som (por isso é chamada de caixa de voz) e impede que alimentos e objetos estranhos entrem nas vias respiratórias."
+    },
+    {
+      "f": "slide",
+      "t": "Traqueia: tubo fibrocartilaginoso que se estende da parte inferior da laringe, na altura de C6, até T4–T5, onde se bifurca. Possui cartilagens em forma de letra \"C\"."
+    }
+  ],
+  "localizacao": [
+    {
+      "f": "slide",
+      "t": "A laringe situa-se na linha mediana do pescoço, diante da 4ª, 5ª e 6ª vértebras cervicais."
+    },
+    {
+      "f": "complemento",
+      "t": "Os pulmões ocupam a cavidade torácica, um de cada lado do mediastino (onde está o coração). O ápice sobe até a raiz do pescoço, acima da clavícula; a base apoia-se no diafragma."
+    }
+  ],
+  "estruturas": [
+    {
+      "id": "apice-nariz",
+      "nome": "Ápice do nariz",
+      "grupo": "Nariz externo",
+      "fonte": "lousa",
+      "localizacao": "Ponta do nariz.",
+      "funcao": "Referência anatômica do nariz externo.",
+      "caracteristicas": "Extremidade livre, mais anterior do nariz.",
+      "relacoes": "Continua-se para cima com o dorso e lateralmente com as asas.",
+      "dica": ""
+    },
+    {
+      "id": "dorso-nariz",
+      "nome": "Dorso do nariz",
+      "grupo": "Nariz externo",
+      "fonte": "lousa",
+      "localizacao": "Margem arredondada entre a raiz do nariz (entre os olhos) e o ápice.",
+      "funcao": "Referência anatômica do nariz externo.",
+      "caracteristicas": "A parte superior é sustentada pelos ossos nasais; a inferior, por cartilagens.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "asa-nariz",
+      "nome": "Asa do nariz",
+      "grupo": "Nariz externo",
+      "fonte": "lousa",
+      "localizacao": "Parte lateral e arredondada do nariz, de cada lado.",
+      "funcao": "Limita lateralmente a narina.",
+      "caracteristicas": "Formada por cartilagem e tecido fibroadiposo.",
+      "relacoes": "As narinas ficam entre as asas e o septo.",
+      "dica": ""
+    },
+    {
+      "id": "septo-nasal",
+      "nome": "Septo nasal",
+      "grupo": "Cavidade nasal",
+      "fonte": "lousa",
+      "localizacao": "Parede medial que divide a cavidade nasal em duas metades (fossas nasais).",
+      "funcao": "Separa as duas fossas nasais e sustenta o nariz.",
+      "caracteristicas": "Parte óssea (lâmina perpendicular do etmoide e vômer) e parte cartilagínea (cartilagem do septo).",
+      "relacoes": "As conchas nasais ficam na parede lateral, do lado oposto ao septo.",
+      "dica": ""
+    },
+    {
+      "id": "conchas-nasais",
+      "nome": "Conchas nasais (superior, média e inferior)",
+      "grupo": "Cavidade nasal",
+      "fonte": "slide",
+      "localizacao": "Parede lateral da cavidade nasal (slide: A = superior, B = média, C = inferior).",
+      "funcao": "Aumentam a superfície da mucosa e criam turbulência, para aquecer, umidificar e filtrar o ar.",
+      "caracteristicas": "Lâminas ósseas curvas cobertas por mucosa. A inferior é um osso independente; a superior e a média pertencem ao etmoide.",
+      "relacoes": "Abaixo de cada concha fica o meato correspondente.",
+      "dica": ""
+    },
+    {
+      "id": "meatos-nasais",
+      "nome": "Meatos nasais (superior, médio e inferior)",
+      "grupo": "Cavidade nasal",
+      "fonte": "slide",
+      "localizacao": "Espaços situados logo abaixo de cada concha nasal.",
+      "funcao": "Passagem de ar e drenagem: seios paranasais drenam nos meatos e o ducto lacrimonasal drena no meato inferior.",
+      "caracteristicas": "Existem três: superior, médio e inferior.",
+      "relacoes": "Cada meato recebe o nome da concha que o cobre.",
+      "dica": ""
+    },
+    {
+      "id": "nasofaringe",
+      "nome": "Nasofaringe (parte nasal da faringe)",
+      "grupo": "Faringe",
+      "fonte": "slide",
+      "localizacao": "Atrás da cavidade nasal (das cóanas), acima do palato mole.",
+      "funcao": "Exclusivamente respiratória; também comunica-se com a orelha média pela tuba auditiva.",
+      "caracteristicas": "Contém o óstio da tuba auditiva e a tonsila faríngea.",
+      "relacoes": "É fechada pelo palato mole durante a deglutição (fechamento velofaríngeo).",
+      "dica": ""
+    },
+    {
+      "id": "orofaringe",
+      "nome": "Orofaringe (parte oral da faringe)",
+      "grupo": "Faringe",
+      "fonte": "slide",
+      "localizacao": "Atrás da cavidade oral, do palato mole até a margem superior da epiglote.",
+      "funcao": "Passagem comum de ar e alimento.",
+      "caracteristicas": "Contém as tonsilas palatinas; a base da língua forma sua parede anterior.",
+      "relacoes": "Continua-se acima com a nasofaringe e abaixo com a laringofaringe.",
+      "dica": "Não está no roteiro impresso de respiratório; é cobrada no roteiro prático do Sistema Digestório."
+    },
+    {
+      "id": "laringofaringe",
+      "nome": "Laringofaringe (parte laríngea da faringe)",
+      "grupo": "Faringe",
+      "fonte": "slide",
+      "localizacao": "Atrás da laringe, da epiglote até a cartilagem cricoide (C6), onde continua com o esôfago.",
+      "funcao": "Conduz o alimento para o esôfago; o ar segue para a laringe.",
+      "caracteristicas": "Possui os recessos piriformes, um de cada lado da entrada da laringe.",
+      "relacoes": "É o ponto em que as vias aérea e digestiva se separam.",
+      "dica": ""
+    },
+    {
+      "id": "epiglote",
+      "nome": "Epiglote",
+      "grupo": "Laringe",
+      "fonte": "slide",
+      "localizacao": "Parte superior da laringe, atrás da base da língua.",
+      "funcao": "Durante a deglutição, inclina-se para trás e para baixo e ajuda a cobrir a entrada (ádito) da laringe, protegendo as vias aéreas.",
+      "caracteristicas": "Cartilagem elástica em forma de folha.",
+      "relacoes": "Entre ela e a base da língua ficam as valéculas epiglóticas.",
+      "dica": ""
+    },
+    {
+      "id": "cartilagem-tireoide",
+      "nome": "Cartilagem tireóidea",
+      "grupo": "Laringe",
+      "fonte": "slide",
+      "localizacao": "Maior cartilagem da laringe, na frente do pescoço.",
+      "funcao": "Protege as pregas vocais e serve de fixação para músculos da laringe.",
+      "caracteristicas": "Formada por duas lâminas que se unem na frente, formando a proeminência laríngea (\"pomo de Adão\").",
+      "relacoes": "As pregas vocais se fixam na face interna, na frente.",
+      "dica": "Vista nos slides; não está na lista do roteiro impresso da prova."
+    },
+    {
+      "id": "cartilagem-cricoide",
+      "nome": "Cartilagem cricóidea",
+      "grupo": "Laringe",
+      "fonte": "slide",
+      "localizacao": "Abaixo da tireóidea, na altura de C6; marca o início da traqueia.",
+      "funcao": "Base da laringe; sustenta as cartilagens aritenóideas.",
+      "caracteristicas": "Única cartilagem em anel completo (forma de anel de sinete).",
+      "relacoes": "Abaixo dela começa a traqueia e, atrás, o esôfago.",
+      "dica": "Vista nos slides; não está na lista do roteiro impresso da prova."
+    },
+    {
+      "id": "traqueia",
+      "nome": "Traqueia",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "slide",
+      "localizacao": "De C6 até T4–T5, à frente do esôfago.",
+      "funcao": "Conduz o ar entre a laringe e os brônquios.",
+      "caracteristicas": "Cerca de 16 a 20 cartilagens em \"C\", abertas para trás; a parte posterior é fechada pelo músculo traqueal.",
+      "relacoes": "O esôfago fica logo atrás.",
+      "dica": ""
+    },
+    {
+      "id": "cartilagem-traqueal",
+      "nome": "Cartilagens traqueais (anéis)",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "lousa",
+      "localizacao": "Ao longo de toda a traqueia.",
+      "funcao": "Mantêm a traqueia sempre aberta.",
+      "caracteristicas": "Formato de \"C\" (letra C), abertas posteriormente.",
+      "relacoes": "Unidas entre si pelos ligamentos anulares.",
+      "dica": "Roteiro impresso: \"cartilagem traqueal (anéis)\"."
+    },
+    {
+      "id": "ligamento-anular",
+      "nome": "Ligamentos anulares",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "lousa",
+      "localizacao": "Entre uma cartilagem traqueal e outra.",
+      "funcao": "Unem as cartilagens e dão flexibilidade à traqueia.",
+      "caracteristicas": "Tecido fibroelástico.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "carina",
+      "nome": "Carina",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "slide",
+      "localizacao": "Na bifurcação da traqueia, entre os dois brônquios principais (aprox. T4–T5).",
+      "funcao": "Crista interna que separa a entrada dos dois brônquios; região muito sensível que desencadeia tosse.",
+      "caracteristicas": "Crista cartilagínea.",
+      "relacoes": "Vista na vista anterior e posterior do slide.",
+      "dica": "Fica no meio dos dois brônquios principais, onde a traqueia se bifurca."
+    },
+    {
+      "id": "bronquio-direito",
+      "nome": "Brônquio principal direito",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "lousa",
+      "localizacao": "Do lado direito da carina até o hilo do pulmão direito (porção extrapulmonar).",
+      "funcao": "Conduz ar ao pulmão direito.",
+      "caracteristicas": "Mais curto, mais largo (grosso) e mais vertical.",
+      "relacoes": "Por ser mais vertical e largo, corpos estranhos e material aspirado vão com mais frequência para o pulmão direito.",
+      "dica": "Atenção: no roteiro impresso os textos dos brônquios vieram trocados e foram corrigidos à mão com seta — o DIREITO é o mais curto e largo (grosso)."
+    },
+    {
+      "id": "bronquio-esquerdo",
+      "nome": "Brônquio principal esquerdo",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "lousa",
+      "localizacao": "Do lado esquerdo da carina até o hilo do pulmão esquerdo.",
+      "funcao": "Conduz ar ao pulmão esquerdo.",
+      "caracteristicas": "Mais fino, mais longo e mais horizontal.",
+      "relacoes": "Passa por baixo do arco da aorta.",
+      "dica": "Roteiro impresso (corrigido com seta): o ESQUERDO é o mais fino e longo."
+    },
+    {
+      "id": "arvore-bronquica",
+      "nome": "Árvore brônquica e bronquíolos",
+      "grupo": "Traqueia e brônquios",
+      "fonte": "slide",
+      "localizacao": "Dentro dos pulmões.",
+      "funcao": "Distribui o ar até os alvéolos.",
+      "caracteristicas": "Brônquios principais → lobares (3 à direita, 2 à esquerda) → segmentares → bronquíolos → bronquíolos terminais → bronquíolos respiratórios → alvéolos.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "apice-pulmao",
+      "nome": "Ápice do pulmão",
+      "grupo": "Pulmões",
+      "fonte": "slide",
+      "localizacao": "Topo do pulmão; sobe até a raiz do pescoço, acima da clavícula.",
+      "funcao": "Referência anatômica.",
+      "caracteristicas": "Arredondado.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "base-pulmao",
+      "nome": "Base do pulmão",
+      "grupo": "Pulmões",
+      "fonte": "slide",
+      "localizacao": "Parte de baixo do pulmão, apoiada sobre o diafragma.",
+      "funcao": "Acompanha os movimentos do diafragma na respiração.",
+      "caracteristicas": "Côncava (acompanha a cúpula do diafragma).",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "pulmao-direito",
+      "nome": "Pulmão direito",
+      "grupo": "Pulmões",
+      "fonte": "slide",
+      "localizacao": "À direita do mediastino.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "3 LOBOS (superior, médio, inferior) e 2 FISSURAS (oblíqua e horizontal). É mais curto e mais largo que o esquerdo.",
+      "relacoes": "Mais curto porque a cúpula direita do diafragma é mais alta (fígado embaixo).",
+      "dica": "O lobo médio é o menor lobo do pulmão direito."
+    },
+    {
+      "id": "pulmao-esquerdo",
+      "nome": "Pulmão esquerdo",
+      "grupo": "Pulmões",
+      "fonte": "lousa",
+      "localizacao": "À esquerda do mediastino, do lado do coração.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "2 LOBOS (superior e inferior), 1 fissura (oblíqua), incisura cardíaca e língula.",
+      "relacoes": "É menor por causa do espaço ocupado pelo coração (incisura cardíaca).",
+      "dica": ""
+    },
+    {
+      "id": "fissura-obliqua",
+      "nome": "Fissura oblíqua",
+      "grupo": "Pulmões",
+      "fonte": "slide",
+      "localizacao": "Nos dois pulmões, de trás/cima para frente/baixo.",
+      "funcao": "Separa o lobo inferior dos lobos de cima (superior no esquerdo; superior e médio no direito).",
+      "caracteristicas": "Presente nos DOIS pulmões.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "fissura-horizontal",
+      "nome": "Fissura horizontal",
+      "grupo": "Pulmões",
+      "fonte": "slide",
+      "localizacao": "Somente no pulmão direito.",
+      "funcao": "Separa o lobo superior do lobo médio.",
+      "caracteristicas": "Mais curta, horizontal.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "lingula",
+      "nome": "Língula",
+      "grupo": "Pulmões",
+      "fonte": "lousa",
+      "localizacao": "Parte inferior e anterior do lobo superior do pulmão ESQUERDO, abaixo da incisura cardíaca.",
+      "funcao": "Considerada correspondente ao lobo médio do pulmão direito.",
+      "caracteristicas": "Projeção em forma de \"linguinha\".",
+      "relacoes": "",
+      "dica": "Roteiro impresso: pulmão esquerdo — ver lobo superior, língula, lobo inferior e fissura oblíqua."
+    },
+    {
+      "id": "pleura",
+      "nome": "Pleura (parietal e visceral)",
+      "grupo": "Pulmões",
+      "fonte": "slide",
+      "localizacao": "Membrana serosa que envolve os pulmões e reveste a cavidade torácica.",
+      "funcao": "Permite que o pulmão deslize durante a respiração sem atrito e mantém o pulmão aderido à parede torácica.",
+      "caracteristicas": "Pleura parietal: em contato com as paredes da cavidade torácica e o mediastino. Pleura visceral: aderida ao tecido pulmonar. Entre elas, a cavidade pleural (com fina camada de líquido).",
+      "relacoes": "Recesso costodiafragmático: parte mais baixa da cavidade pleural.",
+      "dica": "Roteiro impresso: \"ver a pleura (caso esteja visível na peça)\"."
+    }
+  ],
+  "tabelas": [
+    {
+      "titulo": "Pulmão direito × pulmão esquerdo",
+      "fonte": "slide",
+      "colunas": [
+        "Característica",
+        "Pulmão direito",
+        "Pulmão esquerdo"
+      ],
+      "linhas": [
+        [
+          "Lobos",
+          "3 (superior, médio, inferior)",
+          "2 (superior e inferior)"
+        ],
+        [
+          "Fissuras",
+          "2 (oblíqua e horizontal)",
+          "1 (oblíqua)"
+        ],
+        [
+          "Língula",
+          "Não",
+          "Sim (no lobo superior)"
+        ],
+        [
+          "Incisura cardíaca",
+          "Não",
+          "Sim"
+        ],
+        [
+          "Formato",
+          "Mais curto e mais largo",
+          "Mais longo e mais estreito"
+        ]
+      ]
+    },
+    {
+      "titulo": "Brônquio principal direito × esquerdo",
+      "fonte": "lousa",
+      "colunas": [
+        "Característica",
+        "Direito",
+        "Esquerdo"
+      ],
+      "linhas": [
+        [
+          "Comprimento",
+          "Mais curto",
+          "Mais longo"
+        ],
+        [
+          "Calibre",
+          "Mais largo (grosso)",
+          "Mais fino"
+        ],
+        [
+          "Direção",
+          "Mais vertical",
+          "Mais horizontal"
+        ],
+        [
+          "Importância clínica",
+          "Mais frequente na aspiração de corpo estranho/alimento",
+          "Passa abaixo do arco da aorta"
+        ]
+      ]
+    },
+    {
+      "titulo": "Partes da faringe",
+      "fonte": "slide",
+      "colunas": [
+        "Parte",
+        "Localização",
+        "Função"
+      ],
+      "linhas": [
+        [
+          "Nasofaringe",
+          "Atrás da cavidade nasal, acima do palato mole",
+          "Respiratória"
+        ],
+        [
+          "Orofaringe",
+          "Atrás da boca / da língua",
+          "Ar e alimento"
+        ],
+        [
+          "Laringofaringe",
+          "Atrás da laringe, perto da epiglote",
+          "Ar e alimento (separação das vias)"
+        ]
+      ]
+    }
+  ],
+  "caracteristicas": [
+    {
+      "f": "slide",
+      "t": "Nariz externo e cavidade nasal com três conchas (A superior, B média, C inferior) e três meatos (superior, médio e inferior)."
+    },
+    {
+      "f": "slide",
+      "t": "Principais cartilagens da laringe destacadas: epiglote, cartilagem tireóidea e cartilagem cricóidea; abaixo, o início da traqueia."
+    },
+    {
+      "f": "slide",
+      "t": "Pulmão direito com 3 lobos e 2 fissuras; face anterior e face posterior dos pulmões; pleura parietal, visceral e recesso costodiafragmático."
+    },
+    {
+      "f": "slide",
+      "t": "O slide compara o pulmão esquerdo e o direito de um fumante (tecido escurecido pelo depósito de partículas)."
+    }
+  ],
+  "funcoes": [
+    {
+      "f": "slide",
+      "t": "Laringe: passagem de ar, produção do som (caixa de voz) e proteção das vias respiratórias contra alimentos e objetos."
+    },
+    {
+      "f": "complemento",
+      "t": "Cavidade nasal: filtrar, aquecer e umidificar o ar; olfação (região olfatória no teto da cavidade)."
+    },
+    {
+      "f": "complemento",
+      "t": "Pulmões: troca gasosa (O2 entra no sangue, CO2 sai) nos alvéolos."
+    }
+  ],
+  "fisiologia": [
+    {
+      "f": "complemento",
+      "t": "Inspiração: o diafragma contrai e desce, os músculos intercostais externos elevam as costelas, o tórax aumenta e o ar entra. Expiração em repouso: é passiva, pela retração elástica dos pulmões."
+    },
+    {
+      "f": "complemento",
+      "t": "Na fala, a expiração é controlada e prolongada: os músculos expiratórios (intercostais internos e abdominais) regulam a pressão de ar abaixo das pregas vocais (pressão subglótica)."
+    },
+    {
+      "f": "complemento",
+      "t": "Na deglutição ocorre uma breve pausa da respiração (apneia de deglutição), geralmente seguida de expiração, o que ajuda a proteger a via aérea."
+    }
+  ],
+  "relacoes": [
+    {
+      "f": "complemento",
+      "t": "Sistema digestório: faringe é comum às duas vias; o esôfago fica logo atrás da traqueia."
+    },
+    {
+      "f": "complemento",
+      "t": "Sistema cardiovascular: o coração fica entre os pulmões; artérias e veias pulmonares entram e saem pelo hilo."
+    },
+    {
+      "f": "complemento",
+      "t": "Sistema nervoso: o nervo frênico inerva o diafragma; o nervo vago inerva a laringe."
+    }
+  ],
+  "fonoaudiologia": [
+    {
+      "f": "complemento",
+      "t": "Voz: o ar expirado pelos pulmões é a fonte de energia da voz; a laringe (pregas vocais) transforma esse fluxo em som."
+    },
+    {
+      "f": "complemento",
+      "t": "Deglutição: epiglote, elevação da laringe e fechamento das pregas vocais protegem a via aérea. Falhas nesse mecanismo causam penetração/aspiração laríngea."
+    },
+    {
+      "f": "complemento",
+      "t": "Como o brônquio principal direito é mais curto, largo e vertical, o material aspirado tende a ir para o pulmão direito — por isso a pneumonia aspirativa é mais frequente desse lado."
+    },
+    {
+      "f": "complemento",
+      "t": "Respiração oral (por obstrução nasal, por exemplo) altera o crescimento facial, a postura da língua e as funções orofaciais — tema da motricidade orofacial."
+    },
+    {
+      "f": "complemento",
+      "t": "A tuba auditiva abre-se na nasofaringe: a relação nariz–faringe–orelha média explica por que alterações nasais podem afetar a audição."
+    }
+  ],
+  "aplicacoesClinicas": [
+    {
+      "f": "complemento",
+      "t": "Aspiração de corpo estranho: mais comum no brônquio principal direito."
+    },
+    {
+      "f": "complemento",
+      "t": "Derrame pleural: o líquido tende a se acumular no recesso costodiafragmático."
+    },
+    {
+      "f": "complemento",
+      "t": "Traqueostomia: abertura na parede anterior da traqueia, abaixo da cartilagem cricóidea; interfere na fala e na deglutição e envolve acompanhamento fonoaudiológico."
+    }
+  ],
+  "curiosidades": [
+    {
+      "f": "complemento",
+      "t": "As cartilagens em \"C\" são abertas para trás para que o esôfago, logo atrás, possa se expandir quando o alimento passa."
+    },
+    {
+      "f": "complemento",
+      "t": "O pulmão direito tem 10 segmentos broncopulmonares; o esquerdo, de 8 a 10, conforme a divisão considerada."
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "atencao",
+      "titulo": "Prova prática 2 (08/12)",
+      "texto": "Na prova prática só podem ser cobrados os componentes do roteiro impresso (lista do Roteiro da aula prática, abaixo). Orofaringe e cartilagens tireóidea/cricóidea aparecem nos slides, mas não estão nessa lista de respiratório."
+    },
+    {
+      "tipo": "divergencia",
+      "titulo": "Brônquios trocados no roteiro impresso",
+      "texto": "O texto impresso dizia \"direito — mais fino e longo\" e \"esquerdo — mais curto e largo\", e foi corrigido à mão com setas. O correto (e o que está nos livros) é: brônquio principal DIREITO mais curto, largo e vertical; ESQUERDO mais fino, longo e horizontal."
+    },
+    {
+      "tipo": "atencao",
+      "titulo": "Direito tem 3, esquerdo tem 2",
+      "texto": "Pulmão direito: 3 lobos e 2 fissuras (oblíqua + horizontal). Pulmão esquerdo: 2 lobos, 1 fissura (oblíqua) e a língula."
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Memorização dos brônquios",
+      "texto": "Direito = Curto, Calibroso e Caindo reto (vertical). É por onde o alimento aspirado costuma ir."
+    }
+  ],
+  "correcoesAnotacoes": [],
+  "roteiroPratica": [
+    {
+      "grupo": "Nariz e cavidade nasal",
+      "itens": [
+        "Ápice do nariz",
+        "Dorso do nariz",
+        "Asa do nariz",
+        "Conchas nasais",
+        "Meatos nasais",
+        "Septo nasal"
+      ]
+    },
+    {
+      "grupo": "Faringe e laringe",
+      "itens": [
+        "Nasofaringe",
+        "Laringofaringe",
+        "Epiglote"
+      ]
+    },
+    {
+      "grupo": "Traqueia e brônquios",
+      "itens": [
+        "Cartilagem traqueal (anéis)",
+        "Ligamento anular",
+        "Carina",
+        "Brônquio principal (extrapulmonar) direito — mais curto e largo",
+        "Brônquio principal (extrapulmonar) esquerdo — mais fino e longo"
+      ]
+    },
+    {
+      "grupo": "Pulmão direito",
+      "itens": [
+        "Ápice do pulmão",
+        "Base do pulmão",
+        "Lobo superior",
+        "Lobo médio",
+        "Lobo inferior",
+        "Fissura horizontal",
+        "Fissura oblíqua"
+      ]
+    },
+    {
+      "grupo": "Pulmão esquerdo",
+      "itens": [
+        "Ápice do pulmão",
+        "Base do pulmão",
+        "Lobo superior",
+        "Língula",
+        "Lobo inferior",
+        "Fissura oblíqua"
+      ]
+    },
+    {
+      "grupo": "Observação",
+      "itens": [
+        "Ver a pleura (caso esteja visível na peça da bancada)"
+      ]
+    }
+  ],
+  "resumo": [
+    "Faringe: ducto muscular que liga cavidade nasal, cavidade oral e laringe; partes naso, oro e laringofaringe.",
+    "Laringe: C4–C6; passagem de ar, produção do som e proteção da via aérea.",
+    "Cartilagens principais: epiglote, tireóidea e cricóidea.",
+    "Traqueia: C6 a T4–T5; cartilagens em \"C\" unidas por ligamentos anulares; bifurca-se na carina.",
+    "Brônquio direito: curto, largo, vertical. Esquerdo: longo, fino, horizontal.",
+    "Pulmão direito: 3 lobos + 2 fissuras. Esquerdo: 2 lobos + 1 fissura + língula.",
+    "Pleura parietal (parede) e visceral (pulmão); cavidade pleural entre elas."
+  ],
+  "memorizar": [
+    "Nariz externo: ápice (ponta), dorso (\"ponte\") e asas (laterais).",
+    "Conchas: superior, média e inferior; meato = espaço embaixo da concha.",
+    "Fissura horizontal só no pulmão direito.",
+    "Língula só no pulmão esquerdo.",
+    "Carina = bifurcação da traqueia."
+  ],
+  "perguntasRevisao": [
+    "Quais são as três partes da faringe e onde fica cada uma?",
+    "Quais são as três funções da laringe citadas no roteiro?",
+    "Entre quais vértebras se estende a traqueia?",
+    "O que é a carina?",
+    "Por que o material aspirado vai mais para o pulmão direito?",
+    "Cite três diferenças entre os pulmões direito e esquerdo.",
+    "Qual a diferença entre pleura parietal e visceral?"
+  ],
+  "referencias": [
+    {
+      "tipo": "aula",
+      "texto": "MEDEIROS, Mildred F. Roteiro 5 — Sistema respiratório: generalidades, e Roteiro para aula prática: Coração e Sistema respiratório (17/11/2026). Universidade Veiga de Almeida."
+    },
+    {
+      "tipo": "livro",
+      "texto": "MOORE, K. L.; DALLEY, A. F.; AGUR, A. M. R. Anatomia orientada para a clínica. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019."
+    },
+    {
+      "tipo": "livro",
+      "texto": "TORTORA, G. J.; DERRICKSON, B. Princípios de anatomia e fisiologia. 14. ed. Rio de Janeiro: Guanabara Koogan, 2016."
+    },
+    {
+      "tipo": "artigo",
+      "texto": "CHAUDHRY, R.; OMOLE, A. E.; BORDONI, B. Anatomy, Thorax, Lungs. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470197/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Anatomy, Thorax, Pleurae. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541079/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Physiology, Swallowing. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541071/"
+    }
+  ]
+}

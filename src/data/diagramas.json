@@ -1,0 +1,1835 @@
+{
+  "_comoEditar": "Esquemas didáticos (não estão em escala). Cada elemento clicável tem 'ref' = id de uma estrutura em data/conteudos/<sistema>.json — o texto exibido ao clicar vem de lá. 'forma' = path | ellipse | circle | rect; 'estilo' = area | linha | ponto | contorno. 'rotulo' = posição do nome no desenho. 'decoracao' = desenhos e textos não clicáveis. 'curto' = nome na aba da Anatomia visual.",
+  "diagramas": [
+    {
+      "id": "coracao-anterior",
+      "sistema": "cardiovascular",
+      "titulo": "Coração — vista anterior (esquema)",
+      "descricao": "Esquema simplificado da vista anterior. Lembre: o lado direito do coração aparece à esquerda da imagem.",
+      "viewBox": "-60 0 520 455",
+      "elementos": [
+        {
+          "ref": "pericardio",
+          "forma": "ellipse",
+          "estilo": "contorno",
+          "attrs": {
+            "cx": 222,
+            "cy": 250,
+            "rx": 195,
+            "ry": 190
+          },
+          "rotulo": {
+            "x": 30,
+            "y": 440,
+            "texto": "Pericárdio (contorno)",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "veia-cava-superior",
+          "forma": "rect",
+          "estilo": "area",
+          "attrs": {
+            "x": 92,
+            "y": 22,
+            "width": 36,
+            "height": 128,
+            "rx": 12
+          },
+          "rotulo": {
+            "x": 84,
+            "y": 40,
+            "texto": "V. cava superior",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "aorta",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 30,
+          "attrs": {
+            "d": "M178,205 L178,112 C178,52 290,42 304,104 L308,160"
+          },
+          "rotulo": {
+            "x": 248,
+            "y": 30,
+            "texto": "Aorta",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "atrio-direito",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 112,
+            "cy": 210,
+            "rx": 56,
+            "ry": 66
+          },
+          "rotulo": {
+            "x": 112,
+            "y": 214,
+            "texto": "AD",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "atrio-esquerdo",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 330,
+            "cy": 190,
+            "rx": 34,
+            "ry": 22
+          },
+          "rotulo": {
+            "x": 370,
+            "y": 168,
+            "texto": "AE (aurícula)",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "ventriculo-direito",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M140,258 C170,222 232,210 256,216 C286,284 296,362 288,422 C222,404 150,346 140,258 Z"
+          },
+          "rotulo": {
+            "x": 212,
+            "y": 320,
+            "texto": "VD",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "ventriculo-esquerdo",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M256,216 C306,204 372,234 360,326 C354,374 324,408 288,422 C296,362 286,284 256,216 Z"
+          },
+          "rotulo": {
+            "x": 318,
+            "y": 320,
+            "texto": "VE",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "tronco-pulmonar",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 26,
+          "attrs": {
+            "d": "M236,222 C236,168 252,138 292,126"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 120,
+            "texto": "Tronco pulmonar",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "septo-interventricular",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 3,
+          "tracejado": true,
+          "attrs": {
+            "d": "M256,216 C286,284 296,362 288,422"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 400,
+            "texto": "Septo (sulco IV)",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "apice",
+          "forma": "circle",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 288,
+            "cy": 422,
+            "r": 9
+          },
+          "rotulo": {
+            "x": 272,
+            "y": 445,
+            "texto": "Ápice",
+            "ancora": "end"
+          }
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "texto",
+          "x": -55,
+          "y": 300,
+          "texto": "lado DIREITO",
+          "classe": "lado"
+        },
+        {
+          "tipo": "texto",
+          "x": 455,
+          "y": 300,
+          "texto": "lado ESQUERDO",
+          "classe": "lado",
+          "ancora": "end"
+        }
+      ],
+      "curto": "Coração (externo)"
+    },
+    {
+      "id": "coracao-corte",
+      "sistema": "cardiovascular",
+      "curto": "Coração (corte)",
+      "titulo": "Coração — corte coronal, por dentro (esquema)",
+      "descricao": "As 4 câmaras abertas. Repare: endocárdio liso nos átrios e rugoso (trabéculas) nos ventrículos; miocárdio do VE bem mais espesso; cúspides presas às cordas tendíneas e aos músculos papilares.",
+      "viewBox": "-80 0 620 470",
+      "elementos": [
+        {
+          "ref": "miocardio",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M118,118 C70,135 58,245 100,325 C140,395 215,445 262,450 C330,428 400,335 395,240 C390,165 345,115 290,112 C235,106 175,103 118,118 Z"
+          },
+          "rotulo": {
+            "x": 402,
+            "y": 300,
+            "texto": "Miocárdio",
+            "ancora": "start"
+          },
+          "cor": "#be123c"
+        },
+        {
+          "ref": "atrio-direito",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M95,170 C95,132 150,122 186,136 L192,214 C160,226 104,220 95,170 Z"
+          },
+          "rotulo": {
+            "x": 140,
+            "y": 178,
+            "texto": "AD",
+            "ancora": "middle"
+          },
+          "cor": "#60a5fa"
+        },
+        {
+          "ref": "atrio-esquerdo",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M246,136 C282,120 342,126 348,165 C350,200 300,214 256,210 Z"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 172,
+            "texto": "AE",
+            "ancora": "middle"
+          },
+          "cor": "#f87171"
+        },
+        {
+          "ref": "ventriculo-direito",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M100,242 C118,226 172,226 204,232 L216,398 C174,382 112,322 100,242 Z"
+          },
+          "rotulo": {
+            "x": 150,
+            "y": 300,
+            "texto": "VD",
+            "ancora": "middle"
+          },
+          "cor": "#60a5fa"
+        },
+        {
+          "ref": "ventriculo-esquerdo",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M244,232 C268,226 310,230 330,245 C334,318 304,382 258,402 Z"
+          },
+          "rotulo": {
+            "x": 292,
+            "y": 300,
+            "texto": "VE",
+            "ancora": "middle"
+          },
+          "cor": "#f87171"
+        },
+        {
+          "ref": "septo-interventricular",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M204,232 L244,232 L258,402 L216,398 Z"
+          },
+          "rotulo": {
+            "x": 230,
+            "y": 465,
+            "texto": "Septo interventricular",
+            "ancora": "middle"
+          },
+          "cor": "#9f1239"
+        },
+        {
+          "ref": "cuspides",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M118,226 L136,262 L148,226 Z M154,226 L170,266 L186,226 Z"
+          },
+          "rotulo": {
+            "x": 56,
+            "y": 236,
+            "texto": "Cúspides (tricúspide)",
+            "ancora": "end"
+          },
+          "cor": "#fde68a"
+        },
+        {
+          "ref": "cuspides",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M256,222 L272,260 L284,222 Z M292,222 L305,258 L320,222 Z"
+          },
+          "rotulo": {
+            "x": 402,
+            "y": 226,
+            "texto": "Cúspides (mitral)",
+            "ancora": "start"
+          },
+          "cor": "#fde68a"
+        },
+        {
+          "ref": "cordas-tendineas",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M136,262 L148,322 M170,266 L160,322 M272,260 L284,330 M305,258 L296,330"
+          },
+          "rotulo": {
+            "x": 56,
+            "y": 290,
+            "texto": "Cordas tendíneas",
+            "ancora": "end"
+          },
+          "largura": 2,
+          "cor": "#facc15"
+        },
+        {
+          "ref": "musculos-papilares",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M138,352 L150,320 L166,352 Z M274,360 L290,328 L306,360 Z"
+          },
+          "rotulo": {
+            "x": 66,
+            "y": 356,
+            "texto": "Músculos papilares",
+            "ancora": "end"
+          },
+          "cor": "#fb7185"
+        },
+        {
+          "ref": "endocardio",
+          "forma": "path",
+          "estilo": "contorno",
+          "attrs": {
+            "d": "M246,136 C282,120 342,126 348,165 C350,200 300,214 256,210 Z"
+          },
+          "rotulo": {
+            "x": 400,
+            "y": 108,
+            "texto": "Endocárdio liso (átrio)",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "veia-cava-superior",
+          "forma": "rect",
+          "estilo": "area",
+          "attrs": {
+            "x": 112,
+            "y": 30,
+            "width": 34,
+            "height": 106,
+            "rx": 10
+          },
+          "rotulo": {
+            "x": 106,
+            "y": 46,
+            "texto": "V. cava superior",
+            "ancora": "end"
+          },
+          "cor": "#2563eb"
+        },
+        {
+          "ref": "aorta",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M226,232 L222,122 C220,60 300,40 322,90 L326,130"
+          },
+          "rotulo": {
+            "x": 270,
+            "y": 30,
+            "texto": "Aorta",
+            "ancora": "middle"
+          },
+          "largura": 26,
+          "cor": "#dc2626"
+        },
+        {
+          "ref": "veias-pulmonares",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M348,150 L425,140 M348,178 L425,186"
+          },
+          "rotulo": {
+            "x": 432,
+            "y": 166,
+            "texto": "Veias pulmonares",
+            "ancora": "start"
+          },
+          "largura": 9,
+          "cor": "#ef4444"
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "linhas",
+          "d": "M112,270 q8,-6 16,0 t16,0 M110,300 q8,-6 16,0 t16,0 M262,280 q8,-6 16,0 t16,0 M266,312 q8,-6 16,0 t16,0"
+        },
+        {
+          "tipo": "texto",
+          "x": -75,
+          "y": 18,
+          "texto": "lado DIREITO",
+          "classe": "lado"
+        },
+        {
+          "tipo": "texto",
+          "x": 535,
+          "y": 18,
+          "texto": "lado ESQUERDO",
+          "classe": "lado",
+          "ancora": "end"
+        }
+      ]
+    },
+    {
+      "id": "cabeca-sagital",
+      "sistema": "respiratorio",
+      "curto": "Cabeça (corte sagital)",
+      "titulo": "Cabeça e pescoço — corte sagital (esquema)",
+      "descricao": "Nariz, cavidade nasal (conchas e meatos), boca, faringe e o caminho do ar e do alimento. A face fica à esquerda. O septo nasal é a parede do meio: neste corte, um pouco lateral, ele foi retirado para mostrar as conchas.",
+      "viewBox": "-150 0 650 470",
+      "elementos": [
+        {
+          "ref": "septo-nasal",
+          "forma": "path",
+          "estilo": "contorno",
+          "attrs": {
+            "d": "M95,95 C140,82 220,88 262,106 L264,196 L92,198 C78,175 70,140 95,95 Z"
+          },
+          "rotulo": {
+            "x": 175,
+            "y": 78,
+            "texto": "Septo nasal (parede medial)",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "conchas-nasais",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M178,114 C202,106 226,110 238,123 C218,121 198,123 178,130 Z"
+          },
+          "cor": "#fb7185"
+        },
+        {
+          "ref": "conchas-nasais",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M142,136 C182,126 226,131 246,149 C212,146 176,149 142,156 Z"
+          },
+          "cor": "#fb7185"
+        },
+        {
+          "ref": "conchas-nasais",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M116,161 C166,151 226,156 254,173 C212,171 162,173 116,181 Z"
+          },
+          "rotulo": {
+            "x": 44,
+            "y": 134,
+            "texto": "Conchas nasais",
+            "ancora": "end"
+          },
+          "cor": "#fb7185"
+        },
+        {
+          "ref": "meatos-nasais",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M182,133 C206,128 222,130 238,136 M146,159 C186,152 226,156 248,162 M120,185 C166,178 220,179 254,186"
+          },
+          "rotulo": {
+            "x": 44,
+            "y": 154,
+            "texto": "Meatos (abaixo das conchas)",
+            "ancora": "end"
+          },
+          "largura": 3,
+          "tracejado": true
+        },
+        {
+          "ref": "dorso-nariz",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M96,96 L60,166"
+          },
+          "rotulo": {
+            "x": 44,
+            "y": 112,
+            "texto": "Dorso",
+            "ancora": "end"
+          },
+          "largura": 5
+        },
+        {
+          "ref": "apice-nariz",
+          "forma": "circle",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 56,
+            "cy": 172,
+            "r": 7
+          },
+          "rotulo": {
+            "x": 44,
+            "y": 176,
+            "texto": "Ápice",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "asa-nariz",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 78,
+            "cy": 186,
+            "rx": 14,
+            "ry": 9
+          },
+          "rotulo": {
+            "x": 44,
+            "y": 196,
+            "texto": "Asa",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "palato-duro",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M96,201 L242,199 L244,212 L98,214 Z"
+          },
+          "rotulo": {
+            "x": 172,
+            "y": 195,
+            "texto": "Palato duro",
+            "ancora": "middle"
+          },
+          "cor": "#f5f5f4"
+        },
+        {
+          "ref": "palato-mole",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M244,200 C268,205 284,226 286,256 C274,258 262,234 244,213 Z"
+          },
+          "rotulo": {
+            "x": 334,
+            "y": 222,
+            "texto": "Palato mole / úvula",
+            "ancora": "start"
+          },
+          "cor": "#fda4af"
+        },
+        {
+          "ref": "labios",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 80,
+            "cy": 222,
+            "rx": 14,
+            "ry": 9
+          },
+          "cor": "#fb7185"
+        },
+        {
+          "ref": "labios",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 82,
+            "cy": 250,
+            "rx": 14,
+            "ry": 9
+          },
+          "rotulo": {
+            "x": 58,
+            "y": 240,
+            "texto": "Lábios",
+            "ancora": "end"
+          },
+          "cor": "#fb7185"
+        },
+        {
+          "ref": "lingua",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M108,236 C150,220 232,224 264,254 C288,284 288,332 272,348 L242,348 C232,302 190,274 120,268 C104,262 98,246 108,236 Z"
+          },
+          "rotulo": {
+            "x": 185,
+            "y": 258,
+            "texto": "Língua",
+            "ancora": "middle"
+          },
+          "cor": "#f43f5e"
+        },
+        {
+          "ref": "nasofaringe",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M264,108 L314,116 L316,206 L264,204 Z"
+          },
+          "rotulo": {
+            "x": 334,
+            "y": 150,
+            "texto": "Nasofaringe",
+            "ancora": "start"
+          },
+          "cor": "#c4b5fd"
+        },
+        {
+          "ref": "orofaringe",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M288,206 L320,206 L322,300 L282,300 C294,270 294,236 288,206 Z"
+          },
+          "rotulo": {
+            "x": 334,
+            "y": 262,
+            "texto": "Orofaringe",
+            "ancora": "start"
+          },
+          "cor": "#a5b4fc"
+        },
+        {
+          "ref": "laringofaringe",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M292,300 L322,300 L324,386 L302,386 Z"
+          },
+          "rotulo": {
+            "x": 334,
+            "y": 340,
+            "texto": "Laringofaringe",
+            "ancora": "start"
+          },
+          "cor": "#93c5fd"
+        },
+        {
+          "ref": "epiglote",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M270,350 C262,324 268,300 284,293 C286,312 282,332 278,352 Z"
+          },
+          "rotulo": {
+            "x": 334,
+            "y": 300,
+            "texto": "Epiglote",
+            "ancora": "start"
+          },
+          "cor": "#fde68a"
+        },
+        {
+          "ref": "cartilagem-tireoide",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M236,350 L272,354 L274,382 L240,384 Z"
+          },
+          "rotulo": {
+            "x": 230,
+            "y": 372,
+            "texto": "Cart. tireóidea",
+            "ancora": "end"
+          },
+          "cor": "#e2e8f0"
+        },
+        {
+          "ref": "traqueia",
+          "forma": "rect",
+          "estilo": "area",
+          "attrs": {
+            "x": 246,
+            "y": 388,
+            "width": 40,
+            "height": 72,
+            "rx": 6
+          },
+          "rotulo": {
+            "x": 240,
+            "y": 430,
+            "texto": "Traqueia",
+            "ancora": "end"
+          },
+          "cor": "#bae6fd"
+        },
+        {
+          "ref": "esofago",
+          "forma": "rect",
+          "estilo": "area",
+          "attrs": {
+            "x": 298,
+            "y": 390,
+            "width": 26,
+            "height": 70,
+            "rx": 6
+          },
+          "rotulo": {
+            "x": 334,
+            "y": 430,
+            "texto": "Esôfago",
+            "ancora": "start"
+          },
+          "cor": "#fca5a5"
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "linhas",
+          "d": "M128,8 C100,36 92,68 96,94 M58,178 C62,190 68,196 76,201 M70,262 C72,292 92,312 122,320 C164,332 208,342 234,350 M446,120 L446,460 M452,214 H480 V246 H452 M452,256 H480 V288 H452 M452,298 H480 V330 H452 M452,340 H480 V372 H452 M452,382 H480 V414 H452"
+        },
+        {
+          "tipo": "linhas",
+          "d": "M254,394 H286 M254,406 H286 M254,418 H286 M254,430 H286 M254,442 H286"
+        },
+        {
+          "tipo": "texto",
+          "x": -140,
+          "y": 30,
+          "texto": "ANTERIOR (face)",
+          "classe": "lado"
+        },
+        {
+          "tipo": "texto",
+          "x": 495,
+          "y": 30,
+          "texto": "POSTERIOR",
+          "classe": "lado",
+          "ancora": "end"
+        },
+        {
+          "tipo": "texto",
+          "x": 498,
+          "y": 320,
+          "texto": "vértebras",
+          "classe": "lado",
+          "ancora": "end"
+        }
+      ]
+    },
+    {
+      "id": "arvore-respiratoria",
+      "sistema": "respiratorio",
+      "titulo": "Traqueia, brônquios e pulmões — vista anterior (esquema)",
+      "descricao": "Compare o brônquio direito (curto, largo, vertical) com o esquerdo (longo, fino, horizontal).",
+      "viewBox": "0 0 500 430",
+      "elementos": [
+        {
+          "ref": "lobo-sup-d",
+          "estrutura": "pulmao-direito",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M200,70 C150,60 85,110 70,170 L110,255 L212,250 C214,180 210,120 200,70 Z"
+          },
+          "rotulo": {
+            "x": 150,
+            "y": 160,
+            "texto": "Lobo superior",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "lobo-med-d",
+          "estrutura": "pulmao-direito",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M110,255 L212,250 C214,320 215,360 215,390 L180,392 Z"
+          },
+          "rotulo": {
+            "x": 186,
+            "y": 320,
+            "texto": "Lobo médio",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "lobo-inf-d",
+          "estrutura": "pulmao-direito",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M70,170 C55,220 45,300 50,330 C55,380 90,398 130,395 L180,392 L110,255 Z"
+          },
+          "rotulo": {
+            "x": 95,
+            "y": 330,
+            "texto": "Lobo inferior",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "lobo-sup-e",
+          "estrutura": "pulmao-esquerdo",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M300,70 C350,60 415,110 430,170 L360,320 L318,330 C335,300 335,250 292,228 C290,170 292,110 300,70 Z"
+          },
+          "rotulo": {
+            "x": 355,
+            "y": 170,
+            "texto": "Lobo superior",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "lingula",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M318,330 L360,320 L330,392 L302,392 C296,370 300,345 318,330 Z"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 412,
+            "texto": "Língula",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "lobo-inf-e",
+          "estrutura": "pulmao-esquerdo",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M430,170 C447,220 455,300 450,330 C445,380 410,398 370,395 L330,392 L360,320 Z"
+          },
+          "rotulo": {
+            "x": 405,
+            "y": 320,
+            "texto": "Lobo inferior",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "fissura-obliqua",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 3,
+          "tracejado": true,
+          "attrs": {
+            "d": "M70,170 L180,392 M430,170 L330,392"
+          },
+          "rotulo": {
+            "x": 60,
+            "y": 165,
+            "texto": "F. oblíqua",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "fissura-horizontal",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 3,
+          "tracejado": true,
+          "attrs": {
+            "d": "M110,255 L212,250"
+          },
+          "rotulo": {
+            "x": 40,
+            "y": 262,
+            "texto": "F. horizontal",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "traqueia",
+          "forma": "rect",
+          "estilo": "area",
+          "attrs": {
+            "x": 236,
+            "y": 18,
+            "width": 28,
+            "height": 130,
+            "rx": 8
+          },
+          "rotulo": {
+            "x": 272,
+            "y": 40,
+            "texto": "Traqueia",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "bronquio-direito",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 18,
+          "attrs": {
+            "d": "M244,150 L200,205"
+          },
+          "rotulo": {
+            "x": 196,
+            "y": 228,
+            "texto": "Brônquio D",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "bronquio-esquerdo",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 11,
+          "attrs": {
+            "d": "M256,150 C280,162 305,172 335,186"
+          },
+          "rotulo": {
+            "x": 340,
+            "y": 206,
+            "texto": "Brônquio E",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "carina",
+          "forma": "circle",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 250,
+            "cy": 152,
+            "r": 7
+          },
+          "rotulo": {
+            "x": 250,
+            "y": 176,
+            "texto": "Carina",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "apice-pulmao",
+          "forma": "circle",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 165,
+            "cy": 70,
+            "r": 7
+          },
+          "rotulo": {
+            "x": 158,
+            "y": 56,
+            "texto": "Ápice",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "base-pulmao",
+          "forma": "circle",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 410,
+            "cy": 393,
+            "r": 7
+          },
+          "rotulo": {
+            "x": 420,
+            "y": 418,
+            "texto": "Base",
+            "ancora": "start"
+          }
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "linhas",
+          "d": "M236,35 H264 M236,52 H264 M236,69 H264 M236,86 H264 M236,103 H264 M236,120 H264 M236,137 H264"
+        },
+        {
+          "tipo": "texto",
+          "x": 130,
+          "y": 20,
+          "texto": "PULMÃO DIREITO",
+          "classe": "lado",
+          "ancora": "middle"
+        },
+        {
+          "tipo": "texto",
+          "x": 380,
+          "y": 20,
+          "texto": "PULMÃO ESQUERDO",
+          "classe": "lado",
+          "ancora": "middle"
+        }
+      ],
+      "curto": "Pulmões e brônquios"
+    },
+    {
+      "id": "estomago",
+      "sistema": "digestorio",
+      "titulo": "Estômago e duodeno — vista anterior (esquema)",
+      "descricao": "Cárdia = entrada; piloro = saída. A curvatura menor é a margem côncava; a maior, a convexa.",
+      "viewBox": "0 0 420 380",
+      "elementos": [
+        {
+          "ref": "fundo-gastrico",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M178,100 C172,48 300,28 322,96 L202,116 Z"
+          },
+          "rotulo": {
+            "x": 255,
+            "y": 82,
+            "texto": "Fundo",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "corpo-gastrico",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M202,116 L322,96 C346,160 336,232 300,270 L210,258 C216,200 206,150 202,116 Z"
+          },
+          "rotulo": {
+            "x": 290,
+            "y": 180,
+            "texto": "Corpo",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "piloro",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M210,258 L300,270 C262,320 172,322 126,276 L118,248 C150,252 192,250 210,258 Z"
+          },
+          "rotulo": {
+            "x": 200,
+            "y": 292,
+            "texto": "Parte pilórica",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "pregas-gastricas",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 3,
+          "attrs": {
+            "d": "M236,135 q10,15 0,30 q-10,15 0,30 q10,15 0,30 M262,128 q10,15 0,30 q-10,15 0,30 q10,15 0,30 q-10,15 0,30 M288,124 q10,15 0,30 q-10,15 0,30 q10,15 0,30"
+          },
+          "rotulo": {
+            "x": 345,
+            "y": 145,
+            "texto": "Pregas gástricas",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "curvatura-menor",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 5,
+          "attrs": {
+            "d": "M190,112 C205,160 212,226 194,246 C168,256 142,250 122,250"
+          },
+          "rotulo": {
+            "x": 150,
+            "y": 200,
+            "texto": "Curvatura menor",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "curvatura-maior",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 5,
+          "attrs": {
+            "d": "M322,96 C346,160 336,232 300,270 C262,320 172,322 126,276"
+          },
+          "rotulo": {
+            "x": 330,
+            "y": 300,
+            "texto": "Curvatura maior",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "esofago",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 24,
+          "attrs": {
+            "d": "M150,8 L172,94"
+          },
+          "rotulo": {
+            "x": 140,
+            "y": 30,
+            "texto": "Esôfago",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "cardia",
+          "forma": "circle",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 182,
+            "cy": 104,
+            "r": 11
+          },
+          "rotulo": {
+            "x": 168,
+            "y": 128,
+            "texto": "Cárdia",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "duodeno",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 20,
+          "attrs": {
+            "d": "M108,262 C72,266 60,302 80,332 C100,352 150,348 172,338"
+          },
+          "rotulo": {
+            "x": 50,
+            "y": 300,
+            "texto": "Duodeno",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "piloro",
+          "forma": "ellipse",
+          "estilo": "ponto",
+          "attrs": {
+            "cx": 116,
+            "cy": 260,
+            "rx": 9,
+            "ry": 15
+          },
+          "rotulo": {
+            "x": 100,
+            "y": 238,
+            "texto": "Piloro",
+            "ancora": "end"
+          }
+        }
+      ],
+      "decoracao": [],
+      "curto": "Estômago"
+    },
+    {
+      "id": "intestinos",
+      "sistema": "digestorio",
+      "titulo": "Intestino grosso e delgado — vista anterior (esquema)",
+      "descricao": "Ordem do intestino grosso: ascendente → transverso → descendente → sigmoide → reto. Atenção aos lados do corpo!",
+      "viewBox": "-10 0 480 430",
+      "elementos": [
+        {
+          "ref": "jejuno",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 262,
+            "cy": 200,
+            "rx": 72,
+            "ry": 52
+          },
+          "rotulo": {
+            "x": 262,
+            "y": 204,
+            "texto": "Jejuno",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "ileo",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 180,
+            "cy": 282,
+            "rx": 62,
+            "ry": 40
+          },
+          "rotulo": {
+            "x": 186,
+            "y": 286,
+            "texto": "Íleo",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "ileo",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 12,
+          "attrs": {
+            "d": "M124,298 C112,308 108,322 104,332"
+          }
+        },
+        {
+          "ref": "colon-ascendente",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 34,
+          "attrs": {
+            "d": "M90,322 L90,100"
+          },
+          "rotulo": {
+            "x": 66,
+            "y": 220,
+            "texto": "Ascendente",
+            "ancora": "end",
+            "vertical": true
+          }
+        },
+        {
+          "ref": "colon-transverso",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 34,
+          "attrs": {
+            "d": "M100,84 C170,114 272,114 346,84"
+          },
+          "rotulo": {
+            "x": 222,
+            "y": 70,
+            "texto": "Transverso",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "colon-descendente",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 30,
+          "attrs": {
+            "d": "M356,98 L356,300"
+          },
+          "rotulo": {
+            "x": 382,
+            "y": 200,
+            "texto": "Descendente",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "colon-sigmoide",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 24,
+          "attrs": {
+            "d": "M356,312 C352,362 302,352 254,332 C226,322 218,348 222,366"
+          },
+          "rotulo": {
+            "x": 330,
+            "y": 375,
+            "texto": "Sigmoide",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "reto",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 26,
+          "attrs": {
+            "d": "M222,368 L222,414"
+          },
+          "rotulo": {
+            "x": 240,
+            "y": 410,
+            "texto": "Reto",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "ceco",
+          "forma": "circle",
+          "estilo": "area",
+          "attrs": {
+            "cx": 90,
+            "cy": 346,
+            "r": 27
+          },
+          "rotulo": {
+            "x": 125,
+            "y": 362,
+            "texto": "Ceco",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "apendice",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 7,
+          "attrs": {
+            "d": "M80,370 C70,394 84,406 98,412"
+          },
+          "rotulo": {
+            "x": 60,
+            "y": 405,
+            "texto": "Apêndice",
+            "ancora": "end"
+          }
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "texto",
+          "x": 20,
+          "y": 30,
+          "texto": "DIREITA do corpo",
+          "classe": "lado"
+        },
+        {
+          "tipo": "texto",
+          "x": 420,
+          "y": 30,
+          "texto": "ESQUERDA do corpo",
+          "classe": "lado",
+          "ancora": "end"
+        }
+      ],
+      "curto": "Intestinos"
+    },
+    {
+      "id": "rim-corte",
+      "sistema": "urinario",
+      "titulo": "Rim — corte frontal (esquema)",
+      "descricao": "Estruturas da lousa de 01/12. Hilo = região (por onde passam artéria, veia e pelve renal); pelve = estrutura.",
+      "viewBox": "-20 0 480 425",
+      "elementos": [
+        {
+          "ref": "capsula-renal",
+          "forma": "path",
+          "estilo": "contorno",
+          "attrs": {
+            "d": "M250,30 C110,25 50,120 60,215 C70,320 140,395 250,390 C330,386 380,340 360,300 C340,265 300,262 300,215 C300,170 340,165 360,130 C385,80 330,32 250,30 Z"
+          },
+          "rotulo": {
+            "x": 75,
+            "y": 60,
+            "texto": "Cápsula renal",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "cortex-medula",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M250,44 C125,40 72,125 80,215 C88,312 150,378 250,376 C318,373 356,338 342,306 C325,274 284,268 284,215 C284,162 325,160 344,126 C364,86 318,46 250,44 Z"
+          },
+          "rotulo": {
+            "x": 105,
+            "y": 215,
+            "texto": "Córtex",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "piramides",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M132,92 L205,66 L224,150 Z M90,165 L116,112 L214,188 Z M90,265 L116,318 L214,242 Z M132,338 L205,364 L224,280 Z"
+          },
+          "rotulo": {
+            "x": 165,
+            "y": 58,
+            "texto": "Pirâmides renais",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "calices-pelve",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M222,150 C228,165 232,175 240,185 L215,190 C228,200 240,205 255,205 L300,205 L300,225 L255,225 C240,225 228,230 215,240 L240,245 C232,255 228,265 222,280 C245,272 262,255 270,240 L300,232 L300,198 L270,190 C262,175 245,158 222,150 Z"
+          },
+          "rotulo": {
+            "x": 250,
+            "y": 168,
+            "texto": "Cálices menor/maior",
+            "ancora": "middle"
+          },
+          "cor": "#eab308"
+        },
+        {
+          "ref": "hilo-renal",
+          "forma": "ellipse",
+          "estilo": "contorno",
+          "attrs": {
+            "cx": 318,
+            "cy": 215,
+            "rx": 34,
+            "ry": 55
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 120,
+            "texto": "Hilo renal (região)",
+            "ancora": "start"
+          }
+        },
+        {
+          "ref": "arteria-renal",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 10,
+          "attrs": {
+            "d": "M300,200 C340,195 380,190 440,186"
+          },
+          "rotulo": {
+            "x": 445,
+            "y": 180,
+            "texto": "A. renal",
+            "ancora": "end"
+          },
+          "cor": "#dc2626"
+        },
+        {
+          "ref": "veia-renal",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 12,
+          "attrs": {
+            "d": "M300,178 C340,172 385,165 440,160"
+          },
+          "rotulo": {
+            "x": 445,
+            "y": 154,
+            "texto": "V. renal",
+            "ancora": "end"
+          },
+          "cor": "#2563eb"
+        },
+        {
+          "ref": "ureteres",
+          "forma": "path",
+          "estilo": "linha",
+          "largura": 14,
+          "attrs": {
+            "d": "M300,225 C330,240 345,280 350,330 L355,410"
+          },
+          "rotulo": {
+            "x": 368,
+            "y": 385,
+            "texto": "Ureter",
+            "ancora": "start"
+          },
+          "cor": "#b8956a"
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "texto",
+          "x": -15,
+          "y": 418,
+          "texto": "Pelve renal: parte larga que vira ureter no hilo",
+          "classe": "lado"
+        }
+      ],
+      "curto": "Rim (corte)"
+    },
+    {
+      "id": "genital-masculino-sagital",
+      "sistema": "reprodutor",
+      "curto": "Genital masculino (corte)",
+      "titulo": "Pelve masculina — corte sagital (esquema)",
+      "descricao": "Itens da lousa de 01/12: próstata, escroto, testículo, epidídimo, ducto deferente, vesícula seminal, glande, corpo do pênis, corpos cavernoso e esponjoso e as uretras prostática, membranosa e esponjosa. Frente à esquerda.",
+      "viewBox": "-70 0 550 450",
+      "elementos": [
+        {
+          "ref": "bexiga",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M150,92 C150,50 252,46 262,96 C268,140 236,170 202,172 C166,170 150,136 150,92 Z"
+          },
+          "rotulo": {
+            "x": 205,
+            "y": 112,
+            "texto": "Bexiga urinária",
+            "ancora": "middle"
+          },
+          "cor": "#fcd34d"
+        },
+        {
+          "ref": "vesicula-seminal",
+          "forma": "path",
+          "estilo": "area",
+          "attrs": {
+            "d": "M264,118 C290,112 300,140 290,166 C280,178 260,172 256,150 Z"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 120,
+            "texto": "Vesícula seminal",
+            "ancora": "start"
+          },
+          "cor": "#a3e635"
+        },
+        {
+          "ref": "prostata",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 206,
+            "cy": 196,
+            "rx": 27,
+            "ry": 20
+          },
+          "rotulo": {
+            "x": 240,
+            "y": 214,
+            "texto": "Próstata",
+            "ancora": "start"
+          },
+          "cor": "#fb923c"
+        },
+        {
+          "ref": "corpo-penis",
+          "forma": "path",
+          "estilo": "contorno",
+          "attrs": {
+            "d": "M216,224 C180,240 124,276 90,320 L104,354 C138,314 182,284 216,268 Z"
+          },
+          "rotulo": {
+            "x": 92,
+            "y": 252,
+            "texto": "Corpo do pênis",
+            "ancora": "end"
+          }
+        },
+        {
+          "ref": "corpos-cavernosos",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M204,232 C172,250 132,280 106,316"
+          },
+          "rotulo": {
+            "x": 92,
+            "y": 272,
+            "texto": "Corpo cavernoso",
+            "ancora": "end"
+          },
+          "largura": 22,
+          "cor": "#c084fc"
+        },
+        {
+          "ref": "corpo-esponjoso",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M200,256 C176,272 142,298 114,334"
+          },
+          "rotulo": {
+            "x": 92,
+            "y": 300,
+            "texto": "Corpo esponjoso",
+            "ancora": "end"
+          },
+          "largura": 13,
+          "cor": "#f472b6"
+        },
+        {
+          "ref": "uretra-esponjosa",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M199,244 C176,266 142,294 104,342"
+          },
+          "rotulo": {
+            "x": 92,
+            "y": 318,
+            "texto": "Uretra esponjosa",
+            "ancora": "end"
+          },
+          "largura": 3,
+          "cor": "#facc15"
+        },
+        {
+          "ref": "glande",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 98,
+            "cy": 342,
+            "rx": 18,
+            "ry": 14
+          },
+          "rotulo": {
+            "x": 78,
+            "y": 368,
+            "texto": "Glande",
+            "ancora": "end"
+          },
+          "cor": "#f9a8d4"
+        },
+        {
+          "ref": "uretra-prostatica",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M202,172 L205,216"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 196,
+            "texto": "Uretra prostática",
+            "ancora": "start"
+          },
+          "largura": 5,
+          "cor": "#facc15"
+        },
+        {
+          "ref": "uretra-membranosa",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M205,216 L200,244"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 236,
+            "texto": "Uretra membranosa",
+            "ancora": "start"
+          },
+          "largura": 5,
+          "cor": "#eab308"
+        },
+        {
+          "ref": "ducto-ejaculatorio",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M262,166 L224,196"
+          },
+          "rotulo": {
+            "x": 300,
+            "y": 180,
+            "texto": "Ducto ejaculatório",
+            "ancora": "start"
+          },
+          "largura": 4,
+          "cor": "#65a30d"
+        },
+        {
+          "ref": "ducto-deferente",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M196,350 C150,312 122,236 136,162 C150,96 232,38 276,98 C288,124 272,158 244,182"
+          },
+          "rotulo": {
+            "x": 110,
+            "y": 70,
+            "texto": "Ducto deferente",
+            "ancora": "end"
+          },
+          "largura": 5,
+          "cor": "#0ea5e9"
+        },
+        {
+          "ref": "escroto",
+          "forma": "ellipse",
+          "estilo": "contorno",
+          "attrs": {
+            "cx": 196,
+            "cy": 376,
+            "rx": 46,
+            "ry": 44
+          },
+          "rotulo": {
+            "x": 196,
+            "y": 440,
+            "texto": "Escroto",
+            "ancora": "middle"
+          }
+        },
+        {
+          "ref": "testiculos",
+          "forma": "ellipse",
+          "estilo": "area",
+          "attrs": {
+            "cx": 190,
+            "cy": 378,
+            "rx": 22,
+            "ry": 28
+          },
+          "rotulo": {
+            "x": 150,
+            "y": 400,
+            "texto": "Testículo",
+            "ancora": "end"
+          },
+          "cor": "#fef08a"
+        },
+        {
+          "ref": "epididimo",
+          "forma": "path",
+          "estilo": "linha",
+          "attrs": {
+            "d": "M210,352 C226,358 228,390 214,404"
+          },
+          "rotulo": {
+            "x": 240,
+            "y": 390,
+            "texto": "Epidídimo",
+            "ancora": "start"
+          },
+          "largura": 9,
+          "cor": "#ca8a04"
+        }
+      ],
+      "decoracao": [
+        {
+          "tipo": "linhas",
+          "d": "M112,148 C100,170 104,196 120,208 M340,40 C372,120 362,250 312,306"
+        },
+        {
+          "tipo": "texto",
+          "x": 96,
+          "y": 182,
+          "texto": "púbis",
+          "classe": "lado",
+          "ancora": "end"
+        },
+        {
+          "tipo": "texto",
+          "x": 346,
+          "y": 40,
+          "texto": "reto",
+          "classe": "lado",
+          "ancora": "start"
+        },
+        {
+          "tipo": "texto",
+          "x": -64,
+          "y": 24,
+          "texto": "ANTERIOR",
+          "classe": "lado"
+        },
+        {
+          "tipo": "texto",
+          "x": 475,
+          "y": 24,
+          "texto": "POSTERIOR",
+          "classe": "lado",
+          "ancora": "end"
+        }
+      ]
+    }
+  ],
+  "estruturasExtras": {
+    "lobo-sup-d": {
+      "nome": "Lobo superior do pulmão direito",
+      "localizacao": "Parte de cima do pulmão direito, acima da fissura horizontal.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "Separado do lobo médio pela fissura horizontal e do inferior pela oblíqua.",
+      "relacoes": "Contém o ápice."
+    },
+    "lobo-med-d": {
+      "nome": "Lobo médio do pulmão direito",
+      "localizacao": "Parte anterior e inferior, entre as fissuras horizontal e oblíqua.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "É o menor lobo do pulmão direito.",
+      "relacoes": "Só existe no pulmão direito."
+    },
+    "lobo-inf-d": {
+      "nome": "Lobo inferior do pulmão direito",
+      "localizacao": "Parte posterior e inferior, abaixo da fissura oblíqua.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "Forma a maior parte da base.",
+      "relacoes": "Apoia-se no diafragma."
+    },
+    "lobo-sup-e": {
+      "nome": "Lobo superior do pulmão esquerdo",
+      "localizacao": "Acima/à frente da fissura oblíqua.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "Apresenta a incisura cardíaca e a língula.",
+      "relacoes": "Relaciona-se com o coração."
+    },
+    "lobo-inf-e": {
+      "nome": "Lobo inferior do pulmão esquerdo",
+      "localizacao": "Abaixo/atrás da fissura oblíqua.",
+      "funcao": "Troca gasosa.",
+      "caracteristicas": "Forma a maior parte da base do pulmão esquerdo.",
+      "relacoes": "Apoia-se no diafragma."
+    }
+  }
+}

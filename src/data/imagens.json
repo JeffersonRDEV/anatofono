@@ -1,0 +1,778 @@
+{
+  "_comoEditar": "Imagens dos slides da professora (geradas a partir dos PDFs em public/slides). Cada item: 'arquivo' (em public/), 'slide' (número no PDF), 'titulo', 'descricao' e 'estruturas' (ids de estruturas em data/conteudos que aparecem na imagem — elas ganham o botão 'Ver no slide').",
+  "imagens": [
+    {
+      "id": "cardiovascular-s02",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-02.jpg",
+      "slide": 2,
+      "titulo": "Informações gerais",
+      "descricao": "O sistema cardiovascular é composto por coração, vasos sanguíneos (artérias, capilares sanguíneos e veias) e sangue.",
+      "estruturas": []
+    },
+    {
+      "id": "cardiovascular-s03",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-03.jpg",
+      "slide": 3,
+      "titulo": "Circulação sanguínea: pequena e grande",
+      "descricao": "Esquema das duas circulações simultâneas: a pulmonar (pequena), entre coração e pulmões, e a sistêmica (grande), entre coração e o corpo. Bolinhas vermelhas = O2; azuis = CO2.",
+      "estruturas": [
+        "arterias-pulmonares",
+        "veias-pulmonares",
+        "aorta"
+      ]
+    },
+    {
+      "id": "cardiovascular-s04",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-04.jpg",
+      "slide": 4,
+      "titulo": "Vasos sanguíneos",
+      "descricao": "Artérias levam o sangue do coração à periferia; veias trazem de volta (com valvas); capilares, só vistos ao microscópio, fazem a troca de O2, CO2 e outras substâncias com os tecidos.",
+      "estruturas": []
+    },
+    {
+      "id": "cardiovascular-s05",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-05.jpg",
+      "slide": 5,
+      "titulo": "Classificação quanto ao calibre",
+      "descricao": "Artérias de grande → médio → pequeno calibre → arteríolas → capilares; capilares → vênulas → veias de pequeno → médio → grande calibre.",
+      "estruturas": []
+    },
+    {
+      "id": "cardiovascular-s06",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-06.jpg",
+      "slide": 6,
+      "titulo": "Forma e localização (mediastino)",
+      "descricao": "O coração (C) fica no mediastino, entre o pulmão direito (PD) e o pulmão esquerdo (PE), apoiado sobre o músculo diafragma.",
+      "estruturas": [
+        "apice",
+        "pericardio"
+      ]
+    },
+    {
+      "id": "cardiovascular-s07",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-07.jpg",
+      "slide": 7,
+      "titulo": "Anatomia externa: ápice, base e faces",
+      "descricao": "Ápice, base e faces esternocostal, diafragmática e pulmonar, em vista lateral e vista anterior, com o coração apoiado no diafragma.",
+      "estruturas": [
+        "apice",
+        "base",
+        "faces"
+      ]
+    },
+    {
+      "id": "cardiovascular-s08",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-08.jpg",
+      "slide": 8,
+      "titulo": "Pericárdio",
+      "descricao": "Coração envolvido pelo pericárdio, com detalhe do líquido pericárdico entre as lâminas.",
+      "estruturas": [
+        "pericardio"
+      ]
+    },
+    {
+      "id": "cardiovascular-s09",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-09.jpg",
+      "slide": 9,
+      "titulo": "Camadas da parede cardíaca",
+      "descricao": "Parede cardíaca: saco fibroso, folheto parietal, cavidade pericárdica, epicárdio (Epi), miocárdio (Mio) e endocárdio (Endo).",
+      "estruturas": [
+        "pericardio",
+        "epicardio",
+        "miocardio",
+        "endocardio"
+      ]
+    },
+    {
+      "id": "cardiovascular-s10",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-10.jpg",
+      "slide": 10,
+      "titulo": "Anatomia externa — vista anterior detalhada",
+      "descricao": "Veia cava superior e inferior, artéria pulmonar direita e esquerda, aorta (parte ascendente e arco), tronco pulmonar, veias pulmonares direitas e esquerdas, átrio direito, átrio esquerdo (aurícula), ventrículos direito e esquerdo, artérias coronárias e ápice.",
+      "estruturas": [
+        "veia-cava-superior",
+        "veia-cava-inferior",
+        "aorta",
+        "tronco-pulmonar",
+        "arterias-pulmonares",
+        "veias-pulmonares",
+        "atrio-direito",
+        "atrio-esquerdo",
+        "ventriculo-direito",
+        "ventriculo-esquerdo",
+        "apice"
+      ]
+    },
+    {
+      "id": "cardiovascular-s11",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-11.jpg",
+      "slide": 11,
+      "titulo": "Anatomia interna — corte coronal",
+      "descricao": "AD, AE, VD e VE; artéria aorta, tronco pulmonar, artérias pulmonares, veias cavas e veias pulmonares; valvas tricúspide, mitral, pulmonar e aórtica; septo interventricular, cordas tendíneas, trabéculas, miocárdio e epicárdio.",
+      "estruturas": [
+        "atrio-direito",
+        "atrio-esquerdo",
+        "ventriculo-direito",
+        "ventriculo-esquerdo",
+        "septo-interventricular",
+        "cuspides",
+        "cordas-tendineas",
+        "musculos-papilares",
+        "miocardio",
+        "endocardio"
+      ]
+    },
+    {
+      "id": "cardiovascular-s12",
+      "sistema": "cardiovascular",
+      "arquivo": "slides/img/coracao/slide-12.jpg",
+      "slide": 12,
+      "titulo": "Anatomia do coração — resumo",
+      "descricao": "Vista anterior e corte coronal simplificado: veia cava superior, aorta, artéria pulmonar, átrio direito, átrio esquerdo, ventrículo direito e ventrículo esquerdo.",
+      "estruturas": [
+        "veia-cava-superior",
+        "aorta",
+        "arterias-pulmonares",
+        "atrio-direito",
+        "atrio-esquerdo",
+        "ventriculo-direito",
+        "ventriculo-esquerdo"
+      ]
+    },
+    {
+      "id": "respiratorio-s02",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-02.jpg",
+      "slide": 2,
+      "titulo": "Visão geral do sistema respiratório",
+      "descricao": "Cavidade nasal, faringe, laringe, traqueia, brônquios, bronquíolos, alvéolos, pleura e pulmões com lobos superior, médio e inferior.",
+      "estruturas": [
+        "traqueia",
+        "pulmao-direito",
+        "pleura",
+        "arvore-bronquica"
+      ]
+    },
+    {
+      "id": "respiratorio-s03",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-03.jpg",
+      "slide": 3,
+      "titulo": "Nariz externo",
+      "descricao": "Raiz, dorso e ápice do nariz, narina, septo nasal e asa do nariz.",
+      "estruturas": [
+        "apice-nariz",
+        "dorso-nariz",
+        "asa-nariz",
+        "septo-nasal"
+      ]
+    },
+    {
+      "id": "respiratorio-s04",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-04.jpg",
+      "slide": 4,
+      "titulo": "Cavidade nasal — parede lateral direita",
+      "descricao": "Raiz do nariz (osso nasal), vestíbulo do nariz, vibrissas (pelos), nervo olfatório no teto e recesso faríngeo.",
+      "estruturas": [
+        "conchas-nasais"
+      ]
+    },
+    {
+      "id": "respiratorio-s05",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-05.jpg",
+      "slide": 5,
+      "titulo": "Conchas e meatos nasais",
+      "descricao": "A = concha nasal superior, B = média, C = inferior. Asteriscos: meato nasal superior, médio e inferior (abaixo de cada concha). Destaque da nasofaringe, atrás da cavidade nasal.",
+      "estruturas": [
+        "conchas-nasais",
+        "meatos-nasais",
+        "nasofaringe"
+      ]
+    },
+    {
+      "id": "respiratorio-s06",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-06.jpg",
+      "slide": 6,
+      "titulo": "Cavidade nasal — vista medial",
+      "descricao": "Seios frontal e esfenoidal, vestíbulo e vibrissas, conchas, meatos superior, médio e inferior, parte nasal da faringe e óstio faríngeo da tuba auditiva.",
+      "estruturas": [
+        "conchas-nasais",
+        "meatos-nasais",
+        "nasofaringe"
+      ]
+    },
+    {
+      "id": "respiratorio-s07",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-07.jpg",
+      "slide": 7,
+      "titulo": "Faringe",
+      "descricao": "Ducto muscular que conecta cavidade nasal, cavidade oral e laringe. Partes: nasofaringe, orofaringe e laringofaringe; abaixo seguem esôfago (atrás) e laringe/traqueia (à frente).",
+      "estruturas": [
+        "nasofaringe",
+        "orofaringe",
+        "laringofaringe"
+      ]
+    },
+    {
+      "id": "respiratorio-s08",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-08.jpg",
+      "slide": 8,
+      "titulo": "Laringe: localização",
+      "descricao": "Órgão curto que conecta a faringe com a traqueia, na linha mediana do pescoço diante de C4–C6. Indicadas a cartilagem tireóidea e a cricóidea.",
+      "estruturas": [
+        "cartilagem-tireoide",
+        "cartilagem-cricoide"
+      ]
+    },
+    {
+      "id": "respiratorio-s09",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-09.jpg",
+      "slide": 9,
+      "titulo": "Laringe: funções",
+      "descricao": "Passagem do ar, produção do som (caixa de voz) e proteção das vias aéreas. Vista posterior das cartilagens e pregas vocais vistas de cima.",
+      "estruturas": [
+        "epiglote"
+      ]
+    },
+    {
+      "id": "respiratorio-s11",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-11.jpg",
+      "slide": 11,
+      "titulo": "Cartilagens da laringe — secção sagital",
+      "descricao": "Principais cartilagens: epiglote, cartilagem tireóidea e cartilagem cricóidea; abaixo, o início da traqueia.",
+      "estruturas": [
+        "epiglote",
+        "cartilagem-tireoide",
+        "cartilagem-cricoide",
+        "traqueia"
+      ]
+    },
+    {
+      "id": "respiratorio-s13",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-13.jpg",
+      "slide": 13,
+      "titulo": "Traqueia",
+      "descricao": "Tubo fibrocartilaginoso de C6 até T4–T5, com cartilagens em forma de \"C\" e ligamentos anulares; bifurca-se nos brônquios principais direito e esquerdo.",
+      "estruturas": [
+        "traqueia",
+        "cartilagem-traqueal",
+        "ligamento-anular",
+        "bronquio-direito",
+        "bronquio-esquerdo"
+      ]
+    },
+    {
+      "id": "respiratorio-s14",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-14.jpg",
+      "slide": 14,
+      "titulo": "Traqueia — vista anterior e posterior",
+      "descricao": "Vista anterior: arcos cartilaginosos, ligamentos anulares e brônquios principais (direito mais curto e largo). Vista posterior: parede membranosa e carina.",
+      "estruturas": [
+        "cartilagem-traqueal",
+        "ligamento-anular",
+        "carina",
+        "bronquio-direito",
+        "bronquio-esquerdo"
+      ]
+    },
+    {
+      "id": "respiratorio-s16",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-16.jpg",
+      "slide": 16,
+      "titulo": "Pulmões — forma",
+      "descricao": "Ápice (topo) e base (apoiada no diafragma); à direita, a face medial com o hilo pulmonar.",
+      "estruturas": [
+        "apice-pulmao",
+        "base-pulmao"
+      ]
+    },
+    {
+      "id": "respiratorio-s17",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-17.jpg",
+      "slide": 17,
+      "titulo": "Pulmão direito — face anterior",
+      "descricao": "Possui 3 lobos (superior, médio e inferior) e 2 fissuras (horizontal e oblíqua).",
+      "estruturas": [
+        "pulmao-direito",
+        "fissura-horizontal",
+        "fissura-obliqua"
+      ]
+    },
+    {
+      "id": "respiratorio-s18",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-18.jpg",
+      "slide": 18,
+      "titulo": "Pulmão esquerdo — face anterior",
+      "descricao": "Lobo superior, lobo inferior, fissura oblíqua e língula (característica exclusiva do pulmão esquerdo).",
+      "estruturas": [
+        "pulmao-esquerdo",
+        "lingula",
+        "fissura-obliqua"
+      ]
+    },
+    {
+      "id": "respiratorio-s19",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-19.jpg",
+      "slide": 19,
+      "titulo": "Face posterior dos pulmões",
+      "descricao": "Ápice e base; em destaque (círculo amarelo) o hilo pulmonar, com brônquio e vasos.",
+      "estruturas": [
+        "apice-pulmao",
+        "base-pulmao"
+      ]
+    },
+    {
+      "id": "respiratorio-s20",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-20.jpg",
+      "slide": 20,
+      "titulo": "Pleura",
+      "descricao": "A pleura parietal está em contato com as paredes da cavidade torácica e o mediastino; a visceral adere ao pulmão; entre elas, a cavidade pleural.",
+      "estruturas": [
+        "pleura"
+      ]
+    },
+    {
+      "id": "respiratorio-s21",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-21.jpg",
+      "slide": 21,
+      "titulo": "Pulmões normais × pulmões de fumante",
+      "descricao": "Comparação entre pulmões direito e esquerdo saudáveis e pulmões de fumante, escurecidos pelo depósito de partículas.",
+      "estruturas": [
+        "pulmao-direito",
+        "pulmao-esquerdo"
+      ]
+    },
+    {
+      "id": "respiratorio-s22",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-22.jpg",
+      "slide": 22,
+      "titulo": "Árvore brônquica",
+      "descricao": "Traqueia → brônquio primário (principal) → secundário (lobar) → terciário (segmentar) → bronquíolo → ducto alveolar → alvéolos, com artéria e veia pulmonar.",
+      "estruturas": [
+        "arvore-bronquica",
+        "traqueia"
+      ]
+    },
+    {
+      "id": "respiratorio-s23",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-23.jpg",
+      "slide": 23,
+      "titulo": "Bronquíolos",
+      "descricao": "Ramificações da árvore brônquica coloridas dentro dos pulmões.",
+      "estruturas": [
+        "arvore-bronquica"
+      ]
+    },
+    {
+      "id": "respiratorio-s24",
+      "sistema": "respiratorio",
+      "arquivo": "slides/img/respiratorio/slide-24.jpg",
+      "slide": 24,
+      "titulo": "Pleura — visão frontal e superior",
+      "descricao": "Pleura parietal, pleura visceral, espaço pleural e recesso costodiafragmático (parte mais baixa da cavidade pleural).",
+      "estruturas": [
+        "pleura"
+      ]
+    },
+    {
+      "id": "digestorio-s02",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-02.jpg",
+      "slide": 2,
+      "titulo": "Introdução: funções e divisão",
+      "descricao": "Funções básicas (ingestão, secreção, mistura e propulsão, digestão, absorção, defecação); trato gastrointestinal e órgãos acessórios.",
+      "estruturas": []
+    },
+    {
+      "id": "digestorio-s03",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-03.jpg",
+      "slide": 3,
+      "titulo": "Visão geral do sistema digestório",
+      "descricao": "Boca, faringe, esôfago, estômago, fígado, vesícula, pâncreas e intestinos delgado e grosso.",
+      "estruturas": []
+    },
+    {
+      "id": "digestorio-s04",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-04.jpg",
+      "slide": 4,
+      "titulo": "Boca",
+      "descricao": "Formação: bochechas, lábios, palato ósseo/duro e palato mole/úvula. Corte sagital: palato duro, crista alveolar, palato mole e úvula (que fecha a nasofaringe).",
+      "estruturas": [
+        "labios",
+        "bochechas",
+        "palato-duro",
+        "palato-mole",
+        "lingua"
+      ]
+    },
+    {
+      "id": "digestorio-s05",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-05.jpg",
+      "slide": 5,
+      "titulo": "Faringe (destaque da orofaringe)",
+      "descricao": "Corte sagital mostrando nasofaringe, orofaringe (circulada — cobrada na prática do digestório) e laringofaringe.",
+      "estruturas": [
+        "faringe-dig",
+        "orofaringe"
+      ]
+    },
+    {
+      "id": "digestorio-s06",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-06.jpg",
+      "slide": 6,
+      "titulo": "Esôfago",
+      "descricao": "Função: transporte (peristalse). Constituição: músculo estriado esquelético + liso. Esfíncter esofágico inferior na entrada do estômago e esfíncter pilórico na saída.",
+      "estruturas": [
+        "esofago",
+        "cardia",
+        "piloro"
+      ]
+    },
+    {
+      "id": "digestorio-s07",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-07.jpg",
+      "slide": 7,
+      "titulo": "Estômago: funções, regiões e componentes",
+      "descricao": "Funções: mistura, reservatório, suco gástrico. Regiões: fundo, corpo, pilórica. Componentes: cárdia, piloro, antro e canal pilórico, pregas gástricas, curvaturas maior e menor.",
+      "estruturas": [
+        "fundo-gastrico",
+        "corpo-gastrico",
+        "piloro",
+        "cardia",
+        "curvatura-maior",
+        "curvatura-menor"
+      ]
+    },
+    {
+      "id": "digestorio-s08",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-08.jpg",
+      "slide": 8,
+      "titulo": "Estômago — corte frontal",
+      "descricao": "Interior do estômago com as pregas gástricas; esôfago, esfíncter esofágico inferior e esfíncter pilórico.",
+      "estruturas": [
+        "pregas-gastricas",
+        "esofago",
+        "piloro"
+      ]
+    },
+    {
+      "id": "digestorio-s09",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-09.jpg",
+      "slide": 9,
+      "titulo": "Intestino delgado",
+      "descricao": "Funções: término da digestão e absorção de nutrientes. Regiões: 1º duodeno, 2º jejuno, 3º íleo (radiografia contrastada).",
+      "estruturas": [
+        "duodeno",
+        "jejuno",
+        "ileo"
+      ]
+    },
+    {
+      "id": "digestorio-s10",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-10.jpg",
+      "slide": 10,
+      "titulo": "Intestino grosso",
+      "descricao": "Funções: peristalse, absorção de água, íons e vitaminas, formação das fezes e defecação. Regiões: ceco (com apêndice — círculo amarelo), cólons ascendente, transverso, descendente e sigmoide, reto e canal anal.",
+      "estruturas": [
+        "ceco",
+        "apendice",
+        "colon-ascendente",
+        "colon-transverso",
+        "colon-descendente",
+        "colon-sigmoide",
+        "reto"
+      ]
+    },
+    {
+      "id": "digestorio-s11",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-11.jpg",
+      "slide": 11,
+      "titulo": "Intestino grosso — apêndice vermiforme",
+      "descricao": "Ceco aberto mostrando a junção com o íleo e o apêndice vermiforme (ou apêndice cecal).",
+      "estruturas": [
+        "ceco",
+        "apendice",
+        "ileo"
+      ]
+    },
+    {
+      "id": "digestorio-s12",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-12.jpg",
+      "slide": 12,
+      "titulo": "Pâncreas",
+      "descricao": "Funções: suco pancreático e hormônios. Regiões: cabeça (vermelho, dentro da curva do duodeno), corpo (verde) e cauda (roxo). Ductos pancreático principal e acessório.",
+      "estruturas": [
+        "pancreas",
+        "duodeno"
+      ]
+    },
+    {
+      "id": "digestorio-s13",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-13.jpg",
+      "slide": 13,
+      "titulo": "Fígado: lobos",
+      "descricao": "Lobos esquerdo, direito, quadrado e caudado. Face diafragmática (ligamento falciforme separa direito e esquerdo) e face visceral com a vesícula biliar.",
+      "estruturas": [
+        "lobo-direito-figado",
+        "lobo-esquerdo-figado",
+        "lobo-quadrado",
+        "lobo-caudado",
+        "vesicula"
+      ]
+    },
+    {
+      "id": "digestorio-s14",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-14.jpg",
+      "slide": 14,
+      "titulo": "Vesícula biliar — fígado vista posterior",
+      "descricao": "Vesícula biliar (regiões fundo, corpo e colo) entre o lobo quadrado e o lobo direito; lobo caudado junto à veia cava inferior; artéria hepática e canal colédoco.",
+      "estruturas": [
+        "vesicula",
+        "lobo-caudado",
+        "lobo-quadrado",
+        "lobo-direito-figado",
+        "lobo-esquerdo-figado"
+      ]
+    },
+    {
+      "id": "digestorio-s15",
+      "sistema": "digestorio",
+      "arquivo": "slides/img/digestorio/slide-15.jpg",
+      "slide": 15,
+      "titulo": "Glândulas salivares maiores",
+      "descricao": "Glândula parótida, glândula submandibular e glândula sublingual.",
+      "estruturas": [
+        "glandulas-salivares"
+      ]
+    },
+    {
+      "id": "urinario-s02",
+      "sistema": "urinario",
+      "arquivo": "slides/img/urinario/slide-02.jpg",
+      "slide": 2,
+      "titulo": "Componentes do sistema urinário",
+      "descricao": "Rim (2), ureter (2), bexiga urinária (1) e uretra (1).",
+      "estruturas": [
+        "rim-externo",
+        "ureteres",
+        "bexiga"
+      ]
+    },
+    {
+      "id": "urinario-s03",
+      "sistema": "urinario",
+      "arquivo": "slides/img/urinario/slide-03.jpg",
+      "slide": 3,
+      "titulo": "Anatomia externa dos rins",
+      "descricao": "Forma, tamanho (10–12 × 5–7 cm), massa (125–170 g), polos superior e inferior, faces anterior e posterior e hilo (com pelve renal e vasos).",
+      "estruturas": [
+        "rim-externo",
+        "hilo-renal"
+      ]
+    },
+    {
+      "id": "urinario-s04",
+      "sistema": "urinario",
+      "arquivo": "slides/img/urinario/slide-04.jpg",
+      "slide": 4,
+      "titulo": "Anatomia interna dos rins (1)",
+      "descricao": "Regiões: córtex e medula. Seio renal: colunas, 8–18 pirâmides, papilas, cálices menores, 2–3 cálices maiores e pelve renal. Peça em corte com a cápsula renal.",
+      "estruturas": [
+        "cortex-medula",
+        "piramides",
+        "calices-pelve",
+        "capsula-renal"
+      ]
+    },
+    {
+      "id": "urinario-s05",
+      "sistema": "urinario",
+      "arquivo": "slides/img/urinario/slide-05.jpg",
+      "slide": 5,
+      "titulo": "Anatomia interna dos rins (2)",
+      "descricao": "Cálice menor, cálice maior, papila, córtex renal, pelve renal, medula renal, pirâmide renal, cápsula do rim e ureter.",
+      "estruturas": [
+        "cortex-medula",
+        "piramides",
+        "calices-pelve",
+        "capsula-renal",
+        "ureteres"
+      ]
+    },
+    {
+      "id": "urinario-s06",
+      "sistema": "urinario",
+      "arquivo": "slides/img/urinario/slide-06.jpg",
+      "slide": 6,
+      "titulo": "Ureteres",
+      "descricao": "Tamanho: 25–30 cm × 1–10 mm. Regiões: abdominal e pélvica. Ligam o rim à bexiga.",
+      "estruturas": [
+        "ureteres",
+        "bexiga"
+      ]
+    },
+    {
+      "id": "urinario-s07",
+      "sistema": "urinario",
+      "arquivo": "slides/img/urinario/slide-07.jpg",
+      "slide": 7,
+      "titulo": "Uretra masculina e feminina",
+      "descricao": "Uretra masculina (micção e passagem do sêmen): intramural, prostática, membranosa e esponjosa. Uretra feminina: apenas micção. Cortes sagitais das pelves masculina e feminina.",
+      "estruturas": [
+        "uretra-masculina",
+        "uretra-feminina"
+      ]
+    },
+    {
+      "id": "reprodutor-s07",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-07.jpg",
+      "slide": 7,
+      "titulo": "Uretra masculina (cortes sagitais)",
+      "descricao": "Porções da uretra masculina: intramural, prostática, membranosa e esponjosa; ao lado, a pelve feminina.",
+      "estruturas": [
+        "uretra-prostatica",
+        "uretra-membranosa",
+        "uretra-esponjosa"
+      ]
+    },
+    {
+      "id": "reprodutor-s09",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-09.jpg",
+      "slide": 9,
+      "titulo": "Sistema genital masculino",
+      "descricao": "Funções: produção de espermatozoides, síntese de testosterona e cópula. Figura: bexiga, canal deferente, pênis, testículo, epidídimo, escroto, uretra, ureter, vesícula seminal, próstata, reto e ânus.",
+      "estruturas": [
+        "testiculos",
+        "epididimo",
+        "escroto",
+        "ducto-deferente",
+        "vesicula-seminal",
+        "prostata",
+        "corpo-penis"
+      ]
+    },
+    {
+      "id": "reprodutor-s10",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-10.jpg",
+      "slide": 10,
+      "titulo": "Pelve masculina — corte sagital",
+      "descricao": "Corte sagital mostrando bexiga, próstata, uretra, pênis com seus corpos eréteis e testículo no escroto.",
+      "estruturas": [
+        "prostata",
+        "corpos-cavernosos",
+        "corpo-esponjoso",
+        "uretra-esponjosa"
+      ]
+    },
+    {
+      "id": "reprodutor-s11",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-11.jpg",
+      "slide": 11,
+      "titulo": "Genital masculino — estruturas circuladas",
+      "descricao": "Destaques: canal deferente, pênis, testículo, epidídimo, vesícula seminal e próstata; também bexiga, uretra, escroto, ureter e reto.",
+      "estruturas": [
+        "ducto-deferente",
+        "testiculos",
+        "epididimo",
+        "vesicula-seminal",
+        "prostata",
+        "escroto"
+      ]
+    },
+    {
+      "id": "reprodutor-s12",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-12.jpg",
+      "slide": 12,
+      "titulo": "Vasectomia",
+      "descricao": "Secção do canal (ducto) deferente. Também indicados: bexiga, próstata, pênis, uretra esponjosa, testículo e escroto.",
+      "estruturas": [
+        "ducto-deferente",
+        "prostata",
+        "uretra-esponjosa",
+        "testiculos",
+        "escroto"
+      ]
+    },
+    {
+      "id": "reprodutor-s14",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-14.jpg",
+      "slide": 14,
+      "titulo": "Genital feminino — órgãos externos (vulva)",
+      "descricao": "Monte pubiano, grandes lábios, pequenos lábios, prepúcio do clitóris, clitóris, óstio externo da uretra e óstio externo da vagina. (Fora da lista da Prova 2.)",
+      "estruturas": [
+        "vulva"
+      ]
+    },
+    {
+      "id": "reprodutor-s15",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-15.jpg",
+      "slide": 15,
+      "titulo": "Genital feminino — órgãos internos",
+      "descricao": "Ovários, tubas uterinas, útero, vagina e glândulas de Bartholin (vestibulares). (Fora da lista da Prova 2.)",
+      "estruturas": [
+        "ovarios",
+        "tubas",
+        "utero",
+        "vagina",
+        "bartholin"
+      ]
+    },
+    {
+      "id": "reprodutor-s16",
+      "sistema": "reprodutor",
+      "arquivo": "slides/img/urinario/slide-16.jpg",
+      "slide": 16,
+      "titulo": "Gravidez tubária",
+      "descricao": "Comparação entre gravidez normal (no útero) e ectópica (na tuba uterina). (Fora da lista da Prova 2.)",
+      "estruturas": [
+        "tubas"
+      ]
+    }
+  ]
+}

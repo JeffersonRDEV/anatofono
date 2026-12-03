@@ -1,0 +1,398 @@
+{
+  "_comoEditar": "Edite os textos livremente. Cada bloco {f, t} tem f = origem: slide (slides da aula) | lousa (roteiro impresso ou lousa da aula prática) | caderno (MINHAS anotações) | complemento (pesquisa) — e t = texto.",
+  "id": "urinario",
+  "titulo": "Sistema Urinário",
+  "subtitulo": "Rins, ureteres, bexiga urinária e uretra",
+  "aula": "Roteiro 7 (slides) + lousa da aula prática de Sistema Genitourinário (01/12/2026)",
+  "professora": "Profa. Mildred Medeiros e Profa. Renata",
+  "roteiroPdf": "slides/roteiro-7-urinario-genitais.pdf",
+  "tempoEstudo": "40 min",
+  "palavrasChave": [
+    "rim",
+    "ureter",
+    "bexiga",
+    "uretra",
+    "hilo renal",
+    "córtex",
+    "medula",
+    "pirâmides renais",
+    "papila",
+    "cálice menor",
+    "cálice maior",
+    "pelve renal",
+    "cápsula renal",
+    "seio renal"
+  ],
+  "introducao": [
+    {
+      "f": "slide",
+      "t": "Componentes do sistema urinário: rins (2), ureteres (2), bexiga urinária (1) e uretra (1)."
+    },
+    {
+      "f": "complemento",
+      "t": "Os rins filtram o sangue e produzem a urina; os ureteres a conduzem até a bexiga, que a armazena; a uretra a elimina para o exterior (micção)."
+    }
+  ],
+  "objetivos": [
+    "Listar os componentes e as funções do sistema urinário.",
+    "Descrever a anatomia externa do rim (forma, tamanho, polos, faces, hilo).",
+    "Descrever a anatomia interna do rim (córtex, medula, seio renal e vias de drenagem).",
+    "Caracterizar ureteres, bexiga e uretra masculina e feminina."
+  ],
+  "conceito": [
+    {
+      "f": "complemento",
+      "t": "Funções: filtrar o sangue e produzir urina; eliminar resíduos (como ureia e creatinina); regular água, eletrólitos e pH; participar do controle da pressão arterial (renina); produzir eritropoetina (estímulo à produção de hemácias); ativar a vitamina D."
+    }
+  ],
+  "localizacao": [
+    {
+      "f": "complemento",
+      "t": "Os rins ficam na parede posterior do abdome, atrás do peritônio (retroperitoneais), aproximadamente entre T12 e L3. O rim direito costuma ficar um pouco mais baixo por causa do fígado. A bexiga fica na pelve, atrás da sínfise púbica."
+    }
+  ],
+  "estruturas": [
+    {
+      "id": "rim-externo",
+      "nome": "Rim — anatomia externa",
+      "grupo": "Rins",
+      "fonte": "slide",
+      "localizacao": "Parede posterior do abdome, um de cada lado da coluna.",
+      "funcao": "Filtração do sangue e formação da urina.",
+      "caracteristicas": "Forma de feijão. Tamanho: 10–12 × 5–7 cm. Massa: 125–170 g. Polos superior e inferior; faces anterior e posterior; margem lateral convexa e margem medial côncava, onde fica o hilo.",
+      "relacoes": "A glândula suprarrenal fica sobre o polo superior.",
+      "dica": ""
+    },
+    {
+      "id": "hilo-renal",
+      "nome": "Hilo renal",
+      "grupo": "Rins",
+      "fonte": "lousa",
+      "localizacao": "Na margem medial (côncava) do rim.",
+      "funcao": "É a REGIÃO por onde entram e saem a artéria renal, a veia renal e a pelve renal.",
+      "caracteristicas": "Lousa: artéria renal, veia renal e pelve renal \"estão todos inseridos no hilo renal\". Da frente para trás costuma-se encontrar: veia renal, artéria renal, pelve renal.",
+      "relacoes": "Abre-se para dentro no seio renal.",
+      "dica": "Minha anotação: hilo renal = região de entrada da pelve renal, da artéria renal e da veia renal; é a região onde se encontram a pelve, a artéria renal e a veia renal."
+    },
+    {
+      "id": "arteria-renal",
+      "nome": "Artéria renal",
+      "grupo": "Rins",
+      "fonte": "lousa",
+      "localizacao": "Sai da aorta abdominal e entra no rim pelo hilo renal.",
+      "funcao": "Leva o sangue arterial até o rim para ser filtrado.",
+      "caracteristicas": "Na peça é pintada de vermelho. A artéria renal direita passa por trás da veia cava inferior.",
+      "relacoes": "Inserida no hilo renal, entre a veia renal (à frente) e a pelve renal (atrás).",
+      "dica": ""
+    },
+    {
+      "id": "veia-renal",
+      "nome": "Veia renal",
+      "grupo": "Rins",
+      "fonte": "lousa",
+      "localizacao": "Sai do rim pelo hilo renal e desemboca na veia cava inferior.",
+      "funcao": "Devolve à circulação o sangue que já foi filtrado no rim.",
+      "caracteristicas": "Na peça é pintada de azul. A veia renal esquerda é mais longa e passa à frente da aorta.",
+      "relacoes": "É a estrutura mais anterior do hilo renal.",
+      "dica": ""
+    },
+    {
+      "id": "capsula-renal",
+      "nome": "Cápsula renal (fibrosa)",
+      "grupo": "Rins",
+      "fonte": "lousa",
+      "localizacao": "Envolve externamente o rim.",
+      "funcao": "Proteção.",
+      "caracteristicas": "Fina e resistente.",
+      "relacoes": "",
+      "dica": "Minha anotação: cápsula renal = estrutura de fora (reveste o rim por fora)."
+    },
+    {
+      "id": "cortex-medula",
+      "nome": "Córtex e medula renais",
+      "grupo": "Rins",
+      "fonte": "slide",
+      "localizacao": "Córtex: parte externa, clara. Medula: parte interna, formada pelas pirâmides.",
+      "funcao": "No córtex ficam os corpúsculos renais (filtração); na medula, os túbulos e ductos coletores.",
+      "caracteristicas": "Colunas renais = partes do córtex que descem entre as pirâmides.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "piramides",
+      "nome": "Pirâmides renais e papilas",
+      "grupo": "Rins",
+      "fonte": "lousa",
+      "localizacao": "Na medula renal.",
+      "funcao": "Conduzem a urina até a papila, que goteja no cálice menor.",
+      "caracteristicas": "8 a 18 pirâmides renais (de Malpighi); o ápice de cada pirâmide é a papila renal.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "calices-pelve",
+      "nome": "Cálices renais e pelve renal",
+      "grupo": "Rins",
+      "fonte": "lousa",
+      "localizacao": "No seio renal.",
+      "funcao": "Coletam e conduzem a urina ao ureter.",
+      "caracteristicas": "Papilas → cálices menores → 2 a 3 cálices maiores → pelve renal (porção dilatada inicial do ureter, no hilo renal).",
+      "relacoes": "",
+      "dica": "Minha anotação: pelve renal = ESTRUTURA (o hilo é a região onde ela se encontra)."
+    },
+    {
+      "id": "ureteres",
+      "nome": "Ureteres",
+      "grupo": "Vias urinárias",
+      "fonte": "slide",
+      "localizacao": "Da pelve renal até a bexiga.",
+      "funcao": "Conduzir a urina dos rins até a bexiga por peristalse.",
+      "caracteristicas": "Tamanho: 25–30 cm × 1–10 mm. Regiões: abdominal e pélvica.",
+      "relacoes": "Possuem pontos mais estreitos (saída da pelve, cruzamento dos vasos ilíacos e entrada na bexiga), onde cálculos costumam parar.",
+      "dica": "Na peça, os ureteres são os tubos claros (bege) que descem dos rins até a pelve."
+    },
+    {
+      "id": "bexiga",
+      "nome": "Bexiga urinária",
+      "grupo": "Vias urinárias",
+      "fonte": "slide",
+      "localizacao": "Na pelve, atrás da sínfise púbica.",
+      "funcao": "Armazenar a urina até a micção.",
+      "caracteristicas": "Órgão muscular oco (músculo detrusor); o trígono vesical é a área entre os dois óstios dos ureteres e o óstio interno da uretra.",
+      "relacoes": "No homem fica à frente do reto; na mulher, à frente do útero e da vagina.",
+      "dica": ""
+    },
+    {
+      "id": "uretra-masculina",
+      "nome": "Uretra masculina",
+      "grupo": "Vias urinárias",
+      "fonte": "slide",
+      "localizacao": "Da bexiga até a extremidade do pênis.",
+      "funcao": "Micção e passagem do sêmen.",
+      "caracteristicas": "Porções: 1. intramural; 2. prostática; 3. membranosa; 4. esponjosa.",
+      "relacoes": "Atravessa a próstata e o corpo esponjoso do pênis.",
+      "dica": ""
+    },
+    {
+      "id": "uretra-feminina",
+      "nome": "Uretra feminina",
+      "grupo": "Vias urinárias",
+      "fonte": "slide",
+      "localizacao": "Da bexiga até o óstio externo da uretra, no vestíbulo da vagina.",
+      "funcao": "Apenas micção.",
+      "caracteristicas": "Curta (cerca de 4 cm).",
+      "relacoes": "Óstio externo fica à frente do óstio da vagina.",
+      "dica": ""
+    }
+  ],
+  "tabelas": [
+    {
+      "titulo": "Números do rim (roteiro)",
+      "fonte": "slide",
+      "colunas": [
+        "Característica",
+        "Valor"
+      ],
+      "linhas": [
+        [
+          "Tamanho",
+          "10–12 × 5–7 cm"
+        ],
+        [
+          "Massa",
+          "125–170 g"
+        ],
+        [
+          "Filtragem",
+          "1.700 (valor do roteiro — ver alerta)"
+        ],
+        [
+          "Pirâmides renais",
+          "8–18"
+        ],
+        [
+          "Cálices maiores",
+          "2–3"
+        ],
+        [
+          "Ureter",
+          "25–30 cm × 1–10 mm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Uretra masculina × feminina",
+      "fonte": "slide",
+      "colunas": [
+        "",
+        "Masculina",
+        "Feminina"
+      ],
+      "linhas": [
+        [
+          "Função",
+          "Micção e passagem do sêmen",
+          "Apenas micção"
+        ],
+        [
+          "Porções",
+          "Intramural, prostática, membranosa, esponjosa",
+          "Única, curta"
+        ],
+        [
+          "Comprimento (complemento)",
+          "Cerca de 18–22 cm",
+          "Cerca de 4 cm"
+        ]
+      ]
+    }
+  ],
+  "caracteristicas": [
+    {
+      "f": "slide",
+      "t": "Anatomia externa: forma, tamanho, massa, polos (superior e inferior), faces (anterior e posterior) e hilo."
+    },
+    {
+      "f": "slide",
+      "t": "Anatomia interna: regiões córtex e medula; seio renal com colunas, pirâmides, papilas, cálices menores, cálices maiores e pelve renal; cápsula renal."
+    }
+  ],
+  "funcoes": [
+    {
+      "f": "complemento",
+      "t": "Rins: filtrar o sangue e produzir urina; regular o equilíbrio de água e sais; participar do controle da pressão arterial."
+    },
+    {
+      "f": "slide",
+      "t": "Uretra masculina: micção e passagem do sêmen; uretra feminina: apenas micção."
+    }
+  ],
+  "fisiologia": [
+    {
+      "f": "complemento",
+      "t": "Os rins recebem cerca de 20% do sangue bombeado pelo coração (1 a 1,2 L/min). O sangue é filtrado nos glomérulos; a maior parte do filtrado é reabsorvida nos túbulos e o restante forma a urina."
+    }
+  ],
+  "relacoes": [
+    {
+      "f": "complemento",
+      "t": "Sistema cardiovascular: artérias renais saem da aorta; veias renais drenam para a veia cava inferior."
+    },
+    {
+      "f": "complemento",
+      "t": "Sistema genital: no homem, a uretra é comum às vias urinária e genital."
+    }
+  ],
+  "fonoaudiologia": [
+    {
+      "f": "complemento",
+      "t": "A relação com a Fonoaudiologia é indireta: a hidratação do organismo, regulada em parte pelos rins, influencia a hidratação da mucosa das pregas vocais. Medicamentos diuréticos, por exemplo, podem ressecar as mucosas."
+    },
+    {
+      "f": "complemento",
+      "t": "Conhecer o sistema urinário faz parte da formação geral em saúde e ajuda a compreender o quadro clínico de pacientes atendidos em hospitais."
+    }
+  ],
+  "aplicacoesClinicas": [
+    {
+      "f": "complemento",
+      "t": "Cálculo renal (litíase): pode descer pelo ureter e parar nos pontos de estreitamento, causando dor intensa (cólica renal)."
+    },
+    {
+      "f": "complemento",
+      "t": "Infecção urinária é mais comum em mulheres, em parte porque a uretra feminina é curta."
+    }
+  ],
+  "curiosidades": [
+    {
+      "f": "complemento",
+      "t": "O rim direito costuma ser um pouco mais baixo que o esquerdo por causa do fígado acima dele."
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "atencao",
+      "titulo": "Prova 2 (08/12)",
+      "texto": "A lousa de 01/12 lista para o rim: cápsula renal, hilo renal, artéria renal, veia renal, pelve renal, pirâmide renal, cálice renal menor e cálice renal maior; além de ureter e bexiga urinária. As porções da uretra (prostática, membranosa e esponjosa) estão no roteiro do Sistema Genital Masculino."
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Hilo × pelve (minha anotação)",
+      "texto": "Hilo renal é uma REGIÃO (por onde passam artéria, veia e pelve). Pelve renal é uma ESTRUTURA (o início dilatado do ureter)."
+    },
+    {
+      "tipo": "divergencia",
+      "titulo": "\"Filtragem: 1.700 ml/min\"",
+      "texto": "Os livros descrevem um fluxo sanguíneo renal de cerca de 1 a 1,2 L por minuto, o que dá aproximadamente 1.700 L de sangue por DIA, e uma filtração glomerular de cerca de 125 mL/min. Confirme com a professora qual unidade ela quer na prova."
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Caminho da urina",
+      "texto": "Papila → cálice menor → cálice maior → pelve renal → ureter → bexiga → uretra."
+    }
+  ],
+  "correcoesAnotacoes": [],
+  "roteiroPratica": [
+    {
+      "grupo": "Rim",
+      "itens": [
+        "Cápsula renal",
+        "Hilo renal",
+        "Artéria renal (inserida no hilo)",
+        "Veia renal (inserida no hilo)",
+        "Pelve renal (inserida no hilo)",
+        "Pirâmide renal",
+        "Cálice renal menor",
+        "Cálice renal maior"
+      ]
+    },
+    {
+      "grupo": "Vias urinárias",
+      "itens": [
+        "Ureter",
+        "Bexiga urinária"
+      ]
+    }
+  ],
+  "resumo": [
+    "Componentes: 2 rins, 2 ureteres, 1 bexiga, 1 uretra.",
+    "Rim: 10–12 × 5–7 cm; 125–170 g; polos superior e inferior; faces anterior e posterior; hilo medial.",
+    "Interior: córtex e medula; 8–18 pirâmides; papilas → cálices menores → 2–3 maiores → pelve renal.",
+    "Ureter: 25–30 cm; regiões abdominal e pélvica.",
+    "Uretra masculina: intramural, prostática, membranosa, esponjosa (urina e sêmen). Feminina: só urina."
+  ],
+  "memorizar": [
+    "Hilo = região; pelve = estrutura. No hilo: artéria renal, veia renal e pelve renal.",
+    "Pelve renal = início dilatado do ureter, no hilo.",
+    "Pirâmides de Malpighi = 8 a 18.",
+    "Ordem das porções da uretra masculina: I-P-M-E."
+  ],
+  "perguntasRevisao": [
+    "Quais são os componentes do sistema urinário e quantos são de cada?",
+    "Qual a diferença entre hilo renal e pelve renal?",
+    "O que passa pelo hilo renal?",
+    "Descreva o caminho da urina desde a papila até a uretra.",
+    "Quais são as porções da uretra masculina?",
+    "Qual a diferença de função entre a uretra masculina e a feminina?"
+  ],
+  "referencias": [
+    {
+      "tipo": "aula",
+      "texto": "MEDEIROS, Mildred. Roteiro 7 — Anatomia básica do sistema urinário humano (Aula 10) e roteiro da aula prática de Sistema Genitourinário (lousa, 01/12/2026). Universidade Veiga de Almeida."
+    },
+    {
+      "tipo": "livro",
+      "texto": "MOORE, K. L.; DALLEY, A. F.; AGUR, A. M. R. Anatomia orientada para a clínica. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019."
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Anatomy, Abdomen and Pelvis: Kidneys. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482385/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Anatomy, Abdomen and Pelvis: Ureter. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/"
+    }
+  ]
+}

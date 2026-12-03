@@ -1,0 +1,758 @@
+{
+  "_comoEditar": "Edite os textos livremente. Cada bloco {f, t} tem f = origem: slide (slides da aula) | lousa (roteiro impresso ou lousa da aula prática) | caderno (MINHAS anotações) | complemento (pesquisa) — e t = texto.",
+  "id": "digestorio",
+  "titulo": "Sistema Digestório",
+  "subtitulo": "Boca, faringe, esôfago, estômago, intestinos e órgãos acessórios",
+  "aula": "Roteiro 6 — Anatomia geral do sistema digestório (aula prática de 24/11/2026)",
+  "professora": "Profa. Mildred Medeiros e Profa. Renata",
+  "roteiroPdf": "slides/roteiro-6-digestorio.pdf",
+  "tempoEstudo": "75 min",
+  "palavrasChave": [
+    "boca",
+    "lábios",
+    "bochecha",
+    "palato duro",
+    "palato mole",
+    "úvula",
+    "língua",
+    "faringe",
+    "esôfago",
+    "estômago",
+    "cárdia",
+    "fundo",
+    "corpo",
+    "piloro",
+    "curvatura maior",
+    "curvatura menor",
+    "pregas gástricas",
+    "duodeno",
+    "jejuno",
+    "íleo",
+    "ceco",
+    "apêndice",
+    "cólon",
+    "sigmoide",
+    "reto",
+    "fígado",
+    "lobo caudado",
+    "lobo quadrado",
+    "vesícula biliar",
+    "pâncreas",
+    "glândulas salivares"
+  ],
+  "introducao": [
+    {
+      "f": "slide",
+      "t": "Os órgãos do sistema digestório são divididos em trato gastrointestinal (boca, faringe, esôfago, estômago, intestino delgado e intestino grosso) e órgãos acessórios (dentes, língua, glândulas salivares, fígado, vesícula biliar e pâncreas)."
+    },
+    {
+      "f": "complemento",
+      "t": "O trato gastrointestinal é um tubo contínuo da boca ao ânus. Os órgãos acessórios não são atravessados pelo alimento, mas participam da digestão (mastigação, saliva, bile e suco pancreático). Para a Fonoaudiologia, a boca, a faringe e o esôfago são o centro do estudo da deglutição."
+    }
+  ],
+  "objetivos": [
+    "Listar as funções básicas do sistema digestório.",
+    "Diferenciar trato gastrointestinal e órgãos acessórios.",
+    "Identificar na peça as estruturas da boca: lábios, bochechas, palato duro, palato mole/úvula e língua.",
+    "Identificar as regiões e componentes do estômago.",
+    "Identificar as regiões do intestino delgado e do intestino grosso.",
+    "Identificar os lobos do fígado, a vesícula biliar e o pâncreas.",
+    "Relacionar boca, faringe e esôfago com as fases da deglutição."
+  ],
+  "conceito": [
+    {
+      "f": "slide",
+      "t": "Funções básicas: ingestão (comer); secreção (cerca de 7 litros por dia — ácido, tampões e enzimas); mistura e propulsão (motilidade); digestão (mecânica e química); absorção; defecação."
+    }
+  ],
+  "localizacao": [
+    {
+      "f": "complemento",
+      "t": "A boca e a faringe ficam na cabeça e no pescoço; o esôfago atravessa o pescoço e o tórax (atrás da traqueia e do coração) e passa pelo diafragma; estômago, intestinos, fígado, vesícula e pâncreas ficam na cavidade abdominal."
+    }
+  ],
+  "estruturas": [
+    {
+      "id": "labios",
+      "nome": "Lábios superior e inferior",
+      "grupo": "Boca",
+      "fonte": "lousa",
+      "localizacao": "Limite anterior da boca.",
+      "funcao": "Vedamento oral, captação do alimento, sucção, articulação de fonemas (p, b, m) e expressão facial.",
+      "caracteristicas": "Pregas musculofibrosas; o principal músculo é o orbicular da boca.",
+      "relacoes": "Por dentro, o vestíbulo da boca os separa dos dentes e gengivas.",
+      "dica": "Listados na lousa da aula prática (24/11)."
+    },
+    {
+      "id": "bochechas",
+      "nome": "Bochechas",
+      "grupo": "Boca",
+      "fonte": "slide",
+      "localizacao": "Paredes laterais da boca.",
+      "funcao": "Mantêm o alimento entre os dentes durante a mastigação e auxiliam na sucção e no sopro.",
+      "caracteristicas": "Base muscular formada pelo músculo bucinador.",
+      "relacoes": "O ducto da glândula parótida abre-se na face interna da bochecha, na altura do 2º molar superior.",
+      "dica": ""
+    },
+    {
+      "id": "palato-duro",
+      "nome": "Palato duro (ósseo)",
+      "grupo": "Boca",
+      "fonte": "slide",
+      "localizacao": "Dois terços anteriores do teto da boca.",
+      "funcao": "Separa a cavidade oral da cavidade nasal; superfície de apoio para a língua na mastigação, deglutição e fala.",
+      "caracteristicas": "Formado pelos processos palatinos das maxilas e lâminas horizontais dos ossos palatinos, recoberto por mucosa.",
+      "relacoes": "Continua-se posteriormente com o palato mole.",
+      "dica": ""
+    },
+    {
+      "id": "palato-mole",
+      "nome": "Palato mole e úvula",
+      "grupo": "Boca",
+      "fonte": "slide",
+      "localizacao": "Terço posterior do teto da boca; termina na úvula.",
+      "funcao": "Eleva-se e fecha a passagem para a nasofaringe durante a deglutição e na fala de sons orais (fechamento velofaríngeo).",
+      "caracteristicas": "Prega muscular móvel; a úvula é sua projeção cônica central.",
+      "relacoes": "Separa a nasofaringe da orofaringe.",
+      "dica": ""
+    },
+    {
+      "id": "lingua",
+      "nome": "Língua",
+      "grupo": "Boca",
+      "fonte": "lousa",
+      "localizacao": "Assoalho da boca; sua raiz (base) forma a parede anterior da orofaringe.",
+      "funcao": "Mastigação, formação e propulsão do bolo alimentar, paladar, fala.",
+      "caracteristicas": "Órgão muscular com músculos intrínsecos (mudam a forma) e extrínsecos (mudam a posição). Inervação motora pelo nervo hipoglosso (XII).",
+      "relacoes": "Atrás da sua base ficam as valéculas e a epiglote.",
+      "dica": ""
+    },
+    {
+      "id": "glandulas-salivares",
+      "nome": "Glândulas salivares maiores",
+      "grupo": "Órgãos acessórios",
+      "fonte": "slide",
+      "localizacao": "Parótida (na frente da orelha), submandibular (sob a mandíbula) e sublingual (no assoalho da boca).",
+      "funcao": "Produzem saliva: umedece, inicia a digestão do amido e facilita mastigação, deglutição e fala.",
+      "caracteristicas": "São três pares.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "faringe-dig",
+      "nome": "Faringe (naso, oro e laringofaringe)",
+      "grupo": "Faringe e esôfago",
+      "fonte": "slide",
+      "localizacao": "Atrás das cavidades nasal e oral e da laringe.",
+      "funcao": "Conduz o bolo alimentar da boca ao esôfago (oro e laringofaringe).",
+      "caracteristicas": "Ver também o conteúdo de Sistema Respiratório.",
+      "relacoes": "",
+      "dica": "Lousa: \"orofaringe\" é cobrada na prática do digestório."
+    },
+    {
+      "id": "esofago",
+      "nome": "Esôfago",
+      "grupo": "Faringe e esôfago",
+      "fonte": "slide",
+      "localizacao": "Da laringofaringe (C6) até o estômago; passa atrás da traqueia e atravessa o diafragma.",
+      "funcao": "Transporte do alimento por peristalse.",
+      "caracteristicas": "Constituição: músculo estriado esquelético + músculo liso (estriado na parte superior, liso na inferior). Cerca de 25 cm.",
+      "relacoes": "Possui esfíncter esofágico superior e inferior.",
+      "dica": ""
+    },
+    {
+      "id": "cardia",
+      "nome": "Cárdia",
+      "grupo": "Estômago",
+      "fonte": "lousa",
+      "localizacao": "Junção do esôfago com o estômago.",
+      "funcao": "Região inicial do estômago, por onde o alimento entra.",
+      "caracteristicas": "",
+      "relacoes": "Fica abaixo e à direita do fundo gástrico.",
+      "dica": "Lousa: \"lembrete: é a região inicial do estômago\"."
+    },
+    {
+      "id": "fundo-gastrico",
+      "nome": "Fundo do estômago",
+      "grupo": "Estômago",
+      "fonte": "slide",
+      "localizacao": "Parte mais alta do estômago, acima do nível da cárdia, sob o diafragma esquerdo.",
+      "funcao": "Reservatório; costuma conter ar.",
+      "caracteristicas": "Arredondado.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "corpo-gastrico",
+      "nome": "Corpo do estômago",
+      "grupo": "Estômago",
+      "fonte": "slide",
+      "localizacao": "Parte principal, entre o fundo e a parte pilórica.",
+      "funcao": "Mistura e armazenamento.",
+      "caracteristicas": "Maior parte do estômago.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "piloro",
+      "nome": "Piloro (antro e canal pilórico)",
+      "grupo": "Estômago",
+      "fonte": "slide",
+      "localizacao": "Parte final do estômago, continuando-se com o duodeno.",
+      "funcao": "O esfíncter pilórico controla a saída do conteúdo gástrico para o duodeno.",
+      "caracteristicas": "A parte pilórica tem antro pilórico (mais largo), canal pilórico (mais estreito) e piloro (esfíncter).",
+      "relacoes": "Duodeno colado ao piloro.",
+      "dica": ""
+    },
+    {
+      "id": "curvatura-menor",
+      "nome": "Curvatura menor",
+      "grupo": "Estômago",
+      "fonte": "slide",
+      "localizacao": "Margem direita e côncava do estômago, voltada para cima e para a direita.",
+      "funcao": "Referência anatômica.",
+      "caracteristicas": "Curta e côncava.",
+      "relacoes": "Nela se prende o omento menor.",
+      "dica": ""
+    },
+    {
+      "id": "curvatura-maior",
+      "nome": "Curvatura maior",
+      "grupo": "Estômago",
+      "fonte": "slide",
+      "localizacao": "Margem esquerda e convexa, voltada para baixo e para a esquerda.",
+      "funcao": "Referência anatômica.",
+      "caracteristicas": "Longa e convexa.",
+      "relacoes": "Nela se prende o omento maior.",
+      "dica": ""
+    },
+    {
+      "id": "pregas-gastricas",
+      "nome": "Pregas gástricas",
+      "grupo": "Estômago",
+      "fonte": "slide",
+      "localizacao": "Mucosa interna do estômago (visível com o estômago aberto).",
+      "funcao": "Permitem que o estômago se distenda quando cheio.",
+      "caracteristicas": "Dobras longitudinais e onduladas; achatam-se quando o estômago está cheio.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "duodeno",
+      "nome": "Duodeno",
+      "grupo": "Intestino delgado",
+      "fonte": "slide",
+      "localizacao": "1ª parte do intestino delgado, logo após o piloro; forma um \"C\" em volta da cabeça do pâncreas.",
+      "funcao": "Recebe a bile e o suco pancreático; início da digestão química intestinal.",
+      "caracteristicas": "Cerca de 25 cm; a maior parte é retroperitoneal.",
+      "relacoes": "A cabeça do pâncreas fica dentro da curva do duodeno.",
+      "dica": ""
+    },
+    {
+      "id": "jejuno",
+      "nome": "Jejuno",
+      "grupo": "Intestino delgado",
+      "fonte": "slide",
+      "localizacao": "2ª parte; ocupa principalmente a região superior esquerda das alças intestinais.",
+      "funcao": "Digestão e absorção de nutrientes.",
+      "caracteristicas": "Cerca de 2/5 do intestino delgado após o duodeno; parede mais espessa e mais vascularizada que o íleo.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "ileo",
+      "nome": "Íleo",
+      "grupo": "Intestino delgado",
+      "fonte": "slide",
+      "localizacao": "3ª parte; região inferior direita; termina na junção ileocecal.",
+      "funcao": "Absorção (incluindo vitamina B12 e sais biliares).",
+      "caracteristicas": "Cerca de 3/5 do intestino delgado após o duodeno.",
+      "relacoes": "Desemboca no ceco.",
+      "dica": ""
+    },
+    {
+      "id": "ceco",
+      "nome": "Ceco",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Início do intestino grosso, na fossa ilíaca direita, abaixo da junção com o íleo.",
+      "funcao": "Recebe o conteúdo do íleo.",
+      "caracteristicas": "Bolsa em fundo cego, arredondada.",
+      "relacoes": "Dele sai o apêndice vermiforme.",
+      "dica": ""
+    },
+    {
+      "id": "apendice",
+      "nome": "Apêndice vermiforme (cecal)",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Preso ao ceco, na fossa ilíaca direita.",
+      "funcao": "Contém tecido linfoide.",
+      "caracteristicas": "Tubo fino, em forma de verme.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "colon-ascendente",
+      "nome": "Cólon ascendente",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Lado DIREITO do abdome, subindo do ceco até a flexura direita (sob o fígado).",
+      "funcao": "Absorção de água e eletrólitos; formação das fezes.",
+      "caracteristicas": "Vertical.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "colon-transverso",
+      "nome": "Cólon transverso",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Atravessa o abdome da direita para a esquerda.",
+      "funcao": "Absorção de água; formação das fezes.",
+      "caracteristicas": "É o segmento mais móvel (preso pelo mesocólon transverso).",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "colon-descendente",
+      "nome": "Cólon descendente",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Lado ESQUERDO do abdome, descendo da flexura esquerda até o sigmoide.",
+      "funcao": "Conduz as fezes.",
+      "caracteristicas": "Vertical.",
+      "relacoes": "",
+      "dica": "Na peça vista de frente ele aparece à direita de quem olha, mas fica no lado ESQUERDO do corpo."
+    },
+    {
+      "id": "colon-sigmoide",
+      "nome": "Cólon sigmoide",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Entre o cólon descendente e o reto, na fossa ilíaca esquerda/pelve.",
+      "funcao": "Armazena as fezes até a defecação.",
+      "caracteristicas": "Forma de \"S\".",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "reto",
+      "nome": "Reto e canal anal",
+      "grupo": "Intestino grosso",
+      "fonte": "slide",
+      "localizacao": "Parte final, na pelve, terminando no canal anal (ânus).",
+      "funcao": "Armazenamento final e defecação.",
+      "caracteristicas": "",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "lobo-direito-figado",
+      "nome": "Lobo direito do fígado",
+      "grupo": "Fígado e vias biliares",
+      "fonte": "lousa",
+      "localizacao": "Lado direito, sob o diafragma.",
+      "funcao": "",
+      "caracteristicas": "É o maior lobo.",
+      "relacoes": "Separado do esquerdo, na face anterior, pelo ligamento falciforme.",
+      "dica": ""
+    },
+    {
+      "id": "lobo-esquerdo-figado",
+      "nome": "Lobo esquerdo do fígado",
+      "grupo": "Fígado e vias biliares",
+      "fonte": "lousa",
+      "localizacao": "À esquerda, sobre o estômago.",
+      "funcao": "",
+      "caracteristicas": "Menor que o direito.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "lobo-caudado",
+      "nome": "Lobo caudado",
+      "grupo": "Fígado e vias biliares",
+      "fonte": "lousa",
+      "localizacao": "Face visceral (posterior/inferior), na parte de cima, entre a veia cava inferior e a fissura do ligamento venoso.",
+      "funcao": "",
+      "caracteristicas": "Pequeno.",
+      "relacoes": "Acima da porta do fígado (hilo hepático).",
+      "dica": ""
+    },
+    {
+      "id": "lobo-quadrado",
+      "nome": "Lobo quadrado",
+      "grupo": "Fígado e vias biliares",
+      "fonte": "lousa",
+      "localizacao": "Face visceral, na parte de baixo, entre a vesícula biliar e a fissura do ligamento redondo.",
+      "funcao": "",
+      "caracteristicas": "Formato aproximadamente quadrangular.",
+      "relacoes": "Abaixo da porta do fígado; ao lado da vesícula.",
+      "dica": ""
+    },
+    {
+      "id": "vesicula",
+      "nome": "Vesícula biliar",
+      "grupo": "Fígado e vias biliares",
+      "fonte": "slide",
+      "localizacao": "Na face visceral do fígado (fossa da vesícula biliar).",
+      "funcao": "Armazena e concentra a bile produzida pelo fígado e a libera no duodeno.",
+      "caracteristicas": "Regiões: fundo, corpo e colo.",
+      "relacoes": "Ducto cístico + ducto hepático comum = ducto colédoco, que desemboca no duodeno.",
+      "dica": ""
+    },
+    {
+      "id": "pancreas",
+      "nome": "Pâncreas",
+      "grupo": "Pâncreas",
+      "fonte": "slide",
+      "localizacao": "Atrás do estômago, atravessando o abdome; cabeça dentro da curva do duodeno, cauda perto do baço.",
+      "funcao": "Exócrina: produz e secreta suco pancreático. Endócrina: produz hormônios como insulina e glucagon.",
+      "caracteristicas": "Regiões: cabeça, corpo e cauda. Ductos: pancreático principal e pancreático acessório.",
+      "relacoes": "O ducto pancreático principal une-se ao colédoco e abre-se no duodeno.",
+      "dica": ""
+    }
+  ],
+  "tabelas": [
+    {
+      "titulo": "Trato gastrointestinal × órgãos acessórios (roteiro)",
+      "fonte": "slide",
+      "colunas": [
+        "Trato gastrointestinal",
+        "Órgãos acessórios"
+      ],
+      "linhas": [
+        [
+          "Boca",
+          "Dentes"
+        ],
+        [
+          "Faringe",
+          "Língua"
+        ],
+        [
+          "Esôfago",
+          "Glândulas salivares"
+        ],
+        [
+          "Estômago",
+          "Fígado"
+        ],
+        [
+          "Intestino delgado",
+          "Vesícula biliar"
+        ],
+        [
+          "Intestino grosso",
+          "Pâncreas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Estômago (roteiro)",
+      "fonte": "slide",
+      "colunas": [
+        "Funções",
+        "Regiões",
+        "Componentes principais"
+      ],
+      "linhas": [
+        [
+          "Mistura",
+          "Fundo",
+          "Cárdia, piloro, antro pilórico"
+        ],
+        [
+          "Reservatório",
+          "Corpo",
+          "Canal pilórico, pregas gástricas"
+        ],
+        [
+          "Produzir e secretar suco gástrico",
+          "Pilórica",
+          "Curvatura maior e curvatura menor"
+        ]
+      ]
+    },
+    {
+      "titulo": "Intestino delgado × intestino grosso",
+      "fonte": "slide",
+      "colunas": [
+        "",
+        "Intestino delgado",
+        "Intestino grosso"
+      ],
+      "linhas": [
+        [
+          "Regiões",
+          "Duodeno, jejuno, íleo",
+          "Ceco (com apêndice), cólons ascendente, transverso, descendente e sigmoide, reto, canal anal"
+        ],
+        [
+          "Funções (roteiro)",
+          "Término da digestão; absorção de nutrientes",
+          "Peristalse; absorção de água, íons e vitaminas; formação das fezes; defecação"
+        ],
+        [
+          "Comprimento aproximado (complemento)",
+          "6 a 7 m",
+          "Cerca de 1,5 m"
+        ]
+      ]
+    },
+    {
+      "titulo": "Lobos do fígado",
+      "fonte": "lousa",
+      "colunas": [
+        "Lobo",
+        "Onde fica",
+        "Para reconhecer na peça"
+      ],
+      "linhas": [
+        [
+          "Direito",
+          "Lado direito",
+          "Maior"
+        ],
+        [
+          "Esquerdo",
+          "Lado esquerdo",
+          "Menor"
+        ],
+        [
+          "Caudado",
+          "Face posterior, em cima, junto à veia cava",
+          "No meio, entre direito e esquerdo"
+        ],
+        [
+          "Quadrado",
+          "Face posterior, embaixo, junto à vesícula",
+          "Ao lado da vesícula"
+        ]
+      ]
+    }
+  ],
+  "caracteristicas": [
+    {
+      "f": "slide",
+      "t": "A boca é formada por bochechas, lábios, palato ósseo/duro e palato mole/úvula."
+    },
+    {
+      "f": "slide",
+      "t": "Esôfago: transporte por peristalse; músculo estriado esquelético + músculo liso."
+    },
+    {
+      "f": "slide",
+      "t": "Intestino grosso: ver apêndice vermiforme (ou apêndice cecal)."
+    }
+  ],
+  "funcoes": [
+    {
+      "f": "slide",
+      "t": "Ingestão, secreção, mistura e propulsão, digestão mecânica e química, absorção e defecação."
+    },
+    {
+      "f": "slide",
+      "t": "Pâncreas: produzir e secretar suco pancreático e hormônios como insulina, glucagon e gastrina."
+    },
+    {
+      "f": "complemento",
+      "t": "Fígado: produz bile, armazena glicogênio e vitaminas, metaboliza e desintoxica substâncias e produz proteínas do plasma."
+    }
+  ],
+  "fisiologia": [
+    {
+      "f": "complemento",
+      "t": "Deglutição em fases: (1) oral preparatória — mastigação e formação do bolo; (2) oral — a língua leva o bolo para trás (voluntária); (3) faríngea — palato mole fecha a nasofaringe, a laringe sobe, a epiglote inclina e as pregas vocais fecham, e o bolo passa para o esôfago (reflexa); (4) esofágica — peristalse leva o bolo ao estômago."
+    },
+    {
+      "f": "complemento",
+      "t": "O estômago mistura o alimento com o suco gástrico (ácido clorídrico e pepsina) formando o quimo, que passa aos poucos pelo piloro."
+    }
+  ],
+  "relacoes": [
+    {
+      "f": "complemento",
+      "t": "Sistema respiratório: a faringe é compartilhada; a laringe fica à frente da laringofaringe e a traqueia à frente do esôfago."
+    },
+    {
+      "f": "complemento",
+      "t": "Sistema nervoso: nervos cranianos V, VII, IX, X e XII participam da mastigação e da deglutição."
+    }
+  ],
+  "fonoaudiologia": [
+    {
+      "f": "complemento",
+      "t": "Lábios, bochechas, língua e palato são estruturas do sistema estomatognático e trabalhadas diretamente em motricidade orofacial (mastigação, sucção, deglutição e fala)."
+    },
+    {
+      "f": "complemento",
+      "t": "Disfagia é a dificuldade de deglutição em qualquer fase (oral, faríngea ou esofágica). A avaliação e a reabilitação das fases oral e faríngea são áreas de atuação do fonoaudiólogo."
+    },
+    {
+      "f": "complemento",
+      "t": "Insuficiência do fechamento velofaríngeo (palato mole) causa hipernasalidade e escape de ar nasal na fala, e pode causar refluxo nasal de alimento."
+    },
+    {
+      "f": "complemento",
+      "t": "O refluxo de conteúdo gástrico até a laringe e a faringe pode irritar a mucosa laríngea e se relacionar a queixas vocais."
+    }
+  ],
+  "aplicacoesClinicas": [
+    {
+      "f": "complemento",
+      "t": "Apendicite: inflamação do apêndice vermiforme, com dor que costuma localizar-se na fossa ilíaca direita."
+    },
+    {
+      "f": "complemento",
+      "t": "Cálculos na vesícula biliar podem obstruir o ducto cístico ou o colédoco."
+    }
+  ],
+  "curiosidades": [
+    {
+      "f": "complemento",
+      "t": "As pregas gástricas desaparecem quase totalmente quando o estômago está muito cheio."
+    },
+    {
+      "f": "complemento",
+      "t": "O fígado é a maior glândula do corpo."
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "atencao",
+      "titulo": "Direita do corpo × direita de quem olha",
+      "texto": "Na peça vista de frente, o lado direito do corpo fica à SUA esquerda. O cólon ascendente fica no lado direito do corpo; o descendente, no lado esquerdo do corpo."
+    },
+    {
+      "tipo": "divergencia",
+      "titulo": "Água: intestino delgado ou grosso?",
+      "texto": "O roteiro diz que o intestino delgado absorve nutrientes (exceto água) e o grosso absorve água. Na fisiologia, a maior parte da água é absorvida no intestino delgado; o intestino grosso absorve o restante e concentra as fezes. Para a prova, siga o roteiro da professora."
+    },
+    {
+      "tipo": "divergencia",
+      "titulo": "Gastrina",
+      "texto": "O roteiro cita a gastrina entre os hormônios do pâncreas. Nos livros, a gastrina é produzida principalmente pelas células G do estômago (antro) e do duodeno; tumores produtores de gastrina (gastrinomas) podem surgir no pâncreas."
+    }
+  ],
+  "correcoesAnotacoes": [],
+  "roteiroPratica": [
+    {
+      "grupo": "Boca e faringe",
+      "itens": [
+        "Lábio superior",
+        "Lábio inferior",
+        "Bochecha",
+        "Língua",
+        "Orofaringe",
+        "Palato duro (ósseo)",
+        "Palato mole (úvula)"
+      ]
+    },
+    {
+      "grupo": "Esôfago e estômago",
+      "itens": [
+        "Esôfago",
+        "Curvatura maior do estômago",
+        "Curvatura menor do estômago",
+        "Cárdia (região inicial do estômago)",
+        "Fundo do estômago",
+        "Corpo do estômago",
+        "Piloro",
+        "Pregas gástricas"
+      ]
+    },
+    {
+      "grupo": "Intestino delgado",
+      "itens": [
+        "Duodeno",
+        "Jejuno",
+        "Íleo"
+      ]
+    },
+    {
+      "grupo": "Intestino grosso",
+      "itens": [
+        "Ceco",
+        "Cólon ascendente",
+        "Cólon transverso",
+        "Cólon descendente",
+        "Cólon sigmoide",
+        "Reto",
+        "Apêndice cecal"
+      ]
+    },
+    {
+      "grupo": "Órgãos acessórios",
+      "itens": [
+        "Vesícula biliar",
+        "Lobo direito do fígado",
+        "Lobo esquerdo do fígado",
+        "Lobo caudado do fígado",
+        "Lobo quadrado do fígado",
+        "Pâncreas"
+      ]
+    }
+  ],
+  "resumo": [
+    "Funções: ingestão, secreção (~7 L), mistura e propulsão, digestão, absorção, defecação.",
+    "Trato GI: boca → faringe → esôfago → estômago → intestino delgado → intestino grosso.",
+    "Acessórios: dentes, língua, glândulas salivares, fígado, vesícula biliar, pâncreas.",
+    "Boca: bochechas, lábios, palato duro e palato mole/úvula.",
+    "Esôfago: peristalse; músculo estriado + liso.",
+    "Estômago: cárdia, fundo, corpo, parte pilórica; curvaturas maior e menor; pregas gástricas.",
+    "Delgado: duodeno, jejuno, íleo. Grosso: ceco (+ apêndice), cólons, reto, canal anal.",
+    "Fígado: lobos direito, esquerdo, quadrado e caudado. Vesícula: fundo, corpo, colo.",
+    "Pâncreas: cabeça, corpo, cauda; ductos principal e acessório."
+  ],
+  "memorizar": [
+    "Cárdia = entrada; piloro = saída do estômago.",
+    "Ordem do intestino delgado: Duodeno → Jejuno → Íleo (\"DJI\").",
+    "Ordem do grosso: ceco → ascendente → transverso → descendente → sigmoide → reto.",
+    "Quadrado perto da vesícula; caudado perto da veia cava."
+  ],
+  "perguntasRevisao": [
+    "Quais são as funções básicas do sistema digestório?",
+    "Quais órgãos são acessórios?",
+    "Quais estruturas formam a boca segundo o roteiro?",
+    "Quais são as regiões e os componentes do estômago?",
+    "Cite as regiões do intestino delgado e do intestino grosso, em ordem.",
+    "Onde ficam os lobos quadrado e caudado do fígado?",
+    "Quais são as regiões do pâncreas e da vesícula biliar?"
+  ],
+  "referencias": [
+    {
+      "tipo": "aula",
+      "texto": "MEDEIROS, Mildred F. Roteiro 6 — Anatomia geral do sistema digestório; roteiro da aula prática de 24/11/2026 (lousa). Universidade Veiga de Almeida."
+    },
+    {
+      "tipo": "livro",
+      "texto": "MOORE, K. L.; DALLEY, A. F.; AGUR, A. M. R. Anatomia orientada para a clínica. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019."
+    },
+    {
+      "tipo": "livro",
+      "texto": "TORTORA, G. J.; DERRICKSON, B. Princípios de anatomia e fisiologia. 14. ed. Rio de Janeiro: Guanabara Koogan, 2016."
+    },
+    {
+      "tipo": "artigo",
+      "texto": "CHAUDHRY, S. R. et al. Anatomy, Abdomen and Pelvis: Stomach. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482334/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "VERNON, H. et al. Anatomy, Abdomen and Pelvis: Liver. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500014/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Anatomy, Abdomen and Pelvis: Gallbladder. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459288/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Physiology, Swallowing. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541071/"
+    }
+  ]
+}

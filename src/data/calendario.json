@@ -1,0 +1,12 @@
+{
+  "_comoEditar": "Eventos fixos do calendário (aulas e provas). Datas no formato AAAA-MM-DD. 'avisos' aparecem em destaque no Dashboard. Eventos pessoais são adicionados pelo próprio site e ficam salvos no navegador.",
+  "avisos": [
+    {"ate": "2026-12-08", "titulo": "Prova 2 — 08/12", "texto": "Coração e vasos da base · Sistema respiratório · Sistema digestório · Sistema urinário · Sistema genital masculino.", "sistemas": ["cardiovascular", "respiratorio", "digestorio", "urinario", "reprodutor"]}
+  ],
+  "eventos": [
+    {"data": "2026-11-17", "titulo": "Aula prática — Coração e Sistema Respiratório (roteiro impresso)", "sistema": "respiratorio"},
+    {"data": "2026-11-24", "titulo": "Aula prática — Sistema Digestório (Profa. Mildred + Profa. Renata)", "sistema": "digestorio"},
+    {"data": "2026-12-01", "titulo": "Aula prática — Sistema Genitourinário", "sistema": "urinario"},
+    {"data": "2026-12-08", "titulo": "PROVA 2", "sistema": ""}
+  ]
+}

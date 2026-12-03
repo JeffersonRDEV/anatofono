@@ -1,0 +1,520 @@
+{
+  "_comoEditar": "Edite os textos livremente. Cada bloco {f, t} tem f = origem: slide (slides da aula) | lousa (roteiro impresso ou lousa da aula prática) | caderno (MINHAS anotações) | complemento (pesquisa) — e t = texto.",
+  "id": "reprodutor",
+  "titulo": "Sistema Reprodutor — Genital Masculino",
+  "subtitulo": "Foco da Prova 2: sistema genital masculino. Inclui noções do feminino vistas nos slides.",
+  "aula": "Roteiro 7 (slides) + lousa da aula prática de Sistema Genitourinário (01/12/2026)",
+  "professora": "Profa. Mildred Medeiros e Profa. Renata",
+  "roteiroPdf": "slides/roteiro-7-urinario-genitais.pdf",
+  "tempoEstudo": "35 min",
+  "palavrasChave": [
+    "testículo",
+    "epidídimo",
+    "escroto",
+    "ducto deferente",
+    "vesícula seminal",
+    "ducto ejaculatório",
+    "próstata",
+    "uretra prostática",
+    "uretra membranosa",
+    "uretra esponjosa",
+    "pênis",
+    "corpo cavernoso",
+    "corpo esponjoso",
+    "glande",
+    "testosterona",
+    "vulva",
+    "ovário",
+    "tuba uterina",
+    "útero"
+  ],
+  "introducao": [
+    {
+      "f": "slide",
+      "t": "O roteiro apresenta a anatomia básica do sistema genital masculino (funções e órgãos) e do sistema genital feminino (órgãos externos e internos)."
+    },
+    {
+      "f": "complemento",
+      "t": "Os sistemas genitais produzem os gametas (espermatozoides e ovócitos) e hormônios sexuais. Esses hormônios têm efeito sobre a laringe — por isso o tema interessa à Fonoaudiologia (muda vocal na puberdade e alterações vocais hormonais)."
+    }
+  ],
+  "objetivos": [
+    "Citar as funções do sistema genital masculino.",
+    "Identificar na peça: próstata, escroto, testículo, epidídimo, ducto deferente e vesícula seminal.",
+    "Identificar as partes do pênis: glande, corpo, corpos cavernosos e corpo esponjoso.",
+    "Diferenciar as porções da uretra masculina: prostática, membranosa e esponjosa.",
+    "Reconhecer as noções básicas do genital feminino vistas nos slides.",
+    "Relacionar os hormônios sexuais com a voz."
+  ],
+  "conceito": [
+    {
+      "f": "slide",
+      "t": "Funções do sistema genital masculino: produção de espermatozoides; síntese de testosterona; cópula (ato sexual)."
+    }
+  ],
+  "localizacao": [
+    {
+      "f": "complemento",
+      "t": "Os órgãos internos femininos ficam na pelve, entre a bexiga (à frente) e o reto (atrás). No homem, os testículos ficam fora da cavidade abdominal, no escroto, e a próstata fica logo abaixo da bexiga."
+    }
+  ],
+  "estruturas": [
+    {
+      "id": "testiculos",
+      "nome": "Testículo",
+      "grupo": "Genital masculino",
+      "fonte": "lousa",
+      "localizacao": "Dentro do escroto, um de cada lado.",
+      "funcao": "Produção de espermatozoides e síntese de testosterona.",
+      "caracteristicas": "Órgão par, ovoide, envolto por uma cápsula fibrosa (túnica albugínea).",
+      "relacoes": "O epidídimo fica colado à sua margem posterior.",
+      "dica": "Minha anotação: listado entre as estruturas a identificar."
+    },
+    {
+      "id": "epididimo",
+      "nome": "Epidídimo",
+      "grupo": "Genital masculino",
+      "fonte": "lousa",
+      "localizacao": "Sobre a margem posterior do testículo.",
+      "funcao": "Armazena os espermatozoides e é onde eles amadurecem.",
+      "caracteristicas": "Estrutura alongada em forma de vírgula (cabeça, corpo e cauda).",
+      "relacoes": "Continua-se com o ducto deferente.",
+      "dica": ""
+    },
+    {
+      "id": "escroto",
+      "nome": "Escroto",
+      "grupo": "Genital masculino",
+      "fonte": "lousa",
+      "localizacao": "Bolsa de pele abaixo do pênis.",
+      "funcao": "Abriga os testículos e ajuda a mantê-los numa temperatura um pouco menor que a do corpo.",
+      "caracteristicas": "Pele fina com músculo liso (dartos).",
+      "relacoes": "Contém testículos e epidídimos.",
+      "dica": ""
+    },
+    {
+      "id": "ducto-deferente",
+      "nome": "Ducto deferente (canal deferente)",
+      "grupo": "Genital masculino",
+      "fonte": "lousa",
+      "localizacao": "Do epidídimo, sobe pelo funículo espermático, entra na pelve e passa por trás da bexiga.",
+      "funcao": "Conduz os espermatozoides do epidídimo até o ducto ejaculatório.",
+      "caracteristicas": "Tubo muscular de parede espessa. No slide aparece como \"canal deferente\".",
+      "relacoes": "Une-se ao ducto da vesícula seminal para formar o ducto ejaculatório.",
+      "dica": "Minha anotação: ducto deferente."
+    },
+    {
+      "id": "vesicula-seminal",
+      "nome": "Vesícula seminal (glândula seminal)",
+      "grupo": "Genital masculino",
+      "fonte": "lousa",
+      "localizacao": "Atrás da bexiga urinária, acima da próstata.",
+      "funcao": "Produz grande parte do líquido do sêmen.",
+      "caracteristicas": "Glândula par, alongada e enovelada.",
+      "relacoes": "Seu ducto junta-se ao ducto deferente formando o ducto ejaculatório.",
+      "dica": ""
+    },
+    {
+      "id": "ducto-ejaculatorio",
+      "nome": "Ducto ejaculatório",
+      "grupo": "Genital masculino",
+      "fonte": "caderno",
+      "localizacao": "Atravessa a próstata e abre-se na uretra prostática.",
+      "funcao": "Leva os espermatozoides e o líquido seminal para a uretra.",
+      "caracteristicas": "Formado pela união do ducto deferente com o ducto da vesícula seminal.",
+      "relacoes": "Dentro da próstata.",
+      "dica": "Minha anotação: próstata — ducto ejaculatório, uretra prostática, uretra membranosa."
+    },
+    {
+      "id": "prostata",
+      "nome": "Próstata",
+      "grupo": "Genital masculino",
+      "fonte": "lousa",
+      "localizacao": "Logo abaixo da bexiga urinária, à frente do reto.",
+      "funcao": "Produz parte do líquido do sêmen.",
+      "caracteristicas": "Glândula do tamanho aproximado de uma noz; é atravessada pela uretra prostática e pelos ductos ejaculatórios.",
+      "relacoes": "Pode ser palpada através do reto.",
+      "dica": "Minha anotação: na próstata se relacionam o ducto ejaculatório e a uretra prostática; logo abaixo vem a uretra membranosa."
+    },
+    {
+      "id": "uretra-prostatica",
+      "nome": "Uretra prostática",
+      "grupo": "Uretra masculina",
+      "fonte": "lousa",
+      "localizacao": "Parte da uretra que atravessa a próstata.",
+      "funcao": "Recebe a urina da bexiga e o sêmen dos ductos ejaculatórios.",
+      "caracteristicas": "Porção mais larga da uretra masculina.",
+      "relacoes": "Vem logo após a saída da bexiga.",
+      "dica": ""
+    },
+    {
+      "id": "uretra-membranosa",
+      "nome": "Uretra membranosa",
+      "grupo": "Uretra masculina",
+      "fonte": "lousa",
+      "localizacao": "Entre a próstata e o pênis, atravessando o assoalho pélvico (períneo).",
+      "funcao": "Conduz urina e sêmen.",
+      "caracteristicas": "Porção mais curta e mais estreita; envolvida pelo músculo esfíncter externo da uretra.",
+      "relacoes": "",
+      "dica": ""
+    },
+    {
+      "id": "uretra-esponjosa",
+      "nome": "Uretra esponjosa",
+      "grupo": "Uretra masculina",
+      "fonte": "lousa",
+      "localizacao": "Dentro do corpo esponjoso do pênis, até o óstio externo na glande.",
+      "funcao": "Conduz urina e sêmen para o exterior.",
+      "caracteristicas": "É a porção mais longa da uretra masculina.",
+      "relacoes": "Envolvida pelo corpo esponjoso.",
+      "dica": ""
+    },
+    {
+      "id": "corpo-penis",
+      "nome": "Corpo do pênis",
+      "grupo": "Pênis",
+      "fonte": "lousa",
+      "localizacao": "Parte livre e alongada do pênis, entre a raiz e a glande.",
+      "funcao": "Órgão da cópula e da passagem da urina e do sêmen.",
+      "caracteristicas": "Formado por três corpos eréteis: dois corpos cavernosos e um corpo esponjoso.",
+      "relacoes": "",
+      "dica": "Minha anotação: corpo do pênis (marcado no slide)."
+    },
+    {
+      "id": "corpos-cavernosos",
+      "nome": "Corpos cavernosos do pênis",
+      "grupo": "Pênis",
+      "fonte": "lousa",
+      "localizacao": "Dois cilindros na parte dorsal (de cima) do pênis.",
+      "funcao": "Enchem-se de sangue na ereção.",
+      "caracteristicas": "Tecido erétil; são os maiores corpos do pênis.",
+      "relacoes": "Ficam acima do corpo esponjoso.",
+      "dica": ""
+    },
+    {
+      "id": "corpo-esponjoso",
+      "nome": "Corpo esponjoso do pênis",
+      "grupo": "Pênis",
+      "fonte": "lousa",
+      "localizacao": "Cilindro único na parte ventral (de baixo) do pênis.",
+      "funcao": "Envolve e protege a uretra esponjosa.",
+      "caracteristicas": "Tecido erétil; sua extremidade dilatada forma a glande.",
+      "relacoes": "Contém a uretra esponjosa.",
+      "dica": ""
+    },
+    {
+      "id": "glande",
+      "nome": "Glande do pênis",
+      "grupo": "Pênis",
+      "fonte": "lousa",
+      "localizacao": "Extremidade do pênis.",
+      "funcao": "Contém o óstio externo da uretra; região muito sensível.",
+      "caracteristicas": "Expansão do corpo esponjoso.",
+      "relacoes": "Recoberta pelo prepúcio.",
+      "dica": ""
+    },
+    {
+      "id": "vulva",
+      "nome": "Vulva (órgãos externos femininos)",
+      "grupo": "Genital feminino",
+      "fonte": "slide",
+      "localizacao": "Região externa do períneo feminino.",
+      "funcao": "Proteção dos óstios da uretra e da vagina; sensibilidade.",
+      "caracteristicas": "Monte pubiano (púbis); grandes lábios (2); pequenos lábios (2); prepúcio do clitóris; clitóris (1); óstio externo da uretra (1); óstio externo da vagina (1).",
+      "relacoes": "",
+      "dica": "Visto nos slides; não está na lista da lousa para a Prova 2."
+    },
+    {
+      "id": "ovarios",
+      "nome": "Ovários",
+      "grupo": "Genital feminino",
+      "fonte": "slide",
+      "localizacao": "Na pelve, um de cada lado do útero.",
+      "funcao": "Produção de ovócitos e de hormônios (estrógeno e progesterona).",
+      "caracteristicas": "Par.",
+      "relacoes": "Próximos às fímbrias da tuba uterina.",
+      "dica": "Visto nos slides; não está na lista da lousa para a Prova 2."
+    },
+    {
+      "id": "tubas",
+      "nome": "Tubas uterinas",
+      "grupo": "Genital feminino",
+      "fonte": "slide",
+      "localizacao": "Do útero em direção aos ovários.",
+      "funcao": "Captam o ovócito e o conduzem ao útero; local habitual da fecundação.",
+      "caracteristicas": "Partes: infundíbulo (com fímbrias), ampola, istmo e parte uterina.",
+      "relacoes": "",
+      "dica": "Visto nos slides; não está na lista da lousa para a Prova 2."
+    },
+    {
+      "id": "utero",
+      "nome": "Útero",
+      "grupo": "Genital feminino",
+      "fonte": "slide",
+      "localizacao": "Na pelve, entre a bexiga e o reto.",
+      "funcao": "Abriga e nutre o embrião/feto durante a gestação.",
+      "caracteristicas": "Partes: fundo, corpo e colo (cérvix).",
+      "relacoes": "",
+      "dica": "Visto nos slides; não está na lista da lousa para a Prova 2."
+    },
+    {
+      "id": "vagina",
+      "nome": "Vagina",
+      "grupo": "Genital feminino",
+      "fonte": "slide",
+      "localizacao": "Do colo do útero até o vestíbulo da vagina.",
+      "funcao": "Canal da cópula e do parto; saída do fluxo menstrual.",
+      "caracteristicas": "Tubo fibromuscular.",
+      "relacoes": "Atrás da bexiga e da uretra; à frente do reto.",
+      "dica": "Visto nos slides; não está na lista da lousa para a Prova 2."
+    },
+    {
+      "id": "bartholin",
+      "nome": "Glândulas vestibulares maiores (de Bartholin)",
+      "grupo": "Genital feminino",
+      "fonte": "slide",
+      "localizacao": "Uma de cada lado do óstio da vagina.",
+      "funcao": "Secretam muco que lubrifica o vestíbulo.",
+      "caracteristicas": "Pequenas, pares.",
+      "relacoes": "",
+      "dica": "Visto nos slides; não está na lista da lousa para a Prova 2."
+    }
+  ],
+  "tabelas": [
+    {
+      "titulo": "Caminho do espermatozoide",
+      "fonte": "complemento",
+      "colunas": [
+        "Etapa",
+        "Estrutura"
+      ],
+      "linhas": [
+        [
+          "1",
+          "Testículo (produção)"
+        ],
+        [
+          "2",
+          "Epidídimo (amadurecimento)"
+        ],
+        [
+          "3",
+          "Ducto deferente"
+        ],
+        [
+          "4",
+          "Ducto ejaculatório (+ vesícula seminal)"
+        ],
+        [
+          "5",
+          "Uretra prostática (+ próstata)"
+        ],
+        [
+          "6",
+          "Uretra membranosa"
+        ],
+        [
+          "7",
+          "Uretra esponjosa → glande"
+        ]
+      ]
+    },
+    {
+      "titulo": "Partes do pênis",
+      "fonte": "lousa",
+      "colunas": [
+        "Estrutura",
+        "Onde fica",
+        "Detalhe"
+      ],
+      "linhas": [
+        [
+          "Corpos cavernosos (2)",
+          "Parte de cima (dorsal)",
+          "Maiores; tecido erétil"
+        ],
+        [
+          "Corpo esponjoso (1)",
+          "Parte de baixo (ventral)",
+          "Envolve a uretra esponjosa"
+        ],
+        [
+          "Glande",
+          "Ponta",
+          "Expansão do corpo esponjoso"
+        ],
+        [
+          "Corpo do pênis",
+          "Parte alongada",
+          "Formado pelos 3 corpos eréteis"
+        ]
+      ]
+    },
+    {
+      "titulo": "Órgãos femininos",
+      "fonte": "slide",
+      "colunas": [
+        "Externos (vulva)",
+        "Internos"
+      ],
+      "linhas": [
+        [
+          "Monte pubiano",
+          "Ovários"
+        ],
+        [
+          "Grandes lábios (2)",
+          "Tubas uterinas"
+        ],
+        [
+          "Pequenos lábios (2)",
+          "Útero"
+        ],
+        [
+          "Prepúcio do clitóris e clitóris",
+          "Vagina"
+        ],
+        [
+          "Óstios externos da uretra e da vagina",
+          "Glândulas de Bartholin (vestibulares)"
+        ]
+      ]
+    }
+  ],
+  "caracteristicas": [
+    {
+      "f": "slide",
+      "t": "O roteiro mostra imagens do sistema reprodutor masculino, da vesícula seminal e do sistema genital feminino interno (ovário, tuba uterina, útero, vagina)."
+    }
+  ],
+  "funcoes": [
+    {
+      "f": "slide",
+      "t": "Masculino: produção de espermatozoides, síntese de testosterona e cópula."
+    },
+    {
+      "f": "complemento",
+      "t": "Feminino: produção de ovócitos e hormônios, fecundação (tuba), gestação (útero) e parto."
+    }
+  ],
+  "fisiologia": [
+    {
+      "f": "complemento",
+      "t": "Os hormônios sexuais (testosterona, estrógeno e progesterona) controlam o desenvolvimento das características sexuais secundárias na puberdade, entre elas o crescimento da laringe."
+    }
+  ],
+  "relacoes": [
+    {
+      "f": "complemento",
+      "t": "Sistema urinário: a uretra masculina é comum às vias urinária e genital."
+    }
+  ],
+  "fonoaudiologia": [
+    {
+      "f": "complemento",
+      "t": "Muda vocal: na puberdade, a testosterona promove crescimento da laringe e aumento do comprimento e da massa das pregas vocais, tornando a voz mais grave — mudança bem mais acentuada nos meninos."
+    },
+    {
+      "f": "complemento",
+      "t": "As pregas vocais possuem receptores hormonais; variações hormonais (ciclo menstrual, gestação, menopausa) podem alterar a voz em algumas pessoas."
+    },
+    {
+      "f": "complemento",
+      "t": "O uso de andrógenos (por exemplo, anabolizantes) pode agravar a voz de forma permanente em mulheres."
+    }
+  ],
+  "aplicacoesClinicas": [
+    {
+      "f": "complemento",
+      "t": "Gravidez tubária (ectópica): o embrião se implanta na tuba uterina, mais comumente na ampola; é uma emergência médica pelo risco de ruptura."
+    }
+  ],
+  "curiosidades": [
+    {
+      "f": "complemento",
+      "t": "Os testículos ficam fora do abdome porque a produção de espermatozoides precisa de temperatura um pouco menor que a do corpo."
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "atencao",
+      "titulo": "Prova 2 (08/12)",
+      "texto": "A lousa lembra os conteúdos da Prova 2: coração e vasos da base, sistema respiratório, sistema digestório, sistema urinário e sistema GENITAL MASCULINO. O genital feminino aparece nos slides, mas não está nessa lista."
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Minha anotação",
+      "texto": "Próstata → ducto ejaculatório, uretra prostática, uretra membranosa. Pênis → uretra esponjosa, corpo cavernoso, corpo esponjoso, glande, corpo do pênis. Também: testículo, escroto, ducto deferente."
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Pergunta do roteiro",
+      "texto": "\"Gravidez tubária?\" — gestação fora do útero, com implantação na tuba uterina."
+    }
+  ],
+  "correcoesAnotacoes": [],
+  "roteiroPratica": [
+    {
+      "grupo": "Genital masculino",
+      "itens": [
+        "Próstata",
+        "Escroto",
+        "Testículo",
+        "Epidídimo",
+        "Ducto deferente",
+        "Vesícula seminal"
+      ]
+    },
+    {
+      "grupo": "Pênis",
+      "itens": [
+        "Glande do pênis",
+        "Corpo do pênis",
+        "Corpo cavernoso do pênis",
+        "Corpo esponjoso do pênis"
+      ]
+    },
+    {
+      "grupo": "Uretra masculina",
+      "itens": [
+        "Uretra prostática",
+        "Uretra membranosa",
+        "Uretra esponjosa"
+      ]
+    }
+  ],
+  "resumo": [
+    "Funções (slide): produção de espermatozoides, síntese de testosterona e cópula.",
+    "Testículo (no escroto) produz espermatozoides; epidídimo armazena e amadurece.",
+    "Ducto deferente + ducto da vesícula seminal = ducto ejaculatório, que atravessa a próstata.",
+    "Uretra masculina: prostática → membranosa → esponjosa.",
+    "Pênis: 2 corpos cavernosos (em cima), 1 corpo esponjoso (embaixo, com a uretra), glande na ponta.",
+    "Genital feminino (slides): vulva, ovários, tubas uterinas, útero e vagina."
+  ],
+  "memorizar": [
+    "Uretra: Prostática → Membranosa → Esponjosa.",
+    "Cavernosos = 2, em cima; esponjoso = 1, embaixo, com a uretra.",
+    "Vesícula seminal fica atrás da bexiga; próstata, abaixo dela."
+  ],
+  "perguntasRevisao": [
+    "Quais são as funções do sistema genital masculino?",
+    "Qual o caminho do espermatozoide do testículo até a glande?",
+    "Quais estruturas atravessam a próstata?",
+    "Quais são as porções da uretra masculina, em ordem?",
+    "Quais corpos eréteis formam o pênis e onde fica cada um?"
+  ],
+  "referencias": [
+    {
+      "tipo": "aula",
+      "texto": "MEDEIROS, Mildred. Roteiro 7 — Anatomia básica dos sistemas genitais (Aula 10) e roteiro da aula prática de Sistema Genitourinário (lousa, 01/12/2026). Universidade Veiga de Almeida."
+    },
+    {
+      "tipo": "livro",
+      "texto": "MOORE, K. L.; DALLEY, A. F.; AGUR, A. M. R. Anatomia orientada para a clínica. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019."
+    },
+    {
+      "tipo": "livro",
+      "texto": "BEHLAU, M. (org.). Voz: o livro do especialista. Rio de Janeiro: Revinter, 2001. v. 1."
+    }
+  ]
+}

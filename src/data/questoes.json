@@ -1,0 +1,1229 @@
+{
+  "_comoEditar": "Cada questão: 5 alternativas, 'correta' = índice da certa (0 = A, 1 = B, 2 = C, 3 = D, 4 = E). 'justificativas' explica cada alternativa na mesma ordem. 'dificuldade': facil | medio | dificil. 'sistema' deve ser o id de um conteúdo. 'pratica': true = cobra estrutura das listas do roteiro impresso/lousas (aparece no filtro 'Só prova prática').",
+  "questoes": [
+    {
+      "id": "cv01",
+      "sistema": "cardiovascular",
+      "assunto": "Generalidades",
+      "dificuldade": "facil",
+      "enunciado": "Segundo o roteiro, o sistema cardiovascular é composto por:",
+      "alternativas": [
+        "Coração e pulmões",
+        "Coração, vasos sanguíneos (artérias, capilares e veias) e sangue",
+        "Coração, linfa e linfonodos",
+        "Artérias e veias apenas",
+        "Coração, baço e medula óssea"
+      ],
+      "correta": 1,
+      "explicacao": "O roteiro define: coração + vasos sanguíneos (artérias, capilares sanguíneos e veias) + sangue.",
+      "justificativas": [
+        "Pulmões pertencem ao sistema respiratório.",
+        "Correta: exatamente a composição apresentada no roteiro.",
+        "Linfa e linfonodos são do sistema linfático.",
+        "Faltam o coração, os capilares e o sangue.",
+        "Baço e medula óssea não fazem parte da definição dada."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "cv02",
+      "sistema": "cardiovascular",
+      "assunto": "Vasos sanguíneos",
+      "dificuldade": "facil",
+      "enunciado": "Qual vaso é o local onde ocorre a troca de O2, CO2 e outras substâncias entre o sangue e os tecidos?",
+      "alternativas": [
+        "Artéria de grande calibre",
+        "Veia de médio calibre",
+        "Capilar sanguíneo",
+        "Arteríola",
+        "Vênula"
+      ],
+      "correta": 2,
+      "explicacao": "Os capilares, visíveis só ao microscópio, são o local das trocas entre sangue e tecido.",
+      "justificativas": [
+        "Artérias transportam sangue do coração para a periferia.",
+        "Veias trazem o sangue de volta ao coração.",
+        "Correta.",
+        "Arteríolas se ramificam formando os capilares, mas a troca ocorre nos capilares.",
+        "Vênulas se formam pela fusão dos capilares; transportam, não trocam."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "cv03",
+      "sistema": "cardiovascular",
+      "assunto": "Vasos sanguíneos",
+      "dificuldade": "facil",
+      "enunciado": "Que característica das veias está destacada no roteiro?",
+      "alternativas": [
+        "Saem do ventrículo esquerdo",
+        "Possuem valvas que auxiliam o retorno do sangue",
+        "Só são visíveis ao microscópio",
+        "Sempre transportam sangue oxigenado",
+        "Não se ramificam"
+      ],
+      "correta": 1,
+      "explicacao": "As veias transportam o sangue de volta ao coração e possuem valvas para auxiliar esse retorno.",
+      "justificativas": [
+        "Quem sai do VE é a aorta, uma artéria.",
+        "Correta.",
+        "Isso descreve os capilares.",
+        "As veias pulmonares levam sangue oxigenado, mas as demais veias levam sangue pobre em O2.",
+        "Veias se fundem e formam vasos maiores; a afirmação não é a destacada."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "cv04",
+      "sistema": "cardiovascular",
+      "assunto": "Circulação",
+      "dificuldade": "medio",
+      "enunciado": "Na circulação pulmonar (pequena circulação), o sangue sai do:",
+      "alternativas": [
+        "Ventrículo esquerdo pela aorta",
+        "Átrio direito pela veia cava",
+        "Ventrículo direito pelo tronco pulmonar",
+        "Átrio esquerdo pelas veias pulmonares",
+        "Ventrículo esquerdo pelo tronco pulmonar"
+      ],
+      "correta": 2,
+      "explicacao": "Pequena circulação: VD → tronco pulmonar → artérias pulmonares → pulmões → veias pulmonares → AE.",
+      "justificativas": [
+        "Esse é o início da circulação sistêmica.",
+        "As veias cavas CHEGAM ao átrio direito.",
+        "Correta.",
+        "As veias pulmonares chegam ao átrio esquerdo, no fim da pequena circulação.",
+        "O tronco pulmonar sai do ventrículo direito, não do esquerdo."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "cv05",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia externa",
+      "dificuldade": "medio",
+      "enunciado": "Quais são as faces do coração citadas no roteiro?",
+      "alternativas": [
+        "Anterior, posterior e lateral",
+        "Esternocostal, diafragmática e pulmonar",
+        "Costal, mediastinal e diafragmática",
+        "Superior, inferior e medial",
+        "Ventral, dorsal e apical"
+      ],
+      "correta": 1,
+      "explicacao": "O roteiro lista as faces esternocostal, diafragmática e pulmonar.",
+      "justificativas": [
+        "Termos genéricos, não os nomes das faces.",
+        "Correta.",
+        "Essas são faces do PULMÃO.",
+        "Termos de direção, não faces cardíacas.",
+        "Não são os nomes usados."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "cv06",
+      "sistema": "cardiovascular",
+      "assunto": "Parede cardíaca",
+      "dificuldade": "facil",
+      "enunciado": "A camada muscular da parede do coração, responsável pela contração, é o:",
+      "alternativas": [
+        "Endocárdio",
+        "Epicárdio",
+        "Pericárdio fibroso",
+        "Miocárdio",
+        "Septo interventricular"
+      ],
+      "correta": 3,
+      "explicacao": "A parede tem três camadas: endocárdio (interna), miocárdio (muscular, média) e epicárdio (externa).",
+      "justificativas": [
+        "Camada interna, de revestimento.",
+        "Camada externa.",
+        "Envoltório externo do coração, não faz parte da parede contrátil.",
+        "Correta.",
+        "É uma parede entre os ventrículos, não uma camada."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "cv07",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia interna",
+      "dificuldade": "medio",
+      "enunciado": "Qual a função dos músculos papilares?",
+      "alternativas": [
+        "Produzir o impulso elétrico do coração",
+        "Tensionar as cordas tendíneas para manter as cúspides fechadas durante a contração ventricular",
+        "Abrir a valva da aorta",
+        "Separar os dois átrios",
+        "Irrigar o miocárdio"
+      ],
+      "correta": 1,
+      "explicacao": "Ao contrair com o ventrículo, os músculos papilares tensionam as cordas tendíneas e impedem que as cúspides sejam empurradas para dentro do átrio.",
+      "justificativas": [
+        "Isso é função do nó sinoatrial.",
+        "Correta.",
+        "A valva da aorta abre pela pressão do sangue; não tem músculos papilares.",
+        "Quem separa os átrios é o septo interatrial.",
+        "A irrigação é feita pelas artérias coronárias."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "cv08",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia interna",
+      "dificuldade": "medio",
+      "enunciado": "Na peça em corte, por que o endocárdio dos ventrículos parece rugoso, enquanto o dos átrios parece liso?",
+      "alternativas": [
+        "Por causa das trabéculas cárneas nos ventrículos",
+        "Porque os ventrículos não têm endocárdio",
+        "Por causa das veias pulmonares",
+        "Porque o átrio é formado por cartilagem",
+        "Por causa do pericárdio"
+      ],
+      "correta": 0,
+      "explicacao": "As paredes internas dos ventrículos têm feixes musculares salientes (trabéculas cárneas), que dão o aspecto rugoso.",
+      "justificativas": [
+        "Correta.",
+        "Todas as câmaras são revestidas por endocárdio.",
+        "As veias pulmonares chegam ao átrio esquerdo e não explicam o aspecto.",
+        "O coração não tem paredes cartilaginosas.",
+        "O pericárdio envolve o coração por fora."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "cv09",
+      "sistema": "cardiovascular",
+      "assunto": "Fonoaudiologia",
+      "dificuldade": "dificil",
+      "enunciado": "Qual nervo relacionado à voz contorna o arco da aorta e pode ser lesado em doenças ou cirurgias dessa região?",
+      "alternativas": [
+        "Nervo hipoglosso",
+        "Nervo facial",
+        "Nervo laríngeo recorrente esquerdo",
+        "Nervo frênico direito",
+        "Nervo trigêmeo"
+      ],
+      "correta": 2,
+      "explicacao": "O laríngeo recorrente esquerdo, ramo do vago, contorna o arco da aorta antes de subir à laringe; sua lesão pode paralisar a prega vocal esquerda.",
+      "justificativas": [
+        "O hipoglosso inerva a língua e não entra no tórax.",
+        "O facial inerva a mímica facial.",
+        "Correta.",
+        "O frênico inerva o diafragma; não participa da fonação.",
+        "O trigêmeo inerva a mastigação e a sensibilidade da face."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp01",
+      "sistema": "respiratorio",
+      "assunto": "Faringe",
+      "dificuldade": "facil",
+      "enunciado": "Segundo o roteiro, a faringe é:",
+      "alternativas": [
+        "Um tubo cartilaginoso que liga laringe e brônquios",
+        "Um ducto muscular que conecta a cavidade nasal, a cavidade oral e a laringe",
+        "Uma cavidade óssea do crânio",
+        "O órgão da produção da voz",
+        "A primeira parte do estômago"
+      ],
+      "correta": 1,
+      "explicacao": "Definição do roteiro: ducto muscular que conecta cavidade nasal, cavidade oral e laringe.",
+      "justificativas": [
+        "Isso lembra a traqueia.",
+        "Correta.",
+        "A faringe é muscular, não óssea.",
+        "A produção da voz ocorre na laringe.",
+        "A faringe fica no pescoço, bem acima do estômago."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp02",
+      "sistema": "respiratorio",
+      "assunto": "Faringe",
+      "dificuldade": "facil",
+      "enunciado": "A parte da faringe localizada atrás da língua é a:",
+      "alternativas": [
+        "Nasofaringe",
+        "Laringofaringe",
+        "Orofaringe",
+        "Laringe",
+        "Cavidade nasal"
+      ],
+      "correta": 2,
+      "explicacao": "Orofaringe: atrás da boca e da base da língua.",
+      "justificativas": [
+        "Fica atrás da cavidade nasal (conchas), acima do palato mole.",
+        "Fica atrás da laringe, perto da epiglote.",
+        "Correta.",
+        "A laringe não é parte da faringe.",
+        "A cavidade nasal fica à frente da nasofaringe."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp03",
+      "sistema": "respiratorio",
+      "assunto": "Cavidade nasal",
+      "dificuldade": "medio",
+      "enunciado": "Os meatos nasais são:",
+      "alternativas": [
+        "Ossos da parede medial da cavidade nasal",
+        "Espaços situados abaixo de cada concha nasal",
+        "Cartilagens do nariz externo",
+        "Aberturas da tuba auditiva",
+        "Partes da faringe"
+      ],
+      "correta": 1,
+      "explicacao": "Cada concha (superior, média, inferior) cobre um espaço abaixo dela: o meato correspondente.",
+      "justificativas": [
+        "A parede medial é o septo nasal.",
+        "Correta.",
+        "Os meatos não são cartilagens.",
+        "A tuba auditiva abre-se na nasofaringe.",
+        "Os meatos pertencem à cavidade nasal."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp04",
+      "sistema": "respiratorio",
+      "assunto": "Laringe",
+      "dificuldade": "facil",
+      "enunciado": "Em que nível vertebral se situa a laringe, segundo o roteiro?",
+      "alternativas": [
+        "C1 a C3",
+        "C4 a C6",
+        "C6 a T4",
+        "T4 a T5",
+        "T12 a L3"
+      ],
+      "correta": 1,
+      "explicacao": "A laringe fica na linha mediana do pescoço, diante da 4ª, 5ª e 6ª vértebras cervicais.",
+      "justificativas": [
+        "Acima da laringe.",
+        "Correta.",
+        "Esse é o trajeto da traqueia.",
+        "Nível da carina/bifurcação traqueal.",
+        "Nível aproximado dos rins."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp05",
+      "sistema": "respiratorio",
+      "assunto": "Laringe",
+      "dificuldade": "medio",
+      "enunciado": "Qual alternativa NÃO é uma função da laringe citada no roteiro?",
+      "alternativas": [
+        "Passagem de ar durante a respiração",
+        "Produção do som (caixa de voz)",
+        "Impedir a entrada de alimento nas vias respiratórias",
+        "Troca gasosa",
+        "Todas as anteriores são funções da laringe"
+      ],
+      "correta": 3,
+      "explicacao": "Troca gasosa ocorre nos alvéolos pulmonares, não na laringe.",
+      "justificativas": [
+        "É função citada.",
+        "É função citada.",
+        "É função citada.",
+        "Correta: não é função da laringe.",
+        "Incorreta, pois a troca gasosa não é função laríngea."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp06",
+      "sistema": "respiratorio",
+      "assunto": "Laringe",
+      "dificuldade": "medio",
+      "enunciado": "Durante a deglutição, a epiglote:",
+      "alternativas": [
+        "Fecha a traqueia diretamente na carina",
+        "Inclina-se para trás e ajuda a cobrir a entrada da laringe",
+        "Abre a nasofaringe",
+        "Empurra o alimento para o estômago",
+        "Produz saliva"
+      ],
+      "correta": 1,
+      "explicacao": "A epiglote ajuda a cobrir o ádito da laringe, junto com a elevação laríngea e o fechamento das pregas vocais.",
+      "justificativas": [
+        "A carina fica no tórax, longe da epiglote.",
+        "Correta.",
+        "Quem fecha a nasofaringe é o palato mole.",
+        "A propulsão é da língua, faringe e esôfago.",
+        "Saliva vem das glândulas salivares."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp07",
+      "sistema": "respiratorio",
+      "assunto": "Traqueia",
+      "dificuldade": "facil",
+      "enunciado": "A traqueia se estende de:",
+      "alternativas": [
+        "C1 a C4",
+        "C4 a C6",
+        "C6 a T4–T5",
+        "T5 a T12",
+        "L1 a L3"
+      ],
+      "correta": 2,
+      "explicacao": "Do roteiro: da parte inferior da laringe, na altura de C6, até T4–T5, onde se bifurca.",
+      "justificativas": [
+        "Nível da faringe superior.",
+        "Nível da laringe.",
+        "Correta.",
+        "Abaixo da bifurcação.",
+        "Região lombar."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp08",
+      "sistema": "respiratorio",
+      "assunto": "Traqueia",
+      "dificuldade": "facil",
+      "enunciado": "O ponto onde a traqueia se bifurca nos dois brônquios principais é chamado de:",
+      "alternativas": [
+        "Hilo",
+        "Carina",
+        "Glote",
+        "Cárdia",
+        "Língula"
+      ],
+      "correta": 1,
+      "explicacao": "A carina é a crista na bifurcação da traqueia.",
+      "justificativas": [
+        "Hilo é a entrada do pulmão.",
+        "Correta.",
+        "Glote é o espaço entre as pregas vocais.",
+        "Cárdia é região do estômago.",
+        "Língula é parte do pulmão esquerdo."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp09",
+      "sistema": "respiratorio",
+      "assunto": "Brônquios",
+      "dificuldade": "medio",
+      "enunciado": "Comparado ao esquerdo, o brônquio principal direito é:",
+      "alternativas": [
+        "Mais longo e mais fino",
+        "Mais curto, mais largo e mais vertical",
+        "Igual em tudo",
+        "Mais horizontal",
+        "Ausente em alguns adultos"
+      ],
+      "correta": 1,
+      "explicacao": "Direito: curto, largo e vertical. Esquerdo: longo, fino e horizontal.",
+      "justificativas": [
+        "Isso descreve o esquerdo.",
+        "Correta.",
+        "Há diferenças claras.",
+        "O esquerdo é mais horizontal.",
+        "Não há essa ausência."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp10",
+      "sistema": "respiratorio",
+      "assunto": "Brônquios",
+      "dificuldade": "dificil",
+      "enunciado": "Em um paciente com disfagia que aspira alimento, para qual pulmão o material tende a ir com mais frequência e por quê?",
+      "alternativas": [
+        "Esquerdo, porque é maior",
+        "Direito, porque o brônquio principal direito é mais curto, largo e vertical",
+        "Esquerdo, por causa da língula",
+        "Os dois igualmente",
+        "Direito, porque tem fissura horizontal"
+      ],
+      "correta": 1,
+      "explicacao": "A anatomia do brônquio principal direito favorece a entrada do material aspirado.",
+      "justificativas": [
+        "O esquerdo é o menor.",
+        "Correta.",
+        "A língula não determina o trajeto.",
+        "Há predominância do lado direito.",
+        "A fissura não explica o trajeto do material aspirado."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "rp11",
+      "sistema": "respiratorio",
+      "assunto": "Pulmões",
+      "dificuldade": "facil",
+      "enunciado": "Quantos lobos e fissuras possui o pulmão direito?",
+      "alternativas": [
+        "2 lobos e 1 fissura",
+        "3 lobos e 2 fissuras",
+        "3 lobos e 1 fissura",
+        "2 lobos e 2 fissuras",
+        "4 lobos e 3 fissuras"
+      ],
+      "correta": 1,
+      "explicacao": "Pulmão direito: lobos superior, médio e inferior; fissuras oblíqua e horizontal.",
+      "justificativas": [
+        "Isso é o pulmão esquerdo.",
+        "Correta.",
+        "Faltou a fissura horizontal.",
+        "Combinação inexistente.",
+        "Nenhum pulmão tem 4 lobos."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp12",
+      "sistema": "respiratorio",
+      "assunto": "Pulmões",
+      "dificuldade": "medio",
+      "enunciado": "A língula é encontrada:",
+      "alternativas": [
+        "No lobo médio do pulmão direito",
+        "No lobo superior do pulmão esquerdo",
+        "No lobo inferior do pulmão direito",
+        "Na traqueia",
+        "No lobo inferior do pulmão esquerdo"
+      ],
+      "correta": 1,
+      "explicacao": "A língula é uma projeção do lobo superior do pulmão esquerdo, abaixo da incisura cardíaca.",
+      "justificativas": [
+        "O pulmão direito não tem língula.",
+        "Correta.",
+        "O pulmão direito não tem língula.",
+        "Não pertence à traqueia.",
+        "Pertence ao lobo superior, não ao inferior."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp13",
+      "sistema": "respiratorio",
+      "assunto": "Pleura",
+      "dificuldade": "medio",
+      "enunciado": "A pleura que se adere ao tecido pulmonar é a:",
+      "alternativas": [
+        "Pleura parietal",
+        "Pleura visceral",
+        "Pericárdio",
+        "Recesso costodiafragmático",
+        "Fáscia endotorácica"
+      ],
+      "correta": 1,
+      "explicacao": "Visceral = aderida ao pulmão; parietal = em contato com as paredes da cavidade torácica e o mediastino.",
+      "justificativas": [
+        "A parietal reveste as paredes torácicas.",
+        "Correta.",
+        "Pericárdio envolve o coração.",
+        "É um espaço da cavidade pleural.",
+        "Não é a lâmina aderida ao pulmão."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg01",
+      "sistema": "digestorio",
+      "assunto": "Generalidades",
+      "dificuldade": "facil",
+      "enunciado": "Qual destes é um ÓRGÃO ACESSÓRIO do sistema digestório?",
+      "alternativas": [
+        "Esôfago",
+        "Estômago",
+        "Pâncreas",
+        "Intestino delgado",
+        "Faringe"
+      ],
+      "correta": 2,
+      "explicacao": "Órgãos acessórios: dentes, língua, glândulas salivares, fígado, vesícula biliar e pâncreas.",
+      "justificativas": [
+        "Faz parte do trato gastrointestinal.",
+        "Faz parte do trato gastrointestinal.",
+        "Correta.",
+        "Faz parte do trato gastrointestinal.",
+        "Faz parte do trato gastrointestinal."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "dg02",
+      "sistema": "digestorio",
+      "assunto": "Generalidades",
+      "dificuldade": "medio",
+      "enunciado": "Segundo o roteiro, a secreção diária do sistema digestório é de aproximadamente:",
+      "alternativas": [
+        "700 mL",
+        "2 litros",
+        "7 litros",
+        "17 litros",
+        "70 litros"
+      ],
+      "correta": 2,
+      "explicacao": "O roteiro cita cerca de 7 litros de secreção (ácido, tampões e enzimas).",
+      "justificativas": [
+        "Valor baixo demais.",
+        "Valor baixo demais.",
+        "Correta.",
+        "Valor alto demais.",
+        "Valor alto demais."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "dg03",
+      "sistema": "digestorio",
+      "assunto": "Boca",
+      "dificuldade": "facil",
+      "enunciado": "Qual estrutura termina na úvula?",
+      "alternativas": [
+        "Palato duro",
+        "Palato mole",
+        "Língua",
+        "Epiglote",
+        "Bochecha"
+      ],
+      "correta": 1,
+      "explicacao": "A úvula é a projeção central do palato mole.",
+      "justificativas": [
+        "O palato duro é ósseo e continua com o mole.",
+        "Correta.",
+        "A língua não termina na úvula.",
+        "A epiglote fica na laringe.",
+        "A bochecha é parede lateral da boca."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg04",
+      "sistema": "digestorio",
+      "assunto": "Esôfago",
+      "dificuldade": "medio",
+      "enunciado": "Qual a constituição muscular básica do esôfago descrita no roteiro?",
+      "alternativas": [
+        "Apenas músculo liso",
+        "Apenas músculo estriado cardíaco",
+        "Músculo estriado esquelético + músculo liso",
+        "Cartilagem e músculo liso",
+        "Apenas tecido conjuntivo"
+      ],
+      "correta": 2,
+      "explicacao": "Estriado esquelético na parte superior e liso na inferior.",
+      "justificativas": [
+        "Incompleto.",
+        "Músculo cardíaco só existe no coração.",
+        "Correta.",
+        "O esôfago não tem cartilagem.",
+        "Ele é muscular."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "dg05",
+      "sistema": "digestorio",
+      "assunto": "Estômago",
+      "dificuldade": "facil",
+      "enunciado": "A região inicial do estômago, onde o esôfago desemboca, é a:",
+      "alternativas": [
+        "Piloro",
+        "Cárdia",
+        "Fundo",
+        "Antro pilórico",
+        "Curvatura maior"
+      ],
+      "correta": 1,
+      "explicacao": "Lembrete da lousa: a cárdia é a região inicial do estômago.",
+      "justificativas": [
+        "Piloro é a saída do estômago.",
+        "Correta.",
+        "O fundo fica acima do nível da cárdia.",
+        "O antro faz parte da parte pilórica, no final.",
+        "É uma margem, não uma região de entrada."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg06",
+      "sistema": "digestorio",
+      "assunto": "Estômago",
+      "dificuldade": "medio",
+      "enunciado": "Quais são as regiões do estômago segundo o roteiro?",
+      "alternativas": [
+        "Cabeça, corpo e cauda",
+        "Fundo, corpo e pilórica",
+        "Fundo, corpo e colo",
+        "Duodeno, jejuno e íleo",
+        "Ápice, base e hilo"
+      ],
+      "correta": 1,
+      "explicacao": "Estômago: regiões fundo, corpo e pilórica.",
+      "justificativas": [
+        "Regiões do pâncreas.",
+        "Correta.",
+        "Regiões da vesícula biliar.",
+        "Regiões do intestino delgado.",
+        "Termos de pulmão/rim."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg07",
+      "sistema": "digestorio",
+      "assunto": "Estômago",
+      "dificuldade": "facil",
+      "enunciado": "As dobras onduladas da mucosa vistas no estômago aberto são as:",
+      "alternativas": [
+        "Pregas vocais",
+        "Pregas gástricas",
+        "Haustros",
+        "Tênias",
+        "Vilosidades da língua"
+      ],
+      "correta": 1,
+      "explicacao": "Pregas gástricas permitem a distensão do estômago.",
+      "justificativas": [
+        "Ficam na laringe.",
+        "Correta.",
+        "Haustros são saculações do intestino grosso.",
+        "Tênias são faixas musculares do intestino grosso.",
+        "Não existem no estômago."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg08",
+      "sistema": "digestorio",
+      "assunto": "Intestinos",
+      "dificuldade": "facil",
+      "enunciado": "Qual a ordem correta das regiões do intestino delgado?",
+      "alternativas": [
+        "Jejuno, duodeno, íleo",
+        "Íleo, jejuno, duodeno",
+        "Duodeno, jejuno, íleo",
+        "Duodeno, íleo, jejuno",
+        "Ceco, jejuno, íleo"
+      ],
+      "correta": 2,
+      "explicacao": "1º duodeno, 2º jejuno, 3º íleo.",
+      "justificativas": [
+        "Ordem errada.",
+        "Ordem invertida.",
+        "Correta.",
+        "Ordem errada.",
+        "Ceco é do intestino grosso."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg09",
+      "sistema": "digestorio",
+      "assunto": "Intestinos",
+      "dificuldade": "medio",
+      "enunciado": "O apêndice vermiforme (cecal) está ligado a qual parte do intestino grosso?",
+      "alternativas": [
+        "Reto",
+        "Cólon sigmoide",
+        "Ceco",
+        "Cólon transverso",
+        "Duodeno"
+      ],
+      "correta": 2,
+      "explicacao": "O apêndice sai do ceco, na fossa ilíaca direita.",
+      "justificativas": [
+        "O reto é o final do intestino grosso.",
+        "O sigmoide fica à esquerda.",
+        "Correta.",
+        "O transverso fica no alto do abdome.",
+        "Duodeno é do intestino delgado."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg10",
+      "sistema": "digestorio",
+      "assunto": "Intestinos",
+      "dificuldade": "dificil",
+      "enunciado": "Olhando a peça de frente, o cólon descendente aparece à direita do observador. Em qual lado do CORPO ele está?",
+      "alternativas": [
+        "Direito",
+        "Esquerdo",
+        "No centro",
+        "Depende da peça",
+        "Na pelve, sem lado definido"
+      ],
+      "correta": 1,
+      "explicacao": "Na posição anatômica, o lado direito do corpo fica à esquerda de quem olha de frente. O cólon descendente fica no lado esquerdo do corpo.",
+      "justificativas": [
+        "Confusão entre o lado do observador e o lado do corpo.",
+        "Correta.",
+        "O transverso é que atravessa o centro.",
+        "A anatomia não muda com a peça.",
+        "Ele fica no flanco esquerdo, acima da pelve."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg11",
+      "sistema": "digestorio",
+      "assunto": "Fígado",
+      "dificuldade": "medio",
+      "enunciado": "Quais são os quatro lobos do fígado estudados na aula?",
+      "alternativas": [
+        "Superior, médio, inferior e língula",
+        "Direito, esquerdo, caudado e quadrado",
+        "Cabeça, corpo, cauda e colo",
+        "Fundo, corpo, colo e ducto",
+        "Anterior, posterior, medial e lateral"
+      ],
+      "correta": 1,
+      "explicacao": "Lousa e roteiro: lobos direito, esquerdo, caudado e quadrado.",
+      "justificativas": [
+        "Termos dos pulmões.",
+        "Correta.",
+        "Termos do pâncreas.",
+        "Termos da vesícula biliar.",
+        "Termos de direção."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "dg12",
+      "sistema": "digestorio",
+      "assunto": "Vesícula e pâncreas",
+      "dificuldade": "medio",
+      "enunciado": "As regiões anatômicas do pâncreas são:",
+      "alternativas": [
+        "Fundo, corpo e colo",
+        "Cabeça, corpo e cauda",
+        "Fundo, corpo e pilórica",
+        "Córtex e medula",
+        "Ascendente e descendente"
+      ],
+      "correta": 1,
+      "explicacao": "Pâncreas: cabeça (na curva do duodeno), corpo e cauda.",
+      "justificativas": [
+        "Regiões da vesícula biliar.",
+        "Correta.",
+        "Regiões do estômago.",
+        "Regiões do rim.",
+        "Partes do cólon."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "ur01",
+      "sistema": "urinario",
+      "assunto": "Componentes",
+      "dificuldade": "facil",
+      "enunciado": "Quantos rins, ureteres, bexigas e uretras existem, respectivamente?",
+      "alternativas": [
+        "2, 2, 1, 1",
+        "2, 1, 1, 2",
+        "1, 2, 2, 1",
+        "2, 2, 2, 1",
+        "1, 1, 1, 1"
+      ],
+      "correta": 0,
+      "explicacao": "Rim (2), ureter (2), bexiga urinária (1), uretra (1).",
+      "justificativas": [
+        "Correta.",
+        "São dois ureteres e uma uretra.",
+        "São dois rins e uma bexiga.",
+        "Há uma só bexiga.",
+        "Rins e ureteres são pares."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "ur02",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "dificuldade": "medio",
+      "enunciado": "Qual o tamanho aproximado do rim segundo o roteiro?",
+      "alternativas": [
+        "3–5 × 1–2 cm",
+        "10–12 × 5–7 cm",
+        "25–30 × 1 cm",
+        "20 × 15 cm",
+        "6–7 × 2 cm"
+      ],
+      "correta": 1,
+      "explicacao": "Rim: 10–12 × 5–7 cm; massa 125–170 g.",
+      "justificativas": [
+        "Pequeno demais.",
+        "Correta.",
+        "Esse é o comprimento do ureter.",
+        "Grande demais.",
+        "Pequeno demais."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "ur03",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "dificuldade": "medio",
+      "enunciado": "A pelve renal é:",
+      "alternativas": [
+        "A camada externa do rim",
+        "A porção dilatada inicial do ureter, localizada no hilo renal",
+        "O ápice da pirâmide renal",
+        "Um osso da pelve",
+        "Uma parte da bexiga"
+      ],
+      "correta": 1,
+      "explicacao": "Definição do roteiro: porção dilatada inicial do ureter, localizada no hilo renal.",
+      "justificativas": [
+        "A camada externa é o córtex (com a cápsula por fora).",
+        "Correta.",
+        "Isso é a papila renal.",
+        "Não confundir com a pelve óssea.",
+        "Pertence ao rim/ureter."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "ur04",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "dificuldade": "dificil",
+      "enunciado": "Qual a sequência correta do caminho da urina dentro do rim?",
+      "alternativas": [
+        "Cálice maior → papila → cálice menor → pelve",
+        "Papila → cálice menor → cálice maior → pelve renal",
+        "Pelve → cálice maior → cálice menor → papila",
+        "Papila → pelve → cálice menor → cálice maior",
+        "Córtex → bexiga → pelve → ureter"
+      ],
+      "correta": 1,
+      "explicacao": "A urina sai pela papila, cai no cálice menor, segue ao cálice maior e chega à pelve renal.",
+      "justificativas": [
+        "Ordem trocada.",
+        "Correta.",
+        "Sequência invertida.",
+        "Ordem trocada.",
+        "A bexiga vem depois do ureter."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "ur05",
+      "sistema": "urinario",
+      "assunto": "Uretra",
+      "dificuldade": "medio",
+      "enunciado": "Quais são as porções da uretra masculina?",
+      "alternativas": [
+        "Abdominal e pélvica",
+        "Intramural, prostática, membranosa e esponjosa",
+        "Cabeça, corpo e cauda",
+        "Superior, média e inferior",
+        "Cortical e medular"
+      ],
+      "correta": 1,
+      "explicacao": "Roteiro: 1. intramural, 2. prostática, 3. membranosa, 4. esponjosa.",
+      "justificativas": [
+        "Regiões do ureter.",
+        "Correta.",
+        "Regiões do pâncreas.",
+        "Não são as porções descritas.",
+        "Regiões do rim."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "ur06",
+      "sistema": "urinario",
+      "assunto": "Ureter",
+      "dificuldade": "facil",
+      "enunciado": "As regiões do ureter são:",
+      "alternativas": [
+        "Abdominal e pélvica",
+        "Cervical e torácica",
+        "Prostática e esponjosa",
+        "Córtex e medula",
+        "Fundo e colo"
+      ],
+      "correta": 0,
+      "explicacao": "Ureter: 25–30 cm, com regiões abdominal e pélvica.",
+      "justificativas": [
+        "Correta.",
+        "Termos do esôfago/traqueia.",
+        "Porções da uretra masculina.",
+        "Regiões do rim.",
+        "Termos de vesícula/útero."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "re01",
+      "sistema": "reprodutor",
+      "assunto": "Genital masculino",
+      "dificuldade": "facil",
+      "enunciado": "Qual destas NÃO é uma função do sistema genital masculino citada no roteiro?",
+      "alternativas": [
+        "Produção de espermatozoides",
+        "Síntese de testosterona",
+        "Cópula",
+        "Produção de insulina",
+        "Todas são funções citadas"
+      ],
+      "correta": 3,
+      "explicacao": "Insulina é produzida pelo pâncreas.",
+      "justificativas": [
+        "Função citada.",
+        "Função citada.",
+        "Função citada.",
+        "Correta: não é função genital.",
+        "A insulina não é do sistema genital."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "re03",
+      "sistema": "reprodutor",
+      "assunto": "Fonoaudiologia",
+      "dificuldade": "medio",
+      "enunciado": "Na puberdade masculina, a testosterona contribui para a voz mais grave porque:",
+      "alternativas": [
+        "Diminui o tamanho da laringe",
+        "Aumenta o comprimento e a massa das pregas vocais",
+        "Fecha a nasofaringe",
+        "Reduz a capacidade pulmonar",
+        "Paralisa o nervo laríngeo"
+      ],
+      "correta": 1,
+      "explicacao": "Pregas vocais mais longas e com mais massa vibram em frequência mais baixa.",
+      "justificativas": [
+        "A laringe cresce.",
+        "Correta.",
+        "Não tem relação.",
+        "A capacidade pulmonar aumenta com o crescimento.",
+        "Não há paralisia."
+      ],
+      "pratica": false
+    },
+    {
+      "id": "cv10",
+      "sistema": "cardiovascular",
+      "assunto": "Vasos da base",
+      "dificuldade": "medio",
+      "enunciado": "As veias pulmonares desembocam em qual câmara e trazem que tipo de sangue?",
+      "alternativas": [
+        "Átrio direito, sangue pobre em O2",
+        "Átrio esquerdo, sangue rico em O2",
+        "Ventrículo direito, sangue pobre em O2",
+        "Ventrículo esquerdo, sangue rico em O2",
+        "Átrio direito, sangue rico em O2"
+      ],
+      "correta": 1,
+      "explicacao": "As veias pulmonares trazem o sangue oxigenado dos pulmões ao átrio esquerdo.",
+      "justificativas": [
+        "Ao átrio direito chegam as veias cavas.",
+        "Correta.",
+        "O VD recebe sangue do átrio direito.",
+        "O VE recebe sangue do átrio esquerdo, não das veias.",
+        "As veias pulmonares não chegam ao átrio direito."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "cv11",
+      "sistema": "cardiovascular",
+      "assunto": "Anatomia interna",
+      "dificuldade": "facil",
+      "enunciado": "No roteiro da aula prática, qual observação é feita sobre o miocárdio?",
+      "alternativas": [
+        "O miocárdio do átrio direito é o mais espesso",
+        "O miocárdio do ventrículo esquerdo é bastante espesso",
+        "O miocárdio não aparece no corte",
+        "O miocárdio é liso como o endocárdio dos átrios",
+        "O miocárdio do ventrículo direito é o mais espesso"
+      ],
+      "correta": 1,
+      "explicacao": "O roteiro pede para notar que o miocárdio do VE é bastante espesso — ele bombeia o sangue para todo o corpo.",
+      "justificativas": [
+        "Os átrios têm paredes finas.",
+        "Correta.",
+        "O miocárdio é um dos itens a identificar no corte.",
+        "Liso é o endocárdio dos átrios, não o miocárdio.",
+        "O VD tem parede mais fina que o VE."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "rp14",
+      "sistema": "respiratorio",
+      "assunto": "Nariz externo",
+      "dificuldade": "facil",
+      "enunciado": "A parte lateral e arredondada do nariz, que limita a narina, é chamada de:",
+      "alternativas": [
+        "Ápice do nariz",
+        "Dorso do nariz",
+        "Asa do nariz",
+        "Septo nasal",
+        "Concha nasal"
+      ],
+      "correta": 2,
+      "explicacao": "Asa do nariz: parte lateral que limita a narina.",
+      "justificativas": [
+        "Ápice é a ponta do nariz.",
+        "Dorso é a margem entre a raiz e o ápice.",
+        "Correta.",
+        "O septo é a parede medial interna.",
+        "As conchas ficam dentro da cavidade nasal."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "ur07",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "dificuldade": "medio",
+      "enunciado": "Segundo a lousa da aula prática, quais estruturas estão inseridas no hilo renal?",
+      "alternativas": [
+        "Cápsula, córtex e medula",
+        "Artéria renal, veia renal e pelve renal",
+        "Pirâmides e papilas",
+        "Ureter, bexiga e uretra",
+        "Cálices menores e maiores apenas"
+      ],
+      "correta": 1,
+      "explicacao": "A lousa diz: artéria renal, veia renal e pelve renal — todos estão inseridos no hilo renal.",
+      "justificativas": [
+        "A cápsula envolve o rim; córtex e medula são regiões internas.",
+        "Correta.",
+        "Ficam na medula renal.",
+        "São vias urinárias, fora do rim.",
+        "Os cálices ficam no seio renal, dentro do rim."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "ur08",
+      "sistema": "urinario",
+      "assunto": "Rim",
+      "dificuldade": "medio",
+      "enunciado": "Qual afirmação diferencia corretamente hilo renal e pelve renal?",
+      "alternativas": [
+        "Os dois são a mesma coisa",
+        "Hilo é uma região; pelve renal é uma estrutura (início dilatado do ureter)",
+        "Hilo é uma estrutura de fora; pelve é a cápsula",
+        "Pelve renal fica no polo superior; hilo no polo inferior",
+        "Hilo é um vaso sanguíneo"
+      ],
+      "correta": 1,
+      "explicacao": "Hilo é a região da margem medial por onde passam vasos e a pelve; a pelve renal é a estrutura que se continua com o ureter.",
+      "justificativas": [
+        "São conceitos diferentes.",
+        "Correta.",
+        "A estrutura de fora é a cápsula renal.",
+        "Ambos estão na margem medial.",
+        "Por ele passam vasos, mas ele não é um vaso."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "re04",
+      "sistema": "reprodutor",
+      "assunto": "Genital masculino",
+      "dificuldade": "medio",
+      "enunciado": "Qual estrutura atravessa a próstata?",
+      "alternativas": [
+        "Uretra esponjosa",
+        "Uretra prostática (e os ductos ejaculatórios)",
+        "Ducto deferente no escroto",
+        "Corpo cavernoso do pênis",
+        "Epidídimo"
+      ],
+      "correta": 1,
+      "explicacao": "A uretra prostática e os ductos ejaculatórios passam por dentro da próstata.",
+      "justificativas": [
+        "A uretra esponjosa fica no corpo esponjoso do pênis.",
+        "Correta.",
+        "O ducto deferente não atravessa a próstata; antes ele forma o ducto ejaculatório.",
+        "Fica no pênis.",
+        "Fica junto ao testículo."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "re05",
+      "sistema": "reprodutor",
+      "assunto": "Uretra masculina",
+      "dificuldade": "facil",
+      "enunciado": "Qual a ordem das porções da uretra masculina listadas na lousa, da bexiga para fora?",
+      "alternativas": [
+        "Esponjosa, membranosa, prostática",
+        "Prostática, membranosa, esponjosa",
+        "Membranosa, prostática, esponjosa",
+        "Prostática, esponjosa, membranosa",
+        "Esponjosa, prostática, membranosa"
+      ],
+      "correta": 1,
+      "explicacao": "Prostática (na próstata) → membranosa (assoalho pélvico) → esponjosa (no pênis).",
+      "justificativas": [
+        "Ordem invertida.",
+        "Correta.",
+        "A prostática vem primeiro.",
+        "A membranosa vem antes da esponjosa.",
+        "Ordem errada."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "re06",
+      "sistema": "reprodutor",
+      "assunto": "Pênis",
+      "dificuldade": "medio",
+      "enunciado": "Qual corpo erétil do pênis envolve a uretra e forma a glande?",
+      "alternativas": [
+        "Corpo cavernoso",
+        "Corpo esponjoso",
+        "Corpo do pênis",
+        "Epidídimo",
+        "Escroto"
+      ],
+      "correta": 1,
+      "explicacao": "O corpo esponjoso, na parte de baixo do pênis, envolve a uretra esponjosa e se expande formando a glande.",
+      "justificativas": [
+        "Os corpos cavernosos (2) ficam em cima e não envolvem a uretra.",
+        "Correta.",
+        "É a parte alongada formada pelos três corpos eréteis.",
+        "Fica junto ao testículo.",
+        "É a bolsa que contém os testículos."
+      ],
+      "pratica": true
+    },
+    {
+      "id": "re07",
+      "sistema": "reprodutor",
+      "assunto": "Genital masculino",
+      "dificuldade": "medio",
+      "enunciado": "O ducto ejaculatório é formado pela união de:",
+      "alternativas": [
+        "Uretra e bexiga",
+        "Ducto deferente e ducto da vesícula seminal",
+        "Epidídimo e testículo",
+        "Próstata e escroto",
+        "Corpo cavernoso e corpo esponjoso"
+      ],
+      "correta": 1,
+      "explicacao": "Ducto deferente + ducto da vesícula seminal = ducto ejaculatório, que atravessa a próstata.",
+      "justificativas": [
+        "Não formam ductos genitais.",
+        "Correta.",
+        "O epidídimo continua-se com o ducto deferente.",
+        "São órgãos, não ductos.",
+        "São corpos eréteis do pênis."
+      ],
+      "pratica": false
+    }
+  ]
+}

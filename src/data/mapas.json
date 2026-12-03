@@ -1,0 +1,548 @@
+{
+  "_comoEditar": "Cada mapa é uma árvore: {titulo, filhos: [...]}. Pode aninhar quantos níveis quiser.",
+  "mapas": [
+    {
+      "id": "mapa-cardio",
+      "sistema": "cardiovascular",
+      "titulo": "Sistema Cardiovascular",
+      "filhos": [
+        {
+          "titulo": "Componentes",
+          "filhos": [
+            {
+              "titulo": "Coração"
+            },
+            {
+              "titulo": "Vasos",
+              "filhos": [
+                {
+                  "titulo": "Artérias → arteríolas"
+                },
+                {
+                  "titulo": "Capilares (trocas)"
+                },
+                {
+                  "titulo": "Vênulas → veias (com valvas)"
+                }
+              ]
+            },
+            {
+              "titulo": "Sangue"
+            }
+          ]
+        },
+        {
+          "titulo": "Circulações",
+          "filhos": [
+            {
+              "titulo": "Pulmonar: VD → tronco pulmonar → pulmões → veias pulmonares → AE"
+            },
+            {
+              "titulo": "Sistêmica: VE → aorta → corpo → veias cavas → AD"
+            }
+          ]
+        },
+        {
+          "titulo": "Anatomia externa",
+          "filhos": [
+            {
+              "titulo": "Ápice"
+            },
+            {
+              "titulo": "Base"
+            },
+            {
+              "titulo": "Faces: esternocostal, diafragmática, pulmonar"
+            }
+          ]
+        },
+        {
+          "titulo": "Parede",
+          "filhos": [
+            {
+              "titulo": "Endocárdio"
+            },
+            {
+              "titulo": "Miocárdio"
+            },
+            {
+              "titulo": "Epicárdio"
+            },
+            {
+              "titulo": "Pericárdio (envoltório)"
+            }
+          ]
+        },
+        {
+          "titulo": "Anatomia interna",
+          "filhos": [
+            {
+              "titulo": "AD, AE, VD, VE"
+            },
+            {
+              "titulo": "Septo interventricular"
+            },
+            {
+              "titulo": "Cúspides + cordas tendíneas + músculos papilares"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mapa-resp",
+      "sistema": "respiratorio",
+      "titulo": "Sistema Respiratório",
+      "filhos": [
+        {
+          "titulo": "Cavidade nasal",
+          "filhos": [
+            {
+              "titulo": "Septo nasal"
+            },
+            {
+              "titulo": "Conchas: superior, média, inferior"
+            },
+            {
+              "titulo": "Meatos: superior, médio, inferior"
+            }
+          ]
+        },
+        {
+          "titulo": "Faringe",
+          "filhos": [
+            {
+              "titulo": "Nasofaringe"
+            },
+            {
+              "titulo": "Orofaringe"
+            },
+            {
+              "titulo": "Laringofaringe"
+            }
+          ]
+        },
+        {
+          "titulo": "Laringe (C4–C6)",
+          "filhos": [
+            {
+              "titulo": "Epiglote"
+            },
+            {
+              "titulo": "Cartilagem tireóidea"
+            },
+            {
+              "titulo": "Cartilagem cricóidea"
+            },
+            {
+              "titulo": "Funções: ar, voz, proteção"
+            }
+          ]
+        },
+        {
+          "titulo": "Traqueia (C6–T4/T5)",
+          "filhos": [
+            {
+              "titulo": "Cartilagens em C"
+            },
+            {
+              "titulo": "Ligamentos anulares"
+            },
+            {
+              "titulo": "Carina"
+            }
+          ]
+        },
+        {
+          "titulo": "Brônquios",
+          "filhos": [
+            {
+              "titulo": "Direito: curto, largo, vertical"
+            },
+            {
+              "titulo": "Esquerdo: longo, fino, horizontal"
+            },
+            {
+              "titulo": "Árvore brônquica → bronquíolos → alvéolos"
+            }
+          ]
+        },
+        {
+          "titulo": "Pulmões",
+          "filhos": [
+            {
+              "titulo": "Direito: 3 lobos, 2 fissuras"
+            },
+            {
+              "titulo": "Esquerdo: 2 lobos, 1 fissura, língula"
+            },
+            {
+              "titulo": "Pleura parietal e visceral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mapa-dig",
+      "sistema": "digestorio",
+      "titulo": "Sistema Digestório",
+      "filhos": [
+        {
+          "titulo": "Trato gastrointestinal",
+          "filhos": [
+            {
+              "titulo": "Boca",
+              "filhos": [
+                {
+                  "titulo": "Lábios"
+                },
+                {
+                  "titulo": "Bochechas"
+                },
+                {
+                  "titulo": "Palato duro"
+                },
+                {
+                  "titulo": "Palato mole / úvula"
+                }
+              ]
+            },
+            {
+              "titulo": "Faringe"
+            },
+            {
+              "titulo": "Esôfago (peristalse)"
+            },
+            {
+              "titulo": "Estômago",
+              "filhos": [
+                {
+                  "titulo": "Cárdia"
+                },
+                {
+                  "titulo": "Fundo"
+                },
+                {
+                  "titulo": "Corpo"
+                },
+                {
+                  "titulo": "Parte pilórica / piloro"
+                },
+                {
+                  "titulo": "Curvaturas maior e menor"
+                },
+                {
+                  "titulo": "Pregas gástricas"
+                }
+              ]
+            },
+            {
+              "titulo": "Intestino delgado",
+              "filhos": [
+                {
+                  "titulo": "Duodeno"
+                },
+                {
+                  "titulo": "Jejuno"
+                },
+                {
+                  "titulo": "Íleo"
+                }
+              ]
+            },
+            {
+              "titulo": "Intestino grosso",
+              "filhos": [
+                {
+                  "titulo": "Ceco + apêndice"
+                },
+                {
+                  "titulo": "Cólons: ascendente, transverso, descendente, sigmoide"
+                },
+                {
+                  "titulo": "Reto e canal anal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Órgãos acessórios",
+          "filhos": [
+            {
+              "titulo": "Dentes e língua"
+            },
+            {
+              "titulo": "Glândulas salivares"
+            },
+            {
+              "titulo": "Fígado: lobos D, E, caudado, quadrado"
+            },
+            {
+              "titulo": "Vesícula: fundo, corpo, colo"
+            },
+            {
+              "titulo": "Pâncreas: cabeça, corpo, cauda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mapa-uri",
+      "sistema": "urinario",
+      "titulo": "Sistema Urinário",
+      "filhos": [
+        {
+          "titulo": "Rins (2)",
+          "filhos": [
+            {
+              "titulo": "Cápsula renal (estrutura de fora)"
+            },
+            {
+              "titulo": "Hilo renal (região)",
+              "filhos": [
+                {
+                  "titulo": "Artéria renal"
+                },
+                {
+                  "titulo": "Veia renal"
+                },
+                {
+                  "titulo": "Pelve renal (estrutura)"
+                }
+              ]
+            },
+            {
+              "titulo": "Pirâmide renal"
+            },
+            {
+              "titulo": "Cálice renal menor → maior → pelve"
+            }
+          ]
+        },
+        {
+          "titulo": "Ureteres (2): abdominal e pélvico"
+        },
+        {
+          "titulo": "Bexiga (1)"
+        },
+        {
+          "titulo": "Uretra (1)",
+          "filhos": [
+            {
+              "titulo": "Masculina: intramural, prostática, membranosa, esponjosa"
+            },
+            {
+              "titulo": "Feminina: só micção"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mapa-deglut",
+      "sistema": "digestorio",
+      "titulo": "Estruturas da deglutição",
+      "filhos": [
+        {
+          "titulo": "Fase oral preparatória",
+          "filhos": [
+            {
+              "titulo": "Lábios (vedamento)"
+            },
+            {
+              "titulo": "Bochechas e dentes (mastigação)"
+            },
+            {
+              "titulo": "Língua (forma o bolo)"
+            },
+            {
+              "titulo": "Saliva"
+            }
+          ]
+        },
+        {
+          "titulo": "Fase oral",
+          "filhos": [
+            {
+              "titulo": "Língua empurra o bolo contra o palato duro"
+            }
+          ]
+        },
+        {
+          "titulo": "Fase faríngea",
+          "filhos": [
+            {
+              "titulo": "Palato mole fecha a nasofaringe"
+            },
+            {
+              "titulo": "Laringe sobe"
+            },
+            {
+              "titulo": "Epiglote cobre a entrada da laringe"
+            },
+            {
+              "titulo": "Pregas vocais fecham"
+            },
+            {
+              "titulo": "Pausa respiratória"
+            }
+          ]
+        },
+        {
+          "titulo": "Fase esofágica",
+          "filhos": [
+            {
+              "titulo": "Esfíncter esofágico superior abre"
+            },
+            {
+              "titulo": "Peristalse até o estômago (cárdia)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mapa-voz",
+      "sistema": "respiratorio",
+      "titulo": "Estruturas da produção da voz",
+      "filhos": [
+        {
+          "titulo": "Fonte de energia",
+          "filhos": [
+            {
+              "titulo": "Pulmões"
+            },
+            {
+              "titulo": "Diafragma e músculos respiratórios"
+            },
+            {
+              "titulo": "Traqueia e brônquios"
+            }
+          ]
+        },
+        {
+          "titulo": "Fonte sonora",
+          "filhos": [
+            {
+              "titulo": "Laringe"
+            },
+            {
+              "titulo": "Pregas vocais e glote"
+            }
+          ]
+        },
+        {
+          "titulo": "Ressonância",
+          "filhos": [
+            {
+              "titulo": "Faringe (naso, oro, laringo)"
+            },
+            {
+              "titulo": "Cavidade oral"
+            },
+            {
+              "titulo": "Cavidade nasal"
+            }
+          ]
+        },
+        {
+          "titulo": "Articulação",
+          "filhos": [
+            {
+              "titulo": "Lábios"
+            },
+            {
+              "titulo": "Língua"
+            },
+            {
+              "titulo": "Palato mole"
+            },
+            {
+              "titulo": "Dentes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mapa-genital",
+      "sistema": "reprodutor",
+      "titulo": "Sistema Genital Masculino",
+      "filhos": [
+        {
+          "titulo": "Testículo e escroto",
+          "filhos": [
+            {
+              "titulo": "Testículo: espermatozoides + testosterona"
+            },
+            {
+              "titulo": "Epidídimo: amadurece e armazena"
+            },
+            {
+              "titulo": "Escroto: abriga os testículos"
+            }
+          ]
+        },
+        {
+          "titulo": "Vias",
+          "filhos": [
+            {
+              "titulo": "Ducto deferente"
+            },
+            {
+              "titulo": "Vesícula seminal"
+            },
+            {
+              "titulo": "Ducto ejaculatório (na próstata)"
+            }
+          ]
+        },
+        {
+          "titulo": "Próstata",
+          "filhos": [
+            {
+              "titulo": "Uretra prostática"
+            },
+            {
+              "titulo": "Ductos ejaculatórios"
+            }
+          ]
+        },
+        {
+          "titulo": "Uretra",
+          "filhos": [
+            {
+              "titulo": "Prostática"
+            },
+            {
+              "titulo": "Membranosa"
+            },
+            {
+              "titulo": "Esponjosa"
+            }
+          ]
+        },
+        {
+          "titulo": "Pênis",
+          "filhos": [
+            {
+              "titulo": "Corpo do pênis"
+            },
+            {
+              "titulo": "2 corpos cavernosos"
+            },
+            {
+              "titulo": "Corpo esponjoso"
+            },
+            {
+              "titulo": "Glande"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

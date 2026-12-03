@@ -1,0 +1,581 @@
+{
+  "_comoEditar": "Edite os textos livremente. Cada bloco {f, t} tem f = origem: slide (slides da aula) | lousa (roteiro impresso ou lousa da aula prática) | caderno (MINHAS anotações) | complemento (pesquisa) — e t = texto.",
+  "id": "cardiovascular",
+  "titulo": "Sistema Cardiovascular — Coração",
+  "subtitulo": "Anatomia básica do coração: generalidades, anatomia externa e interna",
+  "aula": "Roteiro 4 (slides) + roteiro impresso da aula prática — Coração e Sistema respiratório",
+  "professora": "Profa. Mildred Ferreira Medeiros e Profa. Renata",
+  "roteiroPdf": "slides/roteiro-4-coracao.pdf",
+  "tempoEstudo": "45 min",
+  "palavrasChave": [
+    "coração",
+    "átrio",
+    "ventrículo",
+    "valva",
+    "cúspide",
+    "pericárdio",
+    "miocárdio",
+    "endocárdio",
+    "aorta",
+    "tronco pulmonar",
+    "veia cava",
+    "circulação pulmonar",
+    "circulação sistêmica",
+    "músculo papilar",
+    "cordas tendíneas"
+  ],
+  "introducao": [
+    {
+      "f": "slide",
+      "t": "O sistema cardiovascular é composto pelo coração, pelos vasos sanguíneos (artérias, capilares sanguíneos e veias) e pelo sangue."
+    },
+    {
+      "f": "complemento",
+      "t": "O coração funciona como uma bomba muscular dupla: o lado direito impulsiona o sangue pobre em oxigênio para os pulmões, e o lado esquerdo impulsiona o sangue rico em oxigênio para todo o corpo. Os dois lados trabalham ao mesmo tempo, a cada batimento."
+    }
+  ],
+  "objetivos": [
+    "Descrever os componentes do sistema cardiovascular e os dois tipos de circulação.",
+    "Diferenciar artérias, veias e capilares e a classificação dos vasos quanto ao calibre.",
+    "Localizar o coração no mediastino e identificar ápice, base e faces.",
+    "Reconhecer, na peça, as estruturas das vistas anterior e posterior.",
+    "Identificar no corte do coração as câmaras, o septo interventricular, as cúspides, as cordas tendíneas e os músculos papilares.",
+    "Relacionar a anatomia cardíaca com situações de interesse fonoaudiológico."
+  ],
+  "conceito": [
+    {
+      "f": "slide",
+      "t": "A circulação sanguínea acontece em 2 tipos simultâneos: a circulação pulmonar (ou pequena circulação) e a circulação sistêmica (ou grande circulação)."
+    },
+    {
+      "f": "complemento",
+      "t": "Pequena circulação: ventrículo direito → tronco pulmonar → artérias pulmonares → pulmões (troca gasosa) → veias pulmonares → átrio esquerdo. Grande circulação: ventrículo esquerdo → aorta → tecidos do corpo → veias cavas superior e inferior → átrio direito."
+    }
+  ],
+  "localizacao": [
+    {
+      "f": "slide",
+      "t": "O coração fica no mediastino, apoiado sobre o músculo diafragma, entre o pulmão direito (PD) e o pulmão esquerdo (PE)."
+    },
+    {
+      "f": "complemento",
+      "t": "Fica no mediastino médio, envolvido pelo pericárdio, atrás do esterno, com cerca de dois terços de sua massa à esquerda do plano mediano. O ápice aponta para frente, para baixo e para a esquerda (aproximadamente no 5º espaço intercostal esquerdo). A base é voltada para trás e é formada principalmente pelo átrio esquerdo."
+    }
+  ],
+  "estruturas": [
+    {
+      "id": "apice",
+      "nome": "Ápice do coração",
+      "grupo": "Anatomia externa",
+      "fonte": "slide",
+      "localizacao": "Extremidade inferior e esquerda do coração, formada pelo ventrículo esquerdo.",
+      "funcao": "Referência anatômica; é a região onde se percebe o choque da ponta (ictus cordis).",
+      "caracteristicas": "Ponta arredondada, voltada para frente, para baixo e para a esquerda.",
+      "relacoes": "Próximo ao 5º espaço intercostal esquerdo; repousa sobre o diafragma.",
+      "dica": ""
+    },
+    {
+      "id": "base",
+      "nome": "Base do coração",
+      "grupo": "Anatomia externa",
+      "fonte": "slide",
+      "localizacao": "Face posterior do coração, voltada para as vértebras torácicas.",
+      "funcao": "Região por onde chegam as grandes veias (veias pulmonares e cavas).",
+      "caracteristicas": "Formada principalmente pelo átrio esquerdo e, em menor parte, pelo átrio direito.",
+      "relacoes": "Relaciona-se posteriormente com o esôfago e a aorta descendente.",
+      "dica": "Não confunda: a base fica em cima/atrás, não embaixo."
+    },
+    {
+      "id": "faces",
+      "nome": "Faces: esternocostal, diafragmática e pulmonar",
+      "grupo": "Anatomia externa",
+      "fonte": "slide",
+      "localizacao": "Esternocostal: anterior (atrás do esterno e costelas). Diafragmática: inferior (sobre o diafragma). Pulmonar: lateral (voltada ao pulmão).",
+      "funcao": "Referências de superfície para descrever o coração.",
+      "caracteristicas": "A face esternocostal é formada principalmente pelo ventrículo direito; a diafragmática, principalmente pelo ventrículo esquerdo.",
+      "relacoes": "Vista lateral no slide mostra a face diafragmática apoiada no músculo diafragma.",
+      "dica": ""
+    },
+    {
+      "id": "pericardio",
+      "nome": "Pericárdio",
+      "grupo": "Envoltórios e parede",
+      "fonte": "lousa",
+      "localizacao": "Saco que envolve o coração e a raiz dos grandes vasos.",
+      "funcao": "Protege, fixa o coração no mediastino e reduz o atrito durante os batimentos.",
+      "caracteristicas": "Pericárdio fibroso (externo, resistente) + pericárdio seroso (lâminas parietal e visceral). Entre as lâminas serosas fica a cavidade pericárdica com uma fina película de líquido.",
+      "relacoes": "Fixa-se ao centro tendíneo do diafragma.",
+      "dica": ""
+    },
+    {
+      "id": "endocardio",
+      "nome": "Endocárdio",
+      "grupo": "Envoltórios e parede",
+      "fonte": "lousa",
+      "localizacao": "Camada mais interna da parede cardíaca; reveste as câmaras e as valvas.",
+      "funcao": "Superfície lisa que facilita o fluxo de sangue.",
+      "caracteristicas": "Nos átrios a superfície parece lisa; nos ventrículos parece rugosa por causa das trabéculas cárneas.",
+      "relacoes": "Contínuo com o revestimento interno dos vasos.",
+      "dica": "Roteiro impresso: endocárdio dos ventrículos rugoso (pregueado) e endocárdio dos átrios liso."
+    },
+    {
+      "id": "miocardio",
+      "nome": "Miocárdio",
+      "grupo": "Envoltórios e parede",
+      "fonte": "lousa",
+      "localizacao": "Camada média, muscular, da parede cardíaca.",
+      "funcao": "Contração do coração (bombeamento).",
+      "caracteristicas": "Músculo estriado cardíaco. Roteiro: notar que o miocárdio do ventrículo esquerdo é bastante espesso (bombeia sangue para todo o corpo).",
+      "relacoes": "Entre o endocárdio e o epicárdio.",
+      "dica": ""
+    },
+    {
+      "id": "epicardio",
+      "nome": "Epicárdio",
+      "grupo": "Envoltórios e parede",
+      "fonte": "slide",
+      "localizacao": "Camada mais externa da parede cardíaca (lâmina visceral do pericárdio seroso).",
+      "funcao": "Reveste o coração; por ele passam as artérias coronárias e a gordura subepicárdica.",
+      "caracteristicas": "Fina e lisa.",
+      "relacoes": "Continua-se com a lâmina parietal do pericárdio seroso.",
+      "dica": ""
+    },
+    {
+      "id": "atrio-direito",
+      "nome": "Átrio direito (AD)",
+      "grupo": "Câmaras",
+      "fonte": "lousa",
+      "localizacao": "Parte superior direita do coração.",
+      "funcao": "Recebe o sangue venoso (pobre em O2) do corpo pelas veias cavas superior e inferior e do próprio coração pelo seio coronário.",
+      "caracteristicas": "Possui a aurícula direita; parede interna parcialmente lisa e parcialmente com músculos pectíneos.",
+      "relacoes": "Comunica-se com o ventrículo direito pela valva atrioventricular direita (tricúspide).",
+      "dica": "Visível na vista anterior da peça."
+    },
+    {
+      "id": "atrio-esquerdo",
+      "nome": "Átrio esquerdo (AE)",
+      "grupo": "Câmaras",
+      "fonte": "lousa",
+      "localizacao": "Parte posterior e superior do coração; forma a maior parte da base.",
+      "funcao": "Recebe o sangue oxigenado dos pulmões pelas quatro veias pulmonares.",
+      "caracteristicas": "Na vista anterior aparece pouco (praticamente só a aurícula esquerda), por isso parece \"menor\".",
+      "relacoes": "Comunica-se com o ventrículo esquerdo pela valva atrioventricular esquerda (mitral/bicúspide). Fica logo à frente do esôfago.",
+      "dica": "Na vista anterior aparece pouco (praticamente só a aurícula esquerda), porque é a câmara mais posterior."
+    },
+    {
+      "id": "ventriculo-direito",
+      "nome": "Ventrículo direito (VD)",
+      "grupo": "Câmaras",
+      "fonte": "lousa",
+      "localizacao": "Forma a maior parte da face anterior (esternocostal).",
+      "funcao": "Bombeia sangue pobre em O2 para o tronco pulmonar (circulação pulmonar).",
+      "caracteristicas": "Parede mais fina que a do VE; interior com trabéculas cárneas, músculos papilares e cordas tendíneas.",
+      "relacoes": "Saída pelo tronco pulmonar, com a valva do tronco pulmonar.",
+      "dica": "Aparece nas vistas anterior e posterior listadas em aula."
+    },
+    {
+      "id": "ventriculo-esquerdo",
+      "nome": "Ventrículo esquerdo (VE)",
+      "grupo": "Câmaras",
+      "fonte": "lousa",
+      "localizacao": "Parte inferior esquerda; forma o ápice e a maior parte da face diafragmática.",
+      "funcao": "Bombeia sangue oxigenado para a aorta (circulação sistêmica).",
+      "caracteristicas": "Parede muscular mais espessa do coração.",
+      "relacoes": "Saída pela aorta, com a valva da aorta.",
+      "dica": ""
+    },
+    {
+      "id": "septo-interventricular",
+      "nome": "Septo interventricular",
+      "grupo": "Anatomia interna",
+      "fonte": "lousa",
+      "localizacao": "Parede entre os ventrículos direito e esquerdo.",
+      "funcao": "Separa o sangue venoso (direito) do arterial (esquerdo) e participa da contração.",
+      "caracteristicas": "Parte muscular (maior, espessa) e parte membranácea (pequena, superior).",
+      "relacoes": "Seu trajeto na superfície é marcado pelos sulcos interventriculares anterior e posterior.",
+      "dica": ""
+    },
+    {
+      "id": "cuspides",
+      "nome": "Cúspides das valvas atrioventriculares",
+      "grupo": "Anatomia interna",
+      "fonte": "lousa",
+      "localizacao": "Entre átrios e ventrículos.",
+      "funcao": "Impedem o refluxo de sangue do ventrículo para o átrio durante a contração ventricular.",
+      "caracteristicas": "Valva tricúspide (direita): 3 cúspides. Valva mitral ou bicúspide (esquerda): 2 cúspides.",
+      "relacoes": "Presas às cordas tendíneas, que se ligam aos músculos papilares.",
+      "dica": "Listado como \"cúspide da valva\" na vista anterior e \"cúspides\" na anatomia interna."
+    },
+    {
+      "id": "cordas-tendineas",
+      "nome": "Cordas tendíneas",
+      "grupo": "Anatomia interna",
+      "fonte": "lousa",
+      "localizacao": "Dentro dos ventrículos, entre as cúspides e os músculos papilares.",
+      "funcao": "Mantêm as cúspides no lugar, impedindo que sejam empurradas para dentro do átrio.",
+      "caracteristicas": "Cordões fibrosos finos, parecidos com fios, entre as cúspides e os músculos papilares.",
+      "relacoes": "Ligam a margem das cúspides aos músculos papilares.",
+      "dica": ""
+    },
+    {
+      "id": "musculos-papilares",
+      "nome": "Músculos papilares",
+      "grupo": "Anatomia interna",
+      "fonte": "lousa",
+      "localizacao": "Projeções musculares cônicas na parede interna dos ventrículos.",
+      "funcao": "Contraem junto com o ventrículo e tensionam as cordas tendíneas, mantendo as cúspides fechadas (evitam o prolapso para o átrio).",
+      "caracteristicas": "Em forma de cone, contínuos com o miocárdio ventricular.",
+      "relacoes": "Ancoram as cordas tendíneas.",
+      "dica": ""
+    },
+    {
+      "id": "aorta",
+      "nome": "Artéria aorta",
+      "grupo": "Vasos da base",
+      "fonte": "lousa",
+      "localizacao": "Sai do ventrículo esquerdo; forma a parte ascendente, o arco e a parte descendente.",
+      "funcao": "Distribui o sangue oxigenado para todo o corpo (circulação sistêmica).",
+      "caracteristicas": "Maior artéria do corpo. Do arco saem o tronco braquiocefálico, a artéria carótida comum esquerda e a artéria subclávia esquerda.",
+      "relacoes": "O nervo laríngeo recorrente esquerdo contorna o arco da aorta (importância fonoaudiológica).",
+      "dica": "Aparece nas vistas anterior e posterior."
+    },
+    {
+      "id": "tronco-pulmonar",
+      "nome": "Tronco pulmonar",
+      "grupo": "Vasos da base",
+      "fonte": "lousa",
+      "localizacao": "Sai do ventrículo direito, à frente e à esquerda da aorta ascendente.",
+      "funcao": "Leva sangue pobre em O2 aos pulmões; divide-se em artérias pulmonares direita e esquerda.",
+      "caracteristicas": "Apesar de levar sangue venoso, é uma artéria (sai do coração).",
+      "relacoes": "Bifurca-se abaixo do arco da aorta.",
+      "dica": "Vista anterior."
+    },
+    {
+      "id": "arterias-pulmonares",
+      "nome": "Artérias pulmonares direita e esquerda",
+      "grupo": "Vasos da base",
+      "fonte": "lousa",
+      "localizacao": "Ramos do tronco pulmonar, seguindo para o hilo de cada pulmão.",
+      "funcao": "Levam o sangue venoso para a troca gasosa nos pulmões.",
+      "caracteristicas": "A direita passa por baixo do arco da aorta.",
+      "relacoes": "Entram nos pulmões pelo hilo, junto com os brônquios principais.",
+      "dica": "Vista posterior."
+    },
+    {
+      "id": "veias-pulmonares",
+      "nome": "Veias pulmonares",
+      "grupo": "Vasos da base",
+      "fonte": "lousa",
+      "localizacao": "Chegam à face posterior do coração e desembocam no átrio esquerdo (geralmente quatro: duas de cada pulmão).",
+      "funcao": "Trazem o sangue oxigenado dos pulmões para o átrio esquerdo (fim da circulação pulmonar).",
+      "caracteristicas": "São veias que transportam sangue RICO em oxigênio — exceção à ideia de que veia leva sangue venoso.",
+      "relacoes": "Saem dos pulmões pelo hilo pulmonar, junto com as artérias pulmonares e os brônquios.",
+      "dica": "Melhor vistas na vista posterior da peça."
+    },
+    {
+      "id": "veia-cava-superior",
+      "nome": "Veia cava superior",
+      "grupo": "Vasos da base",
+      "fonte": "lousa",
+      "localizacao": "Desemboca na parte superior do átrio direito.",
+      "funcao": "Traz o sangue venoso da cabeça, pescoço, membros superiores e tórax.",
+      "caracteristicas": "Vaso calibroso e de parede fina, à direita da aorta ascendente.",
+      "relacoes": "",
+      "dica": "Vistas anterior e posterior."
+    },
+    {
+      "id": "veia-cava-inferior",
+      "nome": "Veia cava inferior",
+      "grupo": "Vasos da base",
+      "fonte": "lousa",
+      "localizacao": "Desemboca na parte inferior do átrio direito.",
+      "funcao": "Traz o sangue venoso do abdome, pelve e membros inferiores.",
+      "caracteristicas": "Atravessa o diafragma antes de chegar ao coração.",
+      "relacoes": "Passa junto ao fígado (face posterior).",
+      "dica": "Vista posterior."
+    }
+  ],
+  "tabelas": [
+    {
+      "titulo": "Vasos sanguíneos (roteiro)",
+      "fonte": "slide",
+      "colunas": [
+        "Vaso",
+        "O que faz",
+        "Detalhe importante"
+      ],
+      "linhas": [
+        [
+          "Artérias",
+          "Transportam o sangue do coração para a periferia",
+          "Paredes mais espessas e elásticas"
+        ],
+        [
+          "Veias",
+          "Transportam o sangue de volta ao coração após passar pelos capilares",
+          "Possuem valvas que auxiliam o retorno do sangue"
+        ],
+        [
+          "Capilares sanguíneos",
+          "Local onde ocorre a troca de O2, CO2 e outras substâncias entre o sangue e o tecido",
+          "Visíveis somente ao microscópio"
+        ]
+      ]
+    },
+    {
+      "titulo": "Classificação quanto ao calibre (roteiro)",
+      "fonte": "slide",
+      "colunas": [
+        "Artérias (do coração para a periferia)",
+        "Veias (da periferia para o coração)"
+      ],
+      "linhas": [
+        [
+          "Grande calibre → se ramificam formando…",
+          "Vênulas → se fundem formando…"
+        ],
+        [
+          "Médio calibre → se ramificam formando…",
+          "Pequeno calibre → se fundem formando…"
+        ],
+        [
+          "Pequeno calibre → se ramificam formando…",
+          "Médio calibre → se fundem formando…"
+        ],
+        [
+          "Arteríolas → se ramificam formando capilares",
+          "Grande calibre → chegam ao coração"
+        ]
+      ]
+    },
+    {
+      "titulo": "Comparação entre as câmaras",
+      "fonte": "complemento",
+      "colunas": [
+        "Câmara",
+        "Recebe sangue de",
+        "Envia sangue para",
+        "Valva de saída"
+      ],
+      "linhas": [
+        [
+          "Átrio direito",
+          "Veias cavas superior e inferior, seio coronário",
+          "Ventrículo direito",
+          "Tricúspide (3 cúspides)"
+        ],
+        [
+          "Ventrículo direito",
+          "Átrio direito",
+          "Tronco pulmonar",
+          "Valva do tronco pulmonar"
+        ],
+        [
+          "Átrio esquerdo",
+          "4 veias pulmonares",
+          "Ventrículo esquerdo",
+          "Mitral / bicúspide (2 cúspides)"
+        ],
+        [
+          "Ventrículo esquerdo",
+          "Átrio esquerdo",
+          "Aorta",
+          "Valva da aorta"
+        ]
+      ]
+    }
+  ],
+  "caracteristicas": [
+    {
+      "f": "slide",
+      "t": "Anatomia externa: ápice, base e três faces (esternocostal, diafragmática e pulmonar)."
+    },
+    {
+      "f": "slide",
+      "t": "Parede cardíaca em três camadas: endocárdio, miocárdio e epicárdio."
+    },
+    {
+      "f": "slide",
+      "t": "Anatomia interna estudada em corte coronal, mostrando AD, AE, VD e VE."
+    },
+    {
+      "f": "lousa",
+      "t": "Morfologia interna (roteiro impresso): identificar apenas cordas tendíneas, músculos papilares, cúspides das valvas, septo interventricular, miocárdio, endocárdio dos ventrículos rugoso (pregueado) e endocárdio dos átrios liso. Notar que o miocárdio do ventrículo esquerdo é bastante espesso."
+    }
+  ],
+  "funcoes": [
+    {
+      "f": "slide",
+      "t": "Artérias levam sangue do coração para a periferia; veias trazem de volta; capilares fazem as trocas."
+    },
+    {
+      "f": "complemento",
+      "t": "O coração mantém o fluxo contínuo de sangue, garantindo oxigênio e nutrientes aos tecidos e remoção de CO2 e resíduos."
+    }
+  ],
+  "fisiologia": [
+    {
+      "f": "complemento",
+      "t": "Ciclo cardíaco: na diástole as câmaras relaxam e se enchem; na sístole os ventrículos contraem. Durante a sístole ventricular as valvas atrioventriculares fecham (músculos papilares e cordas tendíneas impedem o prolapso) e as valvas da aorta e do tronco pulmonar abrem."
+    },
+    {
+      "f": "complemento",
+      "t": "O batimento é iniciado pelo nó sinoatrial, no átrio direito, e o impulso se propaga pelo nó atrioventricular e pelo sistema de condução até os ventrículos."
+    }
+  ],
+  "relacoes": [
+    {
+      "f": "complemento",
+      "t": "Sistema respiratório: os pulmões envolvem o coração lateralmente; a incisura cardíaca do pulmão esquerdo acomoda o coração — por isso o pulmão esquerdo é menor."
+    },
+    {
+      "f": "complemento",
+      "t": "Sistema digestório: o esôfago passa logo atrás do átrio esquerdo; o coração se apoia no diafragma, acima do fígado e do estômago."
+    },
+    {
+      "f": "complemento",
+      "t": "Sistema nervoso: o nervo vago (X) e seu ramo laríngeo recorrente têm trajeto torácico próximo ao coração e aos grandes vasos."
+    }
+  ],
+  "fonoaudiologia": [
+    {
+      "f": "complemento",
+      "t": "O nervo laríngeo recorrente esquerdo (ramo do vago) desce até o tórax, contorna o arco da aorta e sobe até a laringe. Doenças ou cirurgias que envolvem o arco da aorta e o coração podem lesar esse nervo e causar paralisia da prega vocal esquerda, com voz rouca/soprosa e risco de aspiração."
+    },
+    {
+      "f": "complemento",
+      "t": "Após cirurgias cardíacas, é comum a avaliação fonoaudiológica da deglutição, especialmente quando houve intubação orotraqueal prolongada."
+    },
+    {
+      "f": "complemento",
+      "t": "Doenças cardiovasculares são fatores de risco para o AVC, que pode provocar afasia, disartria e disfagia — áreas centrais de atuação da Fonoaudiologia."
+    }
+  ],
+  "aplicacoesClinicas": [
+    {
+      "f": "complemento",
+      "t": "Infarto do miocárdio: obstrução de uma artéria coronária reduz a irrigação de parte do miocárdio."
+    },
+    {
+      "f": "complemento",
+      "t": "Ruptura de músculo papilar ou de cordas tendíneas pode causar insuficiência da valva (refluxo de sangue para o átrio)."
+    },
+    {
+      "f": "complemento",
+      "t": "Derrame pericárdico: acúmulo de líquido na cavidade pericárdica pode comprimir o coração."
+    }
+  ],
+  "curiosidades": [
+    {
+      "f": "complemento",
+      "t": "O tronco pulmonar e as artérias pulmonares são artérias que levam sangue pobre em oxigênio, e as veias pulmonares são veias que levam sangue rico em oxigênio. O critério é a direção do fluxo (sair ou chegar ao coração), não o tipo de sangue."
+    },
+    {
+      "f": "complemento",
+      "t": "O coração tem aproximadamente o tamanho de uma mão fechada."
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "atencao",
+      "titulo": "Prova prática 2 (08/12)",
+      "texto": "Outros componentes podem ser mostrados na aula prática, mas na prova prática 2 só podem ser cobrados os componentes definidos no roteiro impresso (lista do Roteiro da aula prática, abaixo)."
+    },
+    {
+      "tipo": "atencao",
+      "titulo": "Pegadinha clássica",
+      "texto": "A BASE do coração fica atrás e em cima; o ÁPICE fica embaixo, à esquerda e na frente."
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Na peça",
+      "texto": "Na vista anterior quase não se vê o átrio esquerdo — só a aurícula esquerda. Ele e as veias pulmonares aparecem melhor na vista posterior."
+    }
+  ],
+  "correcoesAnotacoes": [],
+  "roteiroPratica": [
+    {
+      "grupo": "Morfologia externa",
+      "itens": [
+        "Ápice do coração",
+        "Ventrículo esquerdo",
+        "Ventrículo direito",
+        "Septo interventricular",
+        "Átrio direito",
+        "Átrio esquerdo",
+        "Tronco pulmonar",
+        "Artéria pulmonar direita",
+        "Artéria pulmonar esquerda",
+        "Veias pulmonares",
+        "Artéria aorta",
+        "Veia cava superior",
+        "Veia cava inferior",
+        "Pericárdio"
+      ]
+    },
+    {
+      "grupo": "Morfologia interna",
+      "itens": [
+        "Cordas tendíneas",
+        "Músculos papilares",
+        "Cúspides das valvas",
+        "Septo interventricular",
+        "Miocárdio",
+        "Endocárdio dos ventrículos rugoso (pregueado)",
+        "Endocárdio dos átrios liso",
+        "Obs.: miocárdio do VE bastante espesso"
+      ]
+    }
+  ],
+  "resumo": [
+    "Sistema cardiovascular = coração + vasos (artérias, capilares, veias) + sangue.",
+    "Duas circulações simultâneas: pulmonar (pequena) e sistêmica (grande).",
+    "Artérias saem do coração; veias chegam ao coração (com valvas); capilares fazem as trocas.",
+    "Coração no mediastino, sobre o diafragma, entre os pulmões; ápice para baixo e à esquerda.",
+    "Faces: esternocostal, diafragmática e pulmonar.",
+    "Parede: endocárdio, miocárdio e epicárdio; envolvido pelo pericárdio.",
+    "4 câmaras: AD, VD, AE, VE. VE tem a parede mais espessa.",
+    "Músculos papilares + cordas tendíneas seguram as cúspides fechadas na sístole.",
+    "Nervo laríngeo recorrente esquerdo contorna o arco da aorta → relação com a voz."
+  ],
+  "memorizar": [
+    "Ápice ≠ base.",
+    "Tricúspide à direita (3), mitral/bicúspide à esquerda (2).",
+    "Tronco pulmonar sai do VD; aorta sai do VE.",
+    "Átrio liso × ventrículo rugoso (trabéculas).",
+    "Veias pulmonares chegam ao átrio esquerdo com sangue oxigenado."
+  ],
+  "perguntasRevisao": [
+    "Quais são os dois tipos de circulação e qual é o trajeto de cada um?",
+    "Qual a diferença funcional entre artérias, veias e capilares?",
+    "Onde está o ápice e o que forma a base do coração?",
+    "Qual é a função dos músculos papilares e das cordas tendíneas?",
+    "Por que o átrio esquerdo quase não aparece na vista anterior?",
+    "Qual nervo relacionado à voz contorna o arco da aorta?",
+    "Em qual câmara desembocam as veias pulmonares?"
+  ],
+  "referencias": [
+    {
+      "tipo": "aula",
+      "texto": "MEDEIROS, Mildred F. Roteiro 4 — Anatomia básica do coração (generalidades) e Roteiro para aula prática: Coração e Sistema respiratório. Universidade Veiga de Almeida, 2026."
+    },
+    {
+      "tipo": "livro",
+      "texto": "MOORE, K. L.; DALLEY, A. F.; AGUR, A. M. R. Anatomia orientada para a clínica. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019."
+    },
+    {
+      "tipo": "livro",
+      "texto": "DANGELO, J. G.; FATTINI, C. A. Anatomia humana sistêmica e segmentar. 3. ed. São Paulo: Atheneu, 2007."
+    },
+    {
+      "tipo": "artigo",
+      "texto": "REHMAN, I.; REHMAN, A. Anatomy, Thorax, Heart. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470256/"
+    },
+    {
+      "tipo": "artigo",
+      "texto": "Anatomy, Thorax, Heart Papillary Muscles. In: StatPearls. Treasure Island (FL): StatPearls Publishing.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557802/"
+    }
+  ]
+}
